@@ -10036,26 +10036,102 @@
    "status": "open",
    "setup": "20-hour closing-low breakdown",
    "id": "F-btctrend-2026-11-28 11:37Z-ADA-USD"
+  },
+  {
+   "symbol": "LINK-USD",
+   "side": "sell",
+   "entry_est": 9.133999824523926,
+   "stop": 9.225499936512538,
+   "target": 8.9509996005467,
+   "risk_usd": 10.0,
+   "notional_usd": 998.25,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-11-28",
+   "opened_at": "2026-11-28 12:35Z",
+   "start_ts": 1795867200,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-live-2026-11-28 12:35Z-LINK-USD"
+  },
+  {
+   "symbol": "BTC-USD",
+   "side": "sell",
+   "entry_est": 59177.6796875,
+   "stop": 59609.710658482145,
+   "target": 58313.61774553572,
+   "risk_usd": 10.0,
+   "notional_usd": 1369.76,
+   "cost_bps": 6.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-11-28",
+   "opened_at": "2026-11-28 12:35Z",
+   "start_ts": 1795867200,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-live-2026-11-28 12:35Z-BTC-USD"
+  },
+  {
+   "symbol": "LINK-USD",
+   "side": "sell",
+   "entry_est": 9.133999824523926,
+   "stop": 9.225499936512538,
+   "target": 8.9509996005467,
+   "risk_usd": 10.0,
+   "notional_usd": 998.25,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-11-28",
+   "opened_at": "2026-11-28 12:35Z",
+   "start_ts": 1795867200,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-btctrend-2026-11-28 12:35Z-LINK-USD"
+  },
+  {
+   "symbol": "BTC-USD",
+   "side": "sell",
+   "entry_est": 59177.6796875,
+   "stop": 59609.710658482145,
+   "target": 58313.61774553572,
+   "risk_usd": 10.0,
+   "notional_usd": 1369.76,
+   "cost_bps": 6.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-11-28",
+   "opened_at": "2026-11-28 12:35Z",
+   "start_ts": 1795867200,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-btctrend-2026-11-28 12:35Z-BTC-USD"
   }
  ],
  "last_fx": {
-  "BTC-USD": [],
-  "ETH-USD": [
+  "BTC-USD": [
    "breakdown_20h"
   ],
-  "SOL-USD": [
-   "breakdown_20h"
-  ],
+  "ETH-USD": [],
+  "SOL-USD": [],
   "XRP-USD": [],
   "BNB-USD": [],
   "DOGE-USD": [],
-  "ADA-USD": [
+  "ADA-USD": [],
+  "AVAX-USD": [],
+  "LINK-USD": [
    "breakdown_20h"
   ],
-  "AVAX-USD": [
-   "breakdown_20h"
-  ],
-  "LINK-USD": [],
   "LTC-USD": [],
   "DOT-USD": [
    "breakdown_20h"
