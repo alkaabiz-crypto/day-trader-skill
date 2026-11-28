@@ -10311,18 +10311,16 @@
   "BNB-USD": [],
   "DOGE-USD": [],
   "ADA-USD": [],
-  "AVAX-USD": [
+  "AVAX-USD": [],
+  "LINK-USD": [],
+  "LTC-USD": [
    "breakdown_20h"
   ],
-  "LINK-USD": [],
-  "LTC-USD": [],
   "DOT-USD": [
    "oversold",
    "oversold_bounce"
   ],
-  "BCH-USD": [
-   "breakout_20d"
-  ],
+  "BCH-USD": [],
   "EURUSD=X": [
    "oversold_bounce"
   ],
