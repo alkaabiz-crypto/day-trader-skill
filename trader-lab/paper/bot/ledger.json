@@ -10281,6 +10281,26 @@
    "status": "open",
    "setup": "20-hour closing-low breakdown",
    "id": "F-btctrend-2026-11-28 18:35Z-LTC-USD"
+  },
+  {
+   "symbol": "BCH-USD",
+   "side": "buy",
+   "entry_est": 208.0500030517578,
+   "stop": 205.32857186453683,
+   "target": 213.49286542619978,
+   "risk_usd": 10.0,
+   "notional_usd": 764.49,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-11-28",
+   "opened_at": "2026-11-28 19:34Z",
+   "start_ts": 1795892400,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-11-28 19:34Z-BCH-USD"
   }
  ],
  "last_fx": {
@@ -10288,23 +10308,25 @@
   "ETH-USD": [],
   "SOL-USD": [],
   "XRP-USD": [],
-  "BNB-USD": [],
+  "BNB-USD": [
+   "reclaim_ma20"
+  ],
   "DOGE-USD": [],
   "ADA-USD": [
    "breakdown_20h"
   ],
-  "AVAX-USD": [
+  "AVAX-USD": [],
+  "LINK-USD": [
    "breakdown_20h"
   ],
-  "LINK-USD": [],
-  "LTC-USD": [
-   "breakdown_20h"
-  ],
+  "LTC-USD": [],
   "DOT-USD": [
    "oversold",
-   "breakdown_20h"
+   "oversold_bounce"
   ],
-  "BCH-USD": [],
+  "BCH-USD": [
+   "reclaim_ma20"
+  ],
   "EURUSD=X": [
    "oversold_bounce"
   ],
