@@ -9953,9 +9953,14 @@
    "date": "2026-11-28",
    "opened_at": "2026-11-28 10:35Z",
    "start_ts": 1795860000,
-   "status": "open",
+   "status": "closed",
    "setup": "reclaimed the 20-hour average",
-   "id": "F-live-2026-11-28 10:35Z-BCH-USD"
+   "id": "F-live-2026-11-28 10:35Z-BCH-USD",
+   "entry": 206.770004,
+   "exit": 204.638571,
+   "how": "stop",
+   "pnl_usd": -10.76,
+   "closed_at": "2026-11-28 14:02Z"
   },
   {
    "symbol": "SOL-USD",
@@ -10116,27 +10121,126 @@
    "status": "open",
    "setup": "20-hour closing-low breakdown",
    "id": "F-btctrend-2026-11-28 12:35Z-BTC-USD"
+  },
+  {
+   "symbol": "XRP-USD",
+   "side": "sell",
+   "entry_est": 0.9341999888420105,
+   "stop": 0.9422249985592706,
+   "target": 0.9181499694074903,
+   "risk_usd": 10.0,
+   "notional_usd": 1164.11,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-11-28",
+   "opened_at": "2026-11-28 14:03Z",
+   "start_ts": 1795874400,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-live-2026-11-28 14:03Z-XRP-USD"
+  },
+  {
+   "symbol": "DOGE-USD",
+   "side": "sell",
+   "entry_est": 0.05624999850988388,
+   "stop": 0.056840356306305954,
+   "target": 0.05506928291703973,
+   "risk_usd": 10.0,
+   "notional_usd": 952.81,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-11-28",
+   "opened_at": "2026-11-28 14:03Z",
+   "start_ts": 1795874400,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-live-2026-11-28 14:03Z-DOGE-USD"
+  },
+  {
+   "symbol": "XRP-USD",
+   "side": "sell",
+   "entry_est": 0.9341999888420105,
+   "stop": 0.9422249985592706,
+   "target": 0.9181499694074903,
+   "risk_usd": 10.0,
+   "notional_usd": 1164.11,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-11-28",
+   "opened_at": "2026-11-28 14:03Z",
+   "start_ts": 1795874400,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-btctrend-2026-11-28 14:03Z-XRP-USD"
+  },
+  {
+   "symbol": "DOGE-USD",
+   "side": "sell",
+   "entry_est": 0.05624999850988388,
+   "stop": 0.056840356306305954,
+   "target": 0.05506928291703973,
+   "risk_usd": 10.0,
+   "notional_usd": 952.81,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-11-28",
+   "opened_at": "2026-11-28 14:03Z",
+   "start_ts": 1795874400,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-btctrend-2026-11-28 14:03Z-DOGE-USD"
   }
  ],
  "last_fx": {
   "BTC-USD": [
    "breakdown_20h"
   ],
-  "ETH-USD": [],
-  "SOL-USD": [],
-  "XRP-USD": [],
+  "ETH-USD": [
+   "oversold",
+   "breakdown_20h"
+  ],
+  "SOL-USD": [
+   "breakdown_20h"
+  ],
+  "XRP-USD": [
+   "breakdown_20h"
+  ],
   "BNB-USD": [],
-  "DOGE-USD": [],
-  "ADA-USD": [],
-  "AVAX-USD": [],
+  "DOGE-USD": [
+   "breakdown_20h"
+  ],
+  "ADA-USD": [
+   "breakdown_20h"
+  ],
+  "AVAX-USD": [
+   "oversold",
+   "breakdown_20h"
+  ],
   "LINK-USD": [
    "breakdown_20h"
   ],
-  "LTC-USD": [],
-  "DOT-USD": [
+  "LTC-USD": [
    "breakdown_20h"
   ],
-  "BCH-USD": [],
+  "DOT-USD": [
+   "oversold",
+   "breakdown_20h"
+  ],
+  "BCH-USD": [
+   "breakdown_20h"
+  ],
   "EURUSD=X": [
    "oversold_bounce"
   ],
