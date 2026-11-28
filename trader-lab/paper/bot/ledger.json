@@ -10308,24 +10308,20 @@
   "ETH-USD": [],
   "SOL-USD": [],
   "XRP-USD": [],
-  "BNB-USD": [
-   "reclaim_ma20"
-  ],
+  "BNB-USD": [],
   "DOGE-USD": [],
-  "ADA-USD": [
+  "ADA-USD": [],
+  "AVAX-USD": [
    "breakdown_20h"
   ],
-  "AVAX-USD": [],
-  "LINK-USD": [
-   "breakdown_20h"
-  ],
+  "LINK-USD": [],
   "LTC-USD": [],
   "DOT-USD": [
    "oversold",
    "oversold_bounce"
   ],
   "BCH-USD": [
-   "reclaim_ma20"
+   "breakout_20d"
   ],
   "EURUSD=X": [
    "oversold_bounce"
