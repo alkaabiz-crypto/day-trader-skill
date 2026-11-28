@@ -10201,26 +10201,44 @@
    "status": "open",
    "setup": "20-hour closing-low breakdown",
    "id": "F-btctrend-2026-11-28 14:03Z-DOGE-USD"
+  },
+  {
+   "symbol": "BNB-USD",
+   "side": "buy",
+   "entry_est": 552.1599731445312,
+   "stop": 548.122824532645,
+   "target": 560.2342703683036,
+   "risk_usd": 10.0,
+   "notional_usd": 1367.7,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-11-28",
+   "opened_at": "2026-11-28 16:35Z",
+   "start_ts": 1795881600,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-11-28 16:35Z-BNB-USD"
   }
  ],
  "last_fx": {
   "BTC-USD": [],
-  "ETH-USD": [
-   "oversold_bounce"
-  ],
+  "ETH-USD": [],
   "SOL-USD": [],
   "XRP-USD": [],
-  "BNB-USD": [],
+  "BNB-USD": [
+   "reclaim_ma20"
+  ],
   "DOGE-USD": [],
   "ADA-USD": [],
-  "AVAX-USD": [
-   "oversold_bounce"
-  ],
+  "AVAX-USD": [],
   "LINK-USD": [],
   "LTC-USD": [],
   "DOT-USD": [
    "oversold",
-   "oversold_bounce"
+   "breakdown_20h"
   ],
   "BCH-USD": [],
   "EURUSD=X": [
