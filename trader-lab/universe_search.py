@@ -476,7 +476,90 @@ def g_entry_exit(A):
                     yield "ee:" + name, {"tp": tp, "sl": sl, "T": T}, ("ret", pos, ex)
 
 
-GENERATORS = [g_ma, g_sr, g_cb, g_filter, g_obv, g_osc, g_entry_exit]
+# ---------------------------------------------------------------- families added 2026-11-28 (pre-registered)
+# kama    Kaufman (1995, "Smarter Trading"): the adaptive moving average and its efficiency ratio (net move
+#         over path length). Long/short on the close vs KAMA with a band; and an MA(5/50) crossover taken
+#         only when the efficiency ratio says the market is trending.
+# credit  Gilchrist & Zakrajsek (2012, AER) credit spreads lead activity and stocks: risk-on when high yield
+#         (HYG) beats Treasuries (IEF), i.e. HYG/IEF above its moving average. Data from 2007; before that
+#         the signal is flat (0).
+# dollar  oil and the dollar move opposite (e.g. Akram 2009, Energy Economics): long when the dollar (UUP)
+#         is below its moving average. Data from 2007; flat before. Run on every asset; oil is the target.
+# Grids fixed here, before any run; judged after 2014 with the same Reality Check / SPA as every rule.
+
+def kama(c, n, fast=2, slow=30):
+    """Kaufman's adaptive moving average and efficiency ratio (both use data up to each close)."""
+    c = np.asarray(c, float)
+    er = np.zeros(len(c))
+    if len(c) > n:
+        change = np.abs(c[n:] - c[:-n])
+        vol = np.convolve(np.abs(np.diff(c)), np.ones(n), "valid")
+        er[n:] = np.where(vol > 0, change / np.where(vol > 0, vol, 1.0), 0.0)
+    fs, ss = 2.0 / (fast + 1), 2.0 / (slow + 1)
+    sc = (er * (fs - ss) + ss) ** 2
+    k = np.full(len(c), np.nan)
+    if len(c) > n:
+        k[n] = c[n]
+        for i in range(n + 1, len(c)):
+            k[i] = k[i - 1] + sc[i] * (c[i] - k[i - 1])
+    return k, er
+
+
+def g_kama(A):
+    c = A["c"]
+    f5, s50 = sma(c, 5), sma(c, 50)
+    for n in (10, 20, 30):
+        k, er = kama(c, n)
+        for b in (0.0, 0.005, 0.01, 0.02):
+            yield "kama", {"n": n, "b": b}, ffill_pos(c > k * (1 + b), c < k * (1 - b))
+        for e in (0.2, 0.3, 0.4):
+            trend = er > e
+            yield "kama_er", {"n": n, "er": e}, ffill_pos((f5 > s50) & trend, (f5 < s50) & trend)
+
+
+_EXT = {}
+
+
+def ext_close(sym, dates):
+    """Dividend-adjusted close of another symbol aligned to dates (NaN where missing)."""
+    if sym not in _EXT:
+        D = daily.load(sym)
+        _EXT[sym] = dict(zip(D["d"], D["a"])) if D else {}
+    m = _EXT[sym]
+    return np.array([m.get(d, np.nan) for d in dates], float)
+
+
+def ratio_signals(name, x, sign, ns=(20, 50, 100, 200)):
+    """x: a series (NaN = no data); sign +1: long when x is above its SMA, -1: long when below."""
+    x = np.asarray(x, float)
+    idx = np.where(~np.isnan(x))[0]
+    start = idx[0] if len(idx) else len(x)
+    xf = x.copy()
+    for i in range(start + 1, len(xf)):            # carry the last known value over missing days
+        if np.isnan(xf[i]):
+            xf[i] = xf[i - 1]
+    xf[:start] = xf[start] if start < len(x) else 0.0
+    for n in ns:
+        m = sma(xf, n)
+        valid = np.zeros(len(x), bool)
+        valid[start + n:] = True
+        above = valid & (xf > np.nan_to_num(m))
+        below = valid & (xf < np.nan_to_num(m))
+        lng, sht = (above, below) if sign > 0 else (below, above)
+        sig = ffill_pos(lng, sht)
+        sig[~valid] = 0.0
+        yield name, {"n": n}, sig
+
+
+def g_credit(A):
+    yield from ratio_signals("credit", ext_close("HYG", A["d"]) / ext_close("IEF", A["d"]), +1)
+
+
+def g_dollar(A):
+    yield from ratio_signals("dollar", ext_close("UUP", A["d"]), -1)
+
+
+GENERATORS = [g_ma, g_sr, g_cb, g_filter, g_obv, g_osc, g_entry_exit, g_kama, g_credit, g_dollar]
 
 
 # ---------------------------------------------------------------- execution
