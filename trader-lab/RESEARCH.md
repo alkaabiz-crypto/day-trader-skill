@@ -1880,3 +1880,39 @@ the New York session, and 20 daily patterns on 30 markets. Nothing passes (bar: 
 - **Ridge combo:** in-sample t +3.85 (BTC UTC) and +3.86 (BTC NY), then judged t -2.18 and -1.87 after 2025.
   The model fit the past and did not carry forward.
 - No test is Benjamini-Hochberg significant. Candle shapes, alone or combined, have no edge after costs here.
+
+### 2026-11-28 (weekend deep-dive): KAMA, credit spreads and the dollar added to the universe search (`universe_search.py`). No pass
+
+Three families, pre-registered and committed before the run (grids in the code comment, 58 rules per asset,
+each long/short and long/flat where it applies):
+
+- **kama**: Kaufman's adaptive moving average and efficiency ratio (Kaufman, *Smarter Trading*, 1995;
+  [overview](https://school.stockcharts.com/doku.php?id=technical_indicators:kaufman_s_adaptive_moving_average)).
+  Close vs KAMA(10/20/30) with 0-2% bands; MA(5/50) crossovers only when the efficiency ratio > 0.2/0.3/0.4.
+- **credit**: Gilchrist & Zakrajsek (2012, AER, [paper](https://www.aeaweb.org/articles?id=10.1257/aer.102.4.1692)),
+  credit spreads lead activity and stocks: long when HYG/IEF is above its 20-200 day average (data from 2007).
+- **dollar** (oil target): oil and the dollar move opposite (Akram 2009, Energy Economics,
+  [paper](https://doi.org/10.1016/j.eneco.2009.05.016)): long when UUP is below its 20-200 day average.
+
+Whole universe this run: 148,332 rule tests (24,722 per asset on SPY, QQQ, IWM, DIA, USO, BNO), judged after
+2014 only, Jensen's alpha vs buy-and-hold, after costs.
+
+| asset | best alpha t after 2014 | SPA p | Romano-Wolf critical t | rules above it | new families: positive / t >= 3 |
+|---|---|---|---|---|---|
+| SPY | 3.77 | 0.374 | 5.07 | 0 | 45 of 58 / 0 |
+| QQQ | 3.86 | 0.354 | 5.11 | 0 | 48 of 58 / 1 (a dollar rule) |
+| IWM | 2.99 | 0.918 | 5.07 | 0 | 22 of 58 / 0 |
+| DIA | 4.01 | 0.284 | 5.53 | 0 | 36 of 58 / 0 |
+| USO | 3.14 | 0.866 | 5.02 | 0 | 42 of 58 / 0 |
+| BNO | 3.07 | 0.898 | 4.96 | 0 | 42 of 58 / 0 |
+
+Reading: nothing passes the SPA / Romano-Wolf gate on any asset, and the best rules after 2014 mostly had
+negative in-sample t (luck of the draw). The rules chosen before 2015 decayed (top-20 averaged t 0.27 to 1.08
+after). Credit and dollar timing were positive after 2014 on all 8 settings for USO (and credit on all 8 for
+BNO), but none reaches t 3, and oil funds lost to roll costs, so being out of oil "beats" them: not an edge.
+The one QQQ dollar rule at t >= 3 is one of 348 new tests, well short of the Romano-Wolf bar.
+
+Running totals (this run): stocks 98,888 universe tests, oil 49,444; plus the lab's hand-built rules (about
+300 stocks, 293 oil). Passed every gate: 0. Next in the queue: credit timing as a hand-built, single
+pre-registered rule on paper (one test, no snooping penalty), and CPI days once a release calendar is reachable.
+Research, not financial advice.
