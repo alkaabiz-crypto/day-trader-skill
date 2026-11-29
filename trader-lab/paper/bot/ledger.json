@@ -10451,36 +10451,68 @@
    "status": "open",
    "setup": "reclaimed the 20-hour average",
    "id": "F-live-2026-11-29 06:35Z-DOGE-USD"
+  },
+  {
+   "symbol": "DOT-USD",
+   "side": "sell",
+   "entry_est": 0.6341000199317932,
+   "stop": 0.6405821655477796,
+   "target": 0.6211357286998204,
+   "risk_usd": 10.0,
+   "notional_usd": 978.23,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-11-29",
+   "opened_at": "2026-11-29 08:35Z",
+   "start_ts": 1795939200,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-live-2026-11-29 08:35Z-DOT-USD"
+  },
+  {
+   "symbol": "DOT-USD",
+   "side": "sell",
+   "entry_est": 0.6341000199317932,
+   "stop": 0.6405821655477796,
+   "target": 0.6211357286998204,
+   "risk_usd": 10.0,
+   "notional_usd": 978.23,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-11-29",
+   "opened_at": "2026-11-29 08:35Z",
+   "start_ts": 1795939200,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-btctrend-2026-11-29 08:35Z-DOT-USD"
   }
  ],
  "last_fx": {
-  "BTC-USD": [
-   "reclaim_ma20"
+  "BTC-USD": [],
+  "ETH-USD": [],
+  "SOL-USD": [],
+  "XRP-USD": [
+   "breakdown_20h"
   ],
-  "ETH-USD": [
-   "reclaim_ma20"
+  "BNB-USD": [],
+  "DOGE-USD": [],
+  "ADA-USD": [
+   "breakdown_20h"
   ],
-  "SOL-USD": [
-   "reclaim_ma20"
-  ],
-  "XRP-USD": [],
-  "BNB-USD": [
-   "reclaim_ma20"
-  ],
-  "DOGE-USD": [
-   "reclaim_ma20"
-  ],
-  "ADA-USD": [],
-  "AVAX-USD": [
-   "reclaim_ma20"
-  ],
-  "LINK-USD": [
-   "breakout_20d"
-  ],
+  "AVAX-USD": [],
+  "LINK-USD": [],
   "LTC-USD": [
-   "reclaim_ma20"
+   "breakdown_20h"
   ],
-  "DOT-USD": [],
+  "DOT-USD": [
+   "breakdown_20h"
+  ],
   "BCH-USD": [],
   "EURUSD=X": [
    "oversold_bounce"
