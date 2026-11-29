@@ -10778,9 +10778,14 @@
    "date": "2026-11-29",
    "opened_at": "2026-11-29 15:35Z",
    "start_ts": 1795964400,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-high breakout",
-   "id": "F-live-2026-11-29 15:35Z-DOGE-USD"
+   "id": "F-live-2026-11-29 15:35Z-DOGE-USD",
+   "entry": 0.05777,
+   "exit": 0.057017,
+   "how": "stop",
+   "pnl_usd": -10.73,
+   "closed_at": "2026-11-29 22:34Z"
   },
   {
    "symbol": "BCH-USD",
@@ -10818,9 +10823,14 @@
    "date": "2026-11-29",
    "opened_at": "2026-11-29 17:35Z",
    "start_ts": 1795971600,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-high breakout",
-   "id": "F-live-2026-11-29 17:35Z-DOT-USD"
+   "id": "F-live-2026-11-29 17:35Z-DOT-USD",
+   "entry": 0.6417,
+   "exit": 0.633579,
+   "how": "stop",
+   "pnl_usd": -10.79,
+   "closed_at": "2026-11-29 22:34Z"
   },
   {
    "symbol": "ADA-USD",
@@ -10838,9 +10848,14 @@
    "date": "2026-11-29",
    "opened_at": "2026-11-29 17:35Z",
    "start_ts": 1795971600,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-high breakout",
-   "id": "F-live-2026-11-29 17:35Z-ADA-USD"
+   "id": "F-live-2026-11-29 17:35Z-ADA-USD",
+   "entry": 0.14567,
+   "exit": 0.143644,
+   "how": "stop",
+   "pnl_usd": -11.24,
+   "closed_at": "2026-11-29 22:34Z"
   },
   {
    "symbol": "BNB-USD",
@@ -10858,9 +10873,14 @@
    "date": "2026-11-29",
    "opened_at": "2026-11-29 18:35Z",
    "start_ts": 1795975200,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-high breakout",
-   "id": "F-live-2026-11-29 18:35Z-BNB-USD"
+   "id": "F-live-2026-11-29 18:35Z-BNB-USD",
+   "entry": 553.700012,
+   "exit": 548.348897,
+   "how": "stop",
+   "pnl_usd": -11.77,
+   "closed_at": "2026-11-29 22:34Z"
   },
   {
    "symbol": "BTC-USD",
@@ -10878,9 +10898,14 @@
    "date": "2026-11-29",
    "opened_at": "2026-11-29 19:35Z",
    "start_ts": 1795978800,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-high breakout",
-   "id": "F-live-2026-11-29 19:35Z-BTC-USD"
+   "id": "F-live-2026-11-29 19:35Z-BTC-USD",
+   "entry": 60571.960938,
+   "exit": 59802.271903,
+   "how": "stop",
+   "pnl_usd": -10.6,
+   "closed_at": "2026-11-29 22:34Z"
   },
   {
    "symbol": "ETH-USD",
@@ -10898,9 +10923,14 @@
    "date": "2026-11-29",
    "opened_at": "2026-11-29 19:35Z",
    "start_ts": 1795978800,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-high breakout",
-   "id": "F-live-2026-11-29 19:35Z-ETH-USD"
+   "id": "F-live-2026-11-29 19:35Z-ETH-USD",
+   "entry": 1670.140015,
+   "exit": 1646.080366,
+   "how": "stop",
+   "pnl_usd": -10.26,
+   "closed_at": "2026-11-29 22:34Z"
   }
  ],
  "last_fx": {
