@@ -9,6 +9,7 @@ BOOKS = {  # cfg = (step ATR, extra orders, lot mult, gap growth, tp ATR, stop A
  'GBPUSD_MON':  dict(kind='fx', p='GBPUSD', sig='MON', d=1, hold=1, lot=0.01, spr=0.00015, slp=0.00002, cfg=(0.5, 1, 2.0, 1.0, 0.1, 1.0)),
  'EURUSD_IBS':  dict(kind='fx', p='EURUSD', sig='IBS', d=1, hold='up', lot=0.01, spr=0.00012, slp=0.00002, cfg=(0.75, 4, 2.0, 1.0, 0.1, 0.0)),
  'USDJPY_DN3':  dict(kind='fx', p='USDJPY', sig='DN3', d=1, hold='up', lot=0.01, spr=0.013, slp=0.002, cfg=(0.75, 3, 1.0, 1.0, 0.2, 2.5)),
+ 'USDCAD_RSI2': dict(kind='fx', p='USDCAD', sig='RSI2', d=1, hold='up', lot=0.01, spr=0.00022, slp=0.00002, cfg=(0.75, 1, 2.0, 1.0, 0.0, 1.5)),
  'ETH_VOLSP':   dict(kind='eth', sig='VOLSP', d=1, hold='up', lot=0.1, spr=1.5e-4, slp=1e-4, cfg=(0.2, 2, 1.5, 1.0, 0.2, 2.5)),
  'ETH_IBSS':    dict(kind='eth', sig='IBSS', d=-1, hold='up', lot=0.1, spr=1.5e-4, slp=1e-4, cfg=(0.75, 4, 2.0, 1.5, 0.1, 0.5)),
  'USTEC_BO20':  dict(kind='idx', p='NSXUSD', y='^NDX', sig='BO20', d=1, hold=5, lot=0.05, spr=1.30, slp=0.30, cfg=(0.1, 2, 1.0, 1.5, 0.1, 1.0)),
@@ -50,6 +51,9 @@ def signals(b, D):
     if n == 'IBS': s = ibs < 0.2
     elif n == 'IBSS': s = ibs > 0.8
     elif n == 'DN3': s = dn & dn.shift(1, fill_value=False) & dn.shift(2, fill_value=False)
+    elif n == 'RSI2':
+        ch = c.diff().fillna(0); u = ch.clip(lower=0).ewm(alpha=0.5, adjust=False).mean(); dd = (-ch).clip(lower=0).ewm(alpha=0.5, adjust=False).mean()
+        s = (dd > 0) & ((100 - 100 / (1 + u / dd)) < 10) & (pd.Series(np.arange(len(c)), index=c.index) >= 20)
     elif n == 'MON': s = pd.Series(D.index.dayofweek == 4, index=D.index)
     elif n == 'VOLSP': s = (tr.rolling(5).mean() > 1.5 * tr.rolling(50).mean()) & dn
     elif n == 'BO20': s = c > h.rolling(20).max().shift()
@@ -77,7 +81,7 @@ def run(name, b):
         if xi >= len(t): xi = -1
         px0 = o[e]
         if b['kind'] == 'eth': spr, slp, cv = b['spr'] * px0 * SPM, b['slp'] * px0 * SPM, 1.0
-        elif b['kind'] == 'fx': spr, slp, cv = b['spr'] * SPM, b['slp'] * SPM, (100000.0 / px0 if b['p'] == 'USDJPY' else 100000.0)
+        elif b['kind'] == 'fx': spr, slp, cv = b['spr'] * SPM, b['slp'] * SPM, (100000.0 / px0 if b['p'] in ('USDJPY', 'USDCAD') else 100000.0)
         else: spr, slp, cv = b['spr'] * SPM, b['slp'] * SPM, 1.0
         xb, p, w, n = basket(o, h, l, c, e, d, float(A.iloc[k]), spr, slp, cv, lots, st, g, sl, True, tp, xi, 0, ok, 0)
         f = 1.0 if b['kind'] == 'fx' else P_NOW / o[e]

@@ -32,3 +32,11 @@ This uses my own engine (research/audit_recheck/), histdata FX/US500/USTEC (FX d
 - 2012-23: NOT reproduced. With ETH data from Aug 2017, the Dec 2017-Jan 2018 ETH crash makes ETH_VOLSP lose $250 in 2017 and $147 in 2018. 2017 ends at -$95 for the mix, and the worst drop is **$620 (closed) to $939**. Claimed: drop $212 and no losing year. If ETH is started in 2019, my numbers match the claim (2017 +141, 2018 +246, drop $118-386). So the research almost certainly had no ETH data for 2017-18.
 - With 2x costs: 2024+ $351/yr, drop $74-208. Pre-2024: drop $622-942, with 2012 and 2017 losing.
 - Without the 2 ETH bots (5 bots): 2012-23 $218/yr, drop $115-383. 2024+ $295/yr, drop $68-117.
+
+## Re-check of the REVISED 7-bot mix (ETH_VOLSP dropped, USDCAD_RSI2 added), Nov 29 2026, 23:00 UTC
+This uses the same independent engine with ETH data from Aug 2017. The USDCAD data check passed: the 8:30 spike lands in January and July, and the data matches 1/6C=F with 0.93 correlation and no shift.
+- Years: 2012 +220, 2013 +281, 2014 +156, 2015 +235, 2016 +285, 2017 +133, 2018 +284, 2019 +133, 2020 +618, 2021 +212, 2022 +356, 2023 +298, 2024 +368, 2025 +369, 2026 +204 (to 13 Nov). **No losing year: REPRODUCED.**
+- 2012-23: +$268/yr, 92% won, worst drop $138 (closed baskets) to $407 (every open basket at its worst on the same day). Claimed $212, which sits inside that range.
+- 2024+: **+$329/yr** (claimed $298), 93% won, worst drop $82-131. REPRODUCED.
+- ETH_IBSS in 2017-18: 94 baskets, +$3, worst basket -$18. The crash does not hurt it.
+- With 2x costs: no losing year (2012 +7). 2012-23 $210/yr with a $187-464 drop, 2024+ $295/yr with an $84-134 drop.
