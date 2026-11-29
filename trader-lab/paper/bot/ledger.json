@@ -10301,6 +10301,26 @@
    "status": "open",
    "setup": "reclaimed the 20-hour average",
    "id": "F-live-2026-11-28 19:34Z-BCH-USD"
+  },
+  {
+   "symbol": "DOT-USD",
+   "side": "sell",
+   "entry_est": 0.6338000297546387,
+   "stop": 0.6401643242154803,
+   "target": 0.6210714408329555,
+   "risk_usd": 10.0,
+   "notional_usd": 995.87,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-11-29",
+   "opened_at": "2026-11-29 00:34Z",
+   "start_ts": 1795899600,
+   "status": "open",
+   "setup": "oversold (RSI under 30), 20-hour closing-low breakdown",
+   "id": "F-btctrend-2026-11-29 00:34Z-DOT-USD"
   }
  ],
  "last_fx": {
@@ -10311,16 +10331,20 @@
   "BNB-USD": [],
   "DOGE-USD": [],
   "ADA-USD": [],
-  "AVAX-USD": [],
-  "LINK-USD": [],
-  "LTC-USD": [
+  "AVAX-USD": [
    "breakdown_20h"
   ],
+  "LINK-USD": [
+   "breakdown_20h"
+  ],
+  "LTC-USD": [],
   "DOT-USD": [
    "oversold",
-   "oversold_bounce"
+   "breakdown_20h"
   ],
-  "BCH-USD": [],
+  "BCH-USD": [
+   "breakout_20d"
+  ],
   "EURUSD=X": [
    "oversold_bounce"
   ],
