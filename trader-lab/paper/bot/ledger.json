@@ -10636,10 +10636,51 @@
    "status": "open",
    "setup": "20-hour closing-low breakdown",
    "id": "F-btctrend-2026-11-29 09:35Z-ETH-USD"
+  },
+  {
+   "symbol": "BCH-USD",
+   "side": "sell",
+   "entry_est": 203.64999389648438,
+   "stop": 206.82678059169226,
+   "target": 197.29642050606864,
+   "risk_usd": 10.0,
+   "notional_usd": 641.06,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-11-29",
+   "opened_at": "2026-11-29 11:35Z",
+   "start_ts": 1795950000,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-live-2026-11-29 11:35Z-BCH-USD"
+  },
+  {
+   "symbol": "BCH-USD",
+   "side": "sell",
+   "entry_est": 203.64999389648438,
+   "stop": 206.82678059169226,
+   "target": 197.29642050606864,
+   "risk_usd": 10.0,
+   "notional_usd": 641.06,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-11-29",
+   "opened_at": "2026-11-29 11:35Z",
+   "start_ts": 1795950000,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-btctrend-2026-11-29 11:35Z-BCH-USD"
   }
  ],
  "last_fx": {
   "BTC-USD": [
+   "oversold",
    "breakdown_20h"
   ],
   "ETH-USD": [
@@ -10676,7 +10717,9 @@
    "oversold",
    "breakdown_20h"
   ],
-  "BCH-USD": [],
+  "BCH-USD": [
+   "breakdown_20h"
+  ],
   "EURUSD=X": [
    "oversold_bounce"
   ],
