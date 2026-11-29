@@ -10593,9 +10593,14 @@
    "date": "2026-11-29",
    "opened_at": "2026-11-29 09:35Z",
    "start_ts": 1795942800,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-live-2026-11-29 09:35Z-ETH-USD"
+   "id": "F-live-2026-11-29 09:35Z-ETH-USD",
+   "entry": 1624.349976,
+   "exit": 1637.065656,
+   "how": "stop",
+   "pnl_usd": -10.74,
+   "closed_at": "2026-11-29 12:34Z"
   },
   {
    "symbol": "AVAX-USD",
@@ -10633,9 +10638,14 @@
    "date": "2026-11-29",
    "opened_at": "2026-11-29 09:35Z",
    "start_ts": 1795942800,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-btctrend-2026-11-29 09:35Z-ETH-USD"
+   "id": "F-btctrend-2026-11-29 09:35Z-ETH-USD",
+   "entry": 1624.349976,
+   "exit": 1637.065656,
+   "how": "stop",
+   "pnl_usd": -10.74,
+   "closed_at": "2026-11-29 12:34Z"
   },
   {
    "symbol": "BCH-USD",
@@ -10676,50 +10686,81 @@
    "status": "open",
    "setup": "20-hour closing-low breakdown",
    "id": "F-btctrend-2026-11-29 11:35Z-BCH-USD"
+  },
+  {
+   "symbol": "SOL-USD",
+   "side": "buy",
+   "entry_est": 70.43000030517578,
+   "stop": 69.57928657531738,
+   "target": 72.13142776489258,
+   "risk_usd": 10.0,
+   "notional_usd": 827.89,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-11-29",
+   "opened_at": "2026-11-29 12:35Z",
+   "start_ts": 1795953600,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-11-29 12:35Z-SOL-USD"
+  },
+  {
+   "symbol": "LINK-USD",
+   "side": "buy",
+   "entry_est": 9.14799976348877,
+   "stop": 9.013749837875366,
+   "target": 9.416499614715576,
+   "risk_usd": 10.0,
+   "notional_usd": 681.42,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-11-29",
+   "opened_at": "2026-11-29 12:35Z",
+   "start_ts": 1795953600,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-11-29 12:35Z-LINK-USD"
   }
  ],
  "last_fx": {
   "BTC-USD": [
-   "oversold",
-   "breakdown_20h"
+   "oversold_bounce"
   ],
   "ETH-USD": [
-   "oversold",
-   "breakdown_20h"
+   "oversold_bounce"
   ],
   "SOL-USD": [
-   "breakdown_20h"
+   "reclaim_ma20"
   ],
   "XRP-USD": [
-   "oversold",
-   "breakdown_20h"
+   "oversold_bounce"
   ],
   "BNB-USD": [
-   "oversold",
-   "breakdown_20h"
+   "oversold_bounce"
   ],
-  "DOGE-USD": [
-   "breakdown_20h"
-  ],
+  "DOGE-USD": [],
   "ADA-USD": [
-   "oversold",
-   "breakdown_20h"
+   "oversold_bounce"
   ],
   "AVAX-USD": [
-   "oversold",
-   "breakdown_20h"
+   "oversold_bounce"
   ],
-  "LINK-USD": [],
+  "LINK-USD": [
+   "reclaim_ma20"
+  ],
   "LTC-USD": [
    "breakdown_20h"
   ],
   "DOT-USD": [
-   "oversold",
-   "breakdown_20h"
+   "oversold_bounce"
   ],
-  "BCH-USD": [
-   "breakdown_20h"
-  ],
+  "BCH-USD": [],
   "EURUSD=X": [
    "oversold_bounce"
   ],
