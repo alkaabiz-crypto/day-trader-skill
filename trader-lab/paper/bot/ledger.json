@@ -10008,9 +10008,14 @@
    "date": "2026-11-28",
    "opened_at": "2026-11-28 11:37Z",
    "start_ts": 1795863600,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-live-2026-11-28 11:37Z-SOL-USD"
+   "id": "F-live-2026-11-28 11:37Z-SOL-USD",
+   "entry": 70.68,
+   "exit": 69.329287,
+   "how": "target",
+   "pnl_usd": 17.99,
+   "closed_at": "2026-11-29 10:34Z"
   },
   {
    "symbol": "ADA-USD",
@@ -10053,9 +10058,14 @@
    "date": "2026-11-28",
    "opened_at": "2026-11-28 11:37Z",
    "start_ts": 1795863600,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-btctrend-2026-11-28 11:37Z-SOL-USD"
+   "id": "F-btctrend-2026-11-28 11:37Z-SOL-USD",
+   "entry": 70.68,
+   "exit": 69.329287,
+   "how": "target",
+   "pnl_usd": 17.99,
+   "closed_at": "2026-11-29 10:34Z"
   },
   {
    "symbol": "ADA-USD",
@@ -10633,6 +10643,7 @@
    "breakdown_20h"
   ],
   "ETH-USD": [
+   "oversold",
    "breakdown_20h"
   ],
   "SOL-USD": [
@@ -10643,6 +10654,7 @@
    "breakdown_20h"
   ],
   "BNB-USD": [
+   "oversold",
    "breakdown_20h"
   ],
   "DOGE-USD": [
