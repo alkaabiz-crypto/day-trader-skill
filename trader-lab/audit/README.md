@@ -25,3 +25,10 @@ histdata 1-min data was downloaded fresh and loaded as New York local time with 
 
 ## Still open (needs Hazza's PC)
 - The Exness US500 spread at 16:10 NY and Exness's own BTC D1 bars have not been checked. Export them from MT5 when the PC is on.
+
+## Independent re-check of the 7-bot minimum-lot mix (Nov 29 2026, 23:00 UTC)
+This uses my own engine (research/audit_recheck/), histdata FX/US500/USTEC (FX data check passed: the 8:30 NY spike lands in January and July, and the data matches CME futures with 0.96 correlation and no shift), Yahoo official index daily bars, Binance ETH 1-min from Aug 2017, today's price for index and ETH, and the paper's costs and rules.
+- 2024+: +$380/yr, 94% won, worst drop $67 (closed) to $207 (every basket at its worst). Claimed: $358/yr, drop $208. REPRODUCED.
+- 2012-23: NOT reproduced. With ETH data from Aug 2017, the Dec 2017-Jan 2018 ETH crash makes ETH_VOLSP lose $250 in 2017 and $147 in 2018. 2017 ends at -$95 for the mix, and the worst drop is **$620 (closed) to $939**. Claimed: drop $212 and no losing year. If ETH is started in 2019, my numbers match the claim (2017 +141, 2018 +246, drop $118-386). So the research almost certainly had no ETH data for 2017-18.
+- With 2x costs: 2024+ $351/yr, drop $74-208. Pre-2024: drop $622-942, with 2012 and 2017 losing.
+- Without the 2 ETH bots (5 bots): 2012-23 $218/yr, drop $115-383. 2024+ $295/yr, drop $68-117.
