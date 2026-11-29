@@ -10861,23 +10861,85 @@
    "status": "open",
    "setup": "20-hour closing-high breakout",
    "id": "F-live-2026-11-29 18:35Z-BNB-USD"
+  },
+  {
+   "symbol": "BTC-USD",
+   "side": "buy",
+   "entry_est": 60562.578125,
+   "stop": 59802.27190290178,
+   "target": 62083.19056919643,
+   "risk_usd": 10.0,
+   "notional_usd": 796.56,
+   "cost_bps": 6.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-11-29",
+   "opened_at": "2026-11-29 19:35Z",
+   "start_ts": 1795978800,
+   "status": "open",
+   "setup": "20-hour closing-high breakout",
+   "id": "F-live-2026-11-29 19:35Z-BTC-USD"
+  },
+  {
+   "symbol": "ETH-USD",
+   "side": "buy",
+   "entry_est": 1670.510009765625,
+   "stop": 1646.080365862165,
+   "target": 1719.3692975725446,
+   "risk_usd": 10.0,
+   "notional_usd": 683.8,
+   "cost_bps": 6.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-11-29",
+   "opened_at": "2026-11-29 19:35Z",
+   "start_ts": 1795978800,
+   "status": "open",
+   "setup": "20-hour closing-high breakout",
+   "id": "F-live-2026-11-29 19:35Z-ETH-USD"
   }
  ],
  "last_fx": {
-  "BTC-USD": [],
-  "ETH-USD": [],
-  "SOL-USD": [],
-  "XRP-USD": [],
+  "BTC-USD": [
+   "breakout_20d"
+  ],
+  "ETH-USD": [
+   "breakout_20d"
+  ],
+  "SOL-USD": [
+   "breakout_20d"
+  ],
+  "XRP-USD": [
+   "breakout_20d"
+  ],
   "BNB-USD": [
    "breakout_20d"
   ],
-  "DOGE-USD": [],
-  "ADA-USD": [],
-  "AVAX-USD": [],
-  "LINK-USD": [],
-  "LTC-USD": [],
-  "DOT-USD": [],
-  "BCH-USD": [],
+  "DOGE-USD": [
+   "breakout_20d"
+  ],
+  "ADA-USD": [
+   "breakout_20d"
+  ],
+  "AVAX-USD": [
+   "breakout_20d"
+  ],
+  "LINK-USD": [
+   "breakout_20d"
+  ],
+  "LTC-USD": [
+   "breakout_20d"
+  ],
+  "DOT-USD": [
+   "breakout_20d"
+  ],
+  "BCH-USD": [
+   "breakout_20d"
+  ],
   "EURUSD=X": [
    "oversold_bounce"
   ],
