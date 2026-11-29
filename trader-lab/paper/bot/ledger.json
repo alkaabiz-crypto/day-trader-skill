@@ -10351,22 +10351,62 @@
    "how": "stop",
    "pnl_usd": -1.49,
    "closed_at": "2026-11-29 01:34Z"
+  },
+  {
+   "symbol": "XRP-USD",
+   "side": "sell",
+   "entry_est": 0.9325000047683716,
+   "stop": 0.9390893110207149,
+   "target": 0.9193213922636849,
+   "risk_usd": 10.0,
+   "notional_usd": 1415.17,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-11-29",
+   "opened_at": "2026-11-29 05:35Z",
+   "start_ts": 1795928400,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-live-2026-11-29 05:35Z-XRP-USD"
+  },
+  {
+   "symbol": "XRP-USD",
+   "side": "sell",
+   "entry_est": 0.9325000047683716,
+   "stop": 0.9390893110207149,
+   "target": 0.9193213922636849,
+   "risk_usd": 10.0,
+   "notional_usd": 1415.17,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-11-29",
+   "opened_at": "2026-11-29 05:35Z",
+   "start_ts": 1795928400,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-btctrend-2026-11-29 05:35Z-XRP-USD"
   }
  ],
  "last_fx": {
   "BTC-USD": [],
   "ETH-USD": [],
   "SOL-USD": [],
-  "XRP-USD": [],
-  "BNB-USD": [],
-  "DOGE-USD": [],
-  "ADA-USD": [],
-  "AVAX-USD": [
+  "XRP-USD": [
    "breakdown_20h"
   ],
-  "LINK-USD": [
-   "reclaim_ma20"
+  "BNB-USD": [],
+  "DOGE-USD": [],
+  "ADA-USD": [
+   "breakdown_20h"
   ],
+  "AVAX-USD": [],
+  "LINK-USD": [],
   "LTC-USD": [],
   "DOT-USD": [],
   "BCH-USD": [],
