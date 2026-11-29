@@ -1916,3 +1916,36 @@ Running totals (this run): stocks 98,888 universe tests, oil 49,444; plus the la
 300 stocks, 293 oil). Passed every gate: 0. Next in the queue: credit timing as a hand-built, single
 pre-registered rule on paper (one test, no snooping penalty), and CPI days once a release calendar is reachable.
 Research, not financial advice.
+
+### 2026-11-29 (weekend deep-dive): the lunar cycle, energy stocks leading oil, the gold/oil ratio (`universe_search.py`). No pass
+
+Three families, pre-registered and committed before the run (10 rules per asset):
+
+- **lunar**: Dichev & Janes (2003, *Journal of Investing*, [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=281665))
+  and Yuan, Zheng & Zhu (2006, *J. Empirical Finance*, [doi](https://doi.org/10.1016/j.jempfin.2005.06.001)):
+  returns higher around the new moon than the full moon. Long within 3/5/7 days of a new moon, short
+  within the same distance of a full moon (and long/flat).
+- **xle** (oil target): energy stocks price oil news first (the reverse of Driesprong, Jacobsen & Maat
+  2008, JFE, [doi](https://doi.org/10.1016/j.jfineco.2007.07.008), oil predicting stocks): long when XLE is
+  above its 10/20/50/100-day average.
+- **goldoil** (oil target): gold (GC=F) / oil (USO) ratio z-score over 252 days; long oil at z >= 1/1.5/2
+  (oil cheap against gold), short at the mirror image.
+
+Whole universe this run: 148,452 rule tests (24,742 per asset), judged after 2014, Jensen's alpha vs
+buy-and-hold after costs. Nothing passes on any asset (SPA p 0.28 to 0.92; 0 rules above the
+Romano-Wolf critical t, which ranges 4.96 to 5.53); the headline numbers match the 2026-11-28 run.
+
+| family | positive after 2014 | t >= 3 |
+|---|---|---|
+| lunar (6 assets x 6) | 2 of 36 | 0 |
+| xle | 8 of 8 on BNO, 7 of 8 on USO; 4 of 32 on the stock ETFs | 0 |
+| goldoil | 19 of 36 | 0 |
+
+Reading: the lunar effect is gone after 2014 (34 of 36 settings negative), as replications after the
+papers suggested. XLE trend timing on oil is consistently positive but weak, and oil funds lost to roll
+costs, so rules that are often out of oil "beat" them: not an edge. Gold/oil is a coin flip.
+
+Running totals (this run): stocks 98,968 universe tests, oil 49,484; plus about 300 hand-built stock rules
+and 293 oil. Passed every gate: 0. Queue: credit timing and XLE-on-oil as single pre-registered paper
+rules (one test each, no snooping penalty); CPI days once a release calendar is reachable.
+Research, not financial advice.
