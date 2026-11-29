@@ -32,5 +32,19 @@ class Ratio(unittest.TestCase):
         self.assertTrue({"g_kama", "g_credit", "g_dollar"} <= names)
 
 
+class Lunar(unittest.TestCase):
+    def test_moon_age_and_signal(self):
+        age = us.moon_age(["2000-01-06", "2000-01-21"])
+        self.assertLess(min(age[0], us.SYNODIC - age[0]), 1.0)      # new moon
+        self.assertLess(abs(age[1] - us.SYNODIC / 2), 1.5)          # full moon 2000-01-21
+        A = {"d": ["2000-01-06", "2000-01-21", "2000-01-13"]}
+        _, _, sig = next(us.g_lunar(A))
+        self.assertEqual(sig.tolist(), [1.0, -1.0, 0.0])
+
+    def test_families_registered(self):
+        names = {g.__name__ for g in us.GENERATORS}
+        self.assertTrue({"g_lunar", "g_xle", "g_goldoil"} <= names)
+
+
 if __name__ == "__main__":
     unittest.main()

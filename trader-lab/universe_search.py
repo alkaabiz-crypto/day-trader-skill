@@ -559,7 +559,62 @@ def g_dollar(A):
     yield from ratio_signals("dollar", ext_close("UUP", A["d"]), -1)
 
 
-GENERATORS = [g_ma, g_sr, g_cb, g_filter, g_obv, g_osc, g_entry_exit, g_kama, g_credit, g_dollar]
+# ---------------------------------------------------------------- families added 2026-11-29 (pre-registered)
+# lunar    Dichev & Janes (2003, J. Investing) and Yuan, Zheng & Zhu (2006, J. Empirical Finance): returns
+#          are higher in the days around the new moon than around the full moon. Long within k days of a
+#          new moon (k = 3/5/7), flat or short around the full moon.
+# xle      energy stocks lead oil (equity investors price oil news first; cf. Driesprong, Jacobsen & Maat
+#          2008, JFE, on the reverse link): long when XLE is above its 10-100 day average.
+# goldoil  gold/oil ratio mean reversion: long when gold (GC=F) / oil (USO) is z >= 1 / 1.5 / 2 above its
+#          252-day mean (oil cheap against gold), short when that far below; flat in between.
+# Grids fixed here, before any run; judged after 2014 with the same Reality Check / SPA as every rule.
+
+SYNODIC = 29.530588853
+NEW_MOON_REF = datetime.datetime(2000, 1, 6, 18, 14)
+
+
+def moon_age(dates):
+    """Days since the last new moon at each date (mean synodic month; error under a day)."""
+    out = np.empty(len(dates))
+    for i, d in enumerate(dates):
+        dt = datetime.datetime.strptime(d, "%Y-%m-%d") + datetime.timedelta(hours=20)
+        out[i] = ((dt - NEW_MOON_REF).total_seconds() / 86400.0) % SYNODIC
+    return out
+
+
+def g_lunar(A):
+    age = moon_age(A["d"])
+    dist_new = np.minimum(age, SYNODIC - age)                 # days from the nearest new moon
+    dist_full = np.abs(age - SYNODIC / 2)
+    for k in (3, 5, 7):
+        near_new = (dist_new <= k).astype(float)
+        yield "lunar", {"k": k}, near_new - (dist_full <= k).astype(float)
+
+
+def g_xle(A):
+    yield from ratio_signals("xle", ext_close("XLE", A["d"]), +1, ns=(10, 20, 50, 100))
+
+
+def g_goldoil(A):
+    x = ext_close("GC=F", A["d"]) / ext_close("USO", A["d"])
+    lx = np.log(x)
+    idx = np.where(~np.isnan(lx))[0]
+    start = idx[0] if len(idx) else len(lx)
+    lf = lx.copy()
+    for i in range(start + 1, len(lf)):
+        if np.isnan(lf[i]):
+            lf[i] = lf[i - 1]
+    lf[:start] = lf[start] if start < len(lf) else 0.0
+    m, m2 = sma(lf, 252), sma(lf * lf, 252)
+    sd = np.sqrt(np.maximum(np.nan_to_num(m2) - np.nan_to_num(m) ** 2, 0.0))
+    z = np.where(sd > 0, (lf - np.nan_to_num(m)) / np.where(sd > 0, sd, 1.0), 0.0)
+    z[:start + 252] = 0.0
+    for zz in (1.0, 1.5, 2.0):
+        yield "goldoil", {"z": zz}, np.where(z >= zz, 1.0, np.where(z <= -zz, -1.0, 0.0))
+
+
+GENERATORS = [g_ma, g_sr, g_cb, g_filter, g_obv, g_osc, g_entry_exit, g_kama, g_credit, g_dollar,
+              g_lunar, g_xle, g_goldoil]
 
 
 # ---------------------------------------------------------------- execution
