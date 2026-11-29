@@ -10801,6 +10801,46 @@
    "status": "open",
    "setup": "reclaimed the 20-hour average",
    "id": "F-live-2026-11-29 15:35Z-BCH-USD"
+  },
+  {
+   "symbol": "DOT-USD",
+   "side": "buy",
+   "entry_est": 0.6420000195503235,
+   "stop": 0.6335785921130862,
+   "target": 0.6588428744247982,
+   "risk_usd": 10.0,
+   "notional_usd": 762.34,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-11-29",
+   "opened_at": "2026-11-29 17:35Z",
+   "start_ts": 1795971600,
+   "status": "open",
+   "setup": "20-hour closing-high breakout",
+   "id": "F-live-2026-11-29 17:35Z-DOT-USD"
+  },
+  {
+   "symbol": "ADA-USD",
+   "side": "buy",
+   "entry_est": 0.14564000070095062,
+   "stop": 0.1436439294900213,
+   "target": 0.14963214312280929,
+   "risk_usd": 10.0,
+   "notional_usd": 729.63,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-11-29",
+   "opened_at": "2026-11-29 17:35Z",
+   "start_ts": 1795971600,
+   "status": "open",
+   "setup": "20-hour closing-high breakout",
+   "id": "F-live-2026-11-29 17:35Z-ADA-USD"
   }
  ],
  "last_fx": {
@@ -10820,15 +10860,17 @@
   "DOGE-USD": [
    "breakout_20d"
   ],
-  "ADA-USD": [],
+  "ADA-USD": [
+   "breakout_20d"
+  ],
   "AVAX-USD": [
    "breakout_20d"
   ],
   "LINK-USD": [],
-  "LTC-USD": [
+  "LTC-USD": [],
+  "DOT-USD": [
    "breakout_20d"
   ],
-  "DOT-USD": [],
   "BCH-USD": [],
   "EURUSD=X": [
    "oversold_bounce"
