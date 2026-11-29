@@ -10318,9 +10318,14 @@
    "date": "2026-11-29",
    "opened_at": "2026-11-29 00:34Z",
    "start_ts": 1795899600,
-   "status": "open",
+   "status": "closed",
    "setup": "oversold (RSI under 30), 20-hour closing-low breakdown",
-   "id": "F-btctrend-2026-11-29 00:34Z-DOT-USD"
+   "id": "F-btctrend-2026-11-29 00:34Z-DOT-USD",
+   "entry": 0.6414,
+   "exit": 0.6414,
+   "how": "stop",
+   "pnl_usd": -1.49,
+   "closed_at": "2026-11-29 01:34Z"
   }
  ],
  "last_fx": {
@@ -10331,16 +10336,14 @@
   "BNB-USD": [],
   "DOGE-USD": [],
   "ADA-USD": [],
-  "AVAX-USD": [
-   "breakdown_20h"
-  ],
+  "AVAX-USD": [],
   "LINK-USD": [
+   "oversold",
    "breakdown_20h"
   ],
   "LTC-USD": [],
   "DOT-USD": [
-   "oversold",
-   "breakdown_20h"
+   "oversold_bounce"
   ],
   "BCH-USD": [
    "breakout_20d"
