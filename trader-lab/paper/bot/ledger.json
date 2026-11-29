@@ -10318,9 +10318,14 @@
    "date": "2026-11-28",
    "opened_at": "2026-11-28 19:34Z",
    "start_ts": 1795892400,
-   "status": "open",
+   "status": "closed",
    "setup": "reclaimed the 20-hour average",
-   "id": "F-live-2026-11-28 19:34Z-BCH-USD"
+   "id": "F-live-2026-11-28 19:34Z-BCH-USD",
+   "entry": 208.089996,
+   "exit": 213.492865,
+   "how": "target",
+   "pnl_usd": 18.47,
+   "closed_at": "2026-11-29 04:34Z"
   },
   {
    "symbol": "DOT-USD",
@@ -10353,20 +10358,18 @@
   "ETH-USD": [],
   "SOL-USD": [],
   "XRP-USD": [],
-  "BNB-USD": [
-   "reclaim_ma20"
-  ],
+  "BNB-USD": [],
   "DOGE-USD": [],
   "ADA-USD": [],
-  "AVAX-USD": [],
-  "LINK-USD": [],
-  "LTC-USD": [
+  "AVAX-USD": [
+   "breakdown_20h"
+  ],
+  "LINK-USD": [
    "reclaim_ma20"
   ],
+  "LTC-USD": [],
   "DOT-USD": [],
-  "BCH-USD": [
-   "breakout_20d"
-  ],
+  "BCH-USD": [],
   "EURUSD=X": [
    "oversold_bounce"
   ],
