@@ -10158,9 +10158,14 @@
    "date": "2026-11-28",
    "opened_at": "2026-11-28 14:03Z",
    "start_ts": 1795874400,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-live-2026-11-28 14:03Z-XRP-USD"
+   "id": "F-live-2026-11-28 14:03Z-XRP-USD",
+   "entry": 0.9338,
+   "exit": 0.942225,
+   "how": "stop",
+   "pnl_usd": -12.25,
+   "closed_at": "2026-11-29 02:34Z"
   },
   {
    "symbol": "DOGE-USD",
@@ -10178,9 +10183,14 @@
    "date": "2026-11-28",
    "opened_at": "2026-11-28 14:03Z",
    "start_ts": 1795874400,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-live-2026-11-28 14:03Z-DOGE-USD"
+   "id": "F-live-2026-11-28 14:03Z-DOGE-USD",
+   "entry": 0.05623,
+   "exit": 0.05684,
+   "how": "stop",
+   "pnl_usd": -11.77,
+   "closed_at": "2026-11-29 02:34Z"
   },
   {
    "symbol": "XRP-USD",
@@ -10198,9 +10208,14 @@
    "date": "2026-11-28",
    "opened_at": "2026-11-28 14:03Z",
    "start_ts": 1795874400,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-btctrend-2026-11-28 14:03Z-XRP-USD"
+   "id": "F-btctrend-2026-11-28 14:03Z-XRP-USD",
+   "entry": 0.9338,
+   "exit": 0.942225,
+   "how": "stop",
+   "pnl_usd": -12.25,
+   "closed_at": "2026-11-29 02:34Z"
   },
   {
    "symbol": "DOGE-USD",
@@ -10218,9 +10233,14 @@
    "date": "2026-11-28",
    "opened_at": "2026-11-28 14:03Z",
    "start_ts": 1795874400,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-btctrend-2026-11-28 14:03Z-DOGE-USD"
+   "id": "F-btctrend-2026-11-28 14:03Z-DOGE-USD",
+   "entry": 0.05623,
+   "exit": 0.05684,
+   "how": "stop",
+   "pnl_usd": -11.77,
+   "closed_at": "2026-11-29 02:34Z"
   },
   {
    "symbol": "BNB-USD",
@@ -10333,18 +10353,17 @@
   "ETH-USD": [],
   "SOL-USD": [],
   "XRP-USD": [],
-  "BNB-USD": [],
+  "BNB-USD": [
+   "reclaim_ma20"
+  ],
   "DOGE-USD": [],
   "ADA-USD": [],
   "AVAX-USD": [],
-  "LINK-USD": [
-   "oversold",
-   "breakdown_20h"
+  "LINK-USD": [],
+  "LTC-USD": [
+   "reclaim_ma20"
   ],
-  "LTC-USD": [],
-  "DOT-USD": [
-   "oversold_bounce"
-  ],
+  "DOT-USD": [],
   "BCH-USD": [
    "breakout_20d"
   ],
