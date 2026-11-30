@@ -11418,9 +11418,14 @@
    "date": "2026-11-30",
    "opened_at": "2026-11-30 02:35Z",
    "start_ts": 1796004000,
-   "status": "open",
+   "status": "closed",
    "setup": "reclaimed the 20-hour average",
-   "id": "F-noweekend-2026-11-30 02:35Z-BCH-USD"
+   "id": "F-noweekend-2026-11-30 02:35Z-BCH-USD",
+   "entry": 210.130005,
+   "exit": 206.742137,
+   "how": "stop",
+   "pnl_usd": -10.14,
+   "closed_at": "2026-11-30 20:18Z"
   },
   {
    "symbol": "EURCHF=X",
@@ -11698,9 +11703,14 @@
    "date": "2026-11-30",
    "opened_at": "2026-11-30 07:35Z",
    "start_ts": 1796022000,
-   "status": "open",
+   "status": "closed",
    "setup": "reclaimed the 20-hour average",
-   "id": "F-live-2026-11-30 07:35Z-BCH-USD"
+   "id": "F-live-2026-11-30 07:35Z-BCH-USD",
+   "entry": 211.0,
+   "exit": 206.825715,
+   "how": "stop",
+   "pnl_usd": -10.76,
+   "closed_at": "2026-11-30 20:18Z"
   },
   {
    "symbol": "EURCHF=X",
