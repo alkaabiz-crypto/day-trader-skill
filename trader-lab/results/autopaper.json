@@ -9,7 +9,7 @@
  "max_drawdown_usd": 13.399999999999636,
  "open_positions": 0,
  "daily_t": -1.0,
- "spy_same_days_usd": 139.00288482363354,
+ "spy_same_days_usd": 123.4967148467736,
  "days_since_v2": 3,
  "books": {
   "fed": {
@@ -22,8 +22,8 @@
   "sip": {
    "days": 4,
    "trades": 6,
-   "equity": 9794.11,
-   "pnl_usd": -205.88999999999942,
+   "equity": 9807.39,
+   "pnl_usd": -192.61000000000058,
    "win_rate": 0.0
   }
  },
