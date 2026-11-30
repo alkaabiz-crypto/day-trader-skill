@@ -7,20 +7,20 @@
  },
  "names": 40,
  "cost_5": {
-  "days": 1,
-  "trades": 3,
-  "mean_bp_day": -135.9517346885965,
+  "days": 2,
+  "trades": 4,
+  "mean_bp_day": -150.5716212097711,
   "t": 0.0,
   "first": "2026-11-25",
-  "last": "2026-11-25"
+  "last": "2026-11-30"
  },
  "cost_3": {
-  "days": 1,
-  "trades": 3,
-  "mean_bp_day": -133.9517346885965,
+  "days": 2,
+  "trades": 4,
+  "mean_bp_day": -148.5716212097711,
   "t": 0.0,
   "first": "2026-11-25",
-  "last": "2026-11-25"
+  "last": "2026-11-30"
  },
  "verdict": "FORWARD-TEST"
 }
