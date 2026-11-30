@@ -14361,6 +14361,86 @@
    "risk_usd": 3.72,
    "setup": "opening-range breakout",
    "id": "S-fresh-2026-11-30-RIO"
+  },
+  {
+   "symbol": "AVAX-USD",
+   "side": "buy",
+   "entry_est": 6.427000045776367,
+   "stop": 6.323821544647217,
+   "target": 6.633357048034668,
+   "risk_usd": 10.0,
+   "notional_usd": 622.9,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-11-30",
+   "opened_at": "2026-11-30 18:35Z",
+   "start_ts": 1796061600,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-11-30 18:35Z-AVAX-USD"
+  },
+  {
+   "symbol": "ADA-USD",
+   "side": "buy",
+   "entry_est": 0.14443999528884888,
+   "stop": 0.14218678325414658,
+   "target": 0.14894641935825348,
+   "risk_usd": 10.0,
+   "notional_usd": 641.04,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-11-30",
+   "opened_at": "2026-11-30 18:35Z",
+   "start_ts": 1796061600,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-11-30 18:35Z-ADA-USD"
+  },
+  {
+   "symbol": "AVAX-USD",
+   "side": "buy",
+   "entry_est": 6.427000045776367,
+   "stop": 6.323821544647217,
+   "target": 6.633357048034668,
+   "risk_usd": 10.0,
+   "notional_usd": 622.9,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-11-30",
+   "opened_at": "2026-11-30 18:35Z",
+   "start_ts": 1796061600,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-noweekend-2026-11-30 18:35Z-AVAX-USD"
+  },
+  {
+   "symbol": "ADA-USD",
+   "side": "buy",
+   "entry_est": 0.14443999528884888,
+   "stop": 0.14218678325414658,
+   "target": 0.14894641935825348,
+   "risk_usd": 10.0,
+   "notional_usd": 641.04,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-11-30",
+   "opened_at": "2026-11-30 18:35Z",
+   "start_ts": 1796061600,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-noweekend-2026-11-30 18:35Z-ADA-USD"
   }
  ],
  "last_fx": {
@@ -14369,35 +14449,37 @@
   "SOL-USD": [],
   "XRP-USD": [],
   "BNB-USD": [],
-  "DOGE-USD": [
+  "DOGE-USD": [],
+  "ADA-USD": [
    "reclaim_ma20"
   ],
-  "ADA-USD": [],
-  "AVAX-USD": [],
-  "LINK-USD": [],
+  "AVAX-USD": [
+   "reclaim_ma20"
+  ],
+  "LINK-USD": [
+   "reclaim_ma20"
+  ],
   "LTC-USD": [],
   "DOT-USD": [],
   "BCH-USD": [],
   "EURUSD=X": [
    "oversold",
-   "breakdown_20h"
+   "oversold_bounce"
   ],
   "GBPUSD=X": [
-   "oversold"
+   "oversold",
+   "oversold_bounce"
   ],
   "USDJPY=X": [],
   "AUDUSD=X": [],
-  "USDCAD=X": [
-   "breakout_20d"
-  ],
+  "USDCAD=X": [],
   "USDCHF=X": [
-   "breakout_20d",
    "overbought"
   ],
   "NZDUSD=X": [],
   "EURJPY=X": [
    "oversold",
-   "breakdown_20h"
+   "oversold_bounce"
   ],
   "GBPJPY=X": [],
   "EURGBP=X": [],
@@ -14406,8 +14488,6 @@
   "EURAUD=X": [],
   "GBPCHF=X": [],
   "GC=F": [],
-  "SI=F": [
-   "breakdown_20h"
-  ]
+  "SI=F": []
  }
 }
