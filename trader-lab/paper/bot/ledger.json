@@ -11313,9 +11313,14 @@
    "date": "2026-11-30",
    "opened_at": "2026-11-30 02:35Z",
    "start_ts": 1796004000,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-live-2026-11-30 02:35Z-EURGBP=X"
+   "id": "F-live-2026-11-30 02:35Z-EURGBP=X",
+   "entry": 0.83419,
+   "exit": 0.834976,
+   "how": "stop",
+   "pnl_usd": -13.36,
+   "closed_at": "2026-11-30 08:34Z"
   },
   {
    "symbol": "EURCHF=X",
@@ -11358,9 +11363,14 @@
    "date": "2026-11-30",
    "opened_at": "2026-11-30 02:35Z",
    "start_ts": 1796004000,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-btctrend-2026-11-30 02:35Z-EURGBP=X"
+   "id": "F-btctrend-2026-11-30 02:35Z-EURGBP=X",
+   "entry": 0.83419,
+   "exit": 0.834976,
+   "how": "stop",
+   "pnl_usd": -13.36,
+   "closed_at": "2026-11-30 08:34Z"
   },
   {
    "symbol": "BCH-USD",
@@ -11726,6 +11736,126 @@
    "status": "open",
    "setup": "20-hour closing-high breakout, reclaimed the 20-hour average",
    "id": "F-noweekend-2026-11-30 07:35Z-USDJPY=X"
+  },
+  {
+   "symbol": "AUDUSD=X",
+   "side": "sell",
+   "entry_est": 0.6630859971046448,
+   "stop": 0.6640075594186783,
+   "target": 0.6612428724765778,
+   "risk_usd": 10.0,
+   "notional_usd": 7195.24,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-11-30",
+   "opened_at": "2026-11-30 08:35Z",
+   "start_ts": 1796025600,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-live-2026-11-30 08:35Z-AUDUSD=X"
+  },
+  {
+   "symbol": "EURGBP=X",
+   "side": "buy",
+   "entry_est": 0.834879994392395,
+   "stop": 0.8341985664197377,
+   "target": 0.8362428503377097,
+   "risk_usd": 10.0,
+   "notional_usd": 12251.92,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-11-30",
+   "opened_at": "2026-11-30 08:35Z",
+   "start_ts": 1796025600,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-11-30 08:35Z-EURGBP=X"
+  },
+  {
+   "symbol": "AUDUSD=X",
+   "side": "sell",
+   "entry_est": 0.6630859971046448,
+   "stop": 0.6640075594186783,
+   "target": 0.6612428724765778,
+   "risk_usd": 10.0,
+   "notional_usd": 7195.24,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-11-30",
+   "opened_at": "2026-11-30 08:35Z",
+   "start_ts": 1796025600,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-btctrend-2026-11-30 08:35Z-AUDUSD=X"
+  },
+  {
+   "symbol": "EURGBP=X",
+   "side": "buy",
+   "entry_est": 0.834879994392395,
+   "stop": 0.8341985664197377,
+   "target": 0.8362428503377097,
+   "risk_usd": 10.0,
+   "notional_usd": 12251.92,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-11-30",
+   "opened_at": "2026-11-30 08:35Z",
+   "start_ts": 1796025600,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-btctrend-2026-11-30 08:35Z-EURGBP=X"
+  },
+  {
+   "symbol": "AUDUSD=X",
+   "side": "sell",
+   "entry_est": 0.6630859971046448,
+   "stop": 0.6640075594186783,
+   "target": 0.6612428724765778,
+   "risk_usd": 10.0,
+   "notional_usd": 7195.24,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-11-30",
+   "opened_at": "2026-11-30 08:35Z",
+   "start_ts": 1796025600,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-noweekend-2026-11-30 08:35Z-AUDUSD=X"
+  },
+  {
+   "symbol": "EURGBP=X",
+   "side": "buy",
+   "entry_est": 0.834879994392395,
+   "stop": 0.8341985664197377,
+   "target": 0.8362428503377097,
+   "risk_usd": 10.0,
+   "notional_usd": 12251.92,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-11-30",
+   "opened_at": "2026-11-30 08:35Z",
+   "start_ts": 1796025600,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-noweekend-2026-11-30 08:35Z-EURGBP=X"
   }
  ],
  "last_fx": {
@@ -11736,46 +11866,37 @@
   "BNB-USD": [],
   "DOGE-USD": [],
   "ADA-USD": [],
-  "AVAX-USD": [
-   "reclaim_ma20"
-  ],
+  "AVAX-USD": [],
   "LINK-USD": [],
   "LTC-USD": [],
-  "DOT-USD": [
-   "reclaim_ma20"
-  ],
-  "BCH-USD": [
-   "reclaim_ma20"
-  ],
+  "DOT-USD": [],
+  "BCH-USD": [],
   "EURUSD=X": [],
-  "GBPUSD=X": [],
-  "USDJPY=X": [
-   "breakout_20d",
-   "reclaim_ma20"
+  "GBPUSD=X": [
+   "breakdown_20h"
   ],
-  "AUDUSD=X": [],
+  "USDJPY=X": [],
+  "AUDUSD=X": [
+   "breakdown_20h"
+  ],
   "USDCAD=X": [],
-  "USDCHF=X": [
-   "breakout_20d",
-   "overbought"
-  ],
+  "USDCHF=X": [],
   "NZDUSD=X": [
+   "oversold",
    "breakdown_20h"
   ],
   "EURJPY=X": [],
   "GBPJPY=X": [],
-  "EURGBP=X": [],
-  "AUDJPY=X": [],
-  "EURCHF=X": [
+  "EURGBP=X": [
    "reclaim_ma20"
   ],
-  "EURAUD=X": [],
-  "GBPCHF=X": [
-   "breakout_20d"
+  "AUDJPY=X": [],
+  "EURCHF=X": [],
+  "EURAUD=X": [
+   "reclaim_ma20"
   ],
+  "GBPCHF=X": [],
   "GC=F": [],
-  "SI=F": [
-   "overbought"
-  ]
+  "SI=F": []
  }
 }
