@@ -1949,3 +1949,25 @@ Running totals (this run): stocks 98,968 universe tests, oil 49,484; plus about 
 and 293 oil. Passed every gate: 0. Queue: credit timing and XLE-on-oil as single pre-registered paper
 rules (one test each, no snooping penalty); CPI days once a release calendar is reachable.
 Research, not financial advice.
+
+### 2026-11-30 (daily run): bots, trial, oil, and two single pre-registered rules (`single_rules.py`). FAIL
+
+- **Bot.** Stocks: 128 closed, net $+304.00, 62% won, 11 open (Friday's half-day NYSE names, still waiting for
+  Yahoo's last two bars; a settle fallback needs the owner's ok). Crypto/forex: 112 closed, net $+39.65, 41% won.
+- **Paper trial.** 4 trading days, 8 shadow trades, net $+7.77, t 0.80, IN PROGRESS (needs 20+ days, 30+ trades).
+- **Oil.** DCA ladder WAIT on both (USOIL 137.47, trigger 126.54; UKOIL 59.41, trigger 52.89). MA-cross track:
+  USOIL HOLD (3 of 25), UKOIL FLAT. Oil candidates passing every gate: 0.
+- **Reruns.** 5-minute (recent and the 4-year store, 998 sessions), hourly and trend: no pass. Daily: s_r3 again
+  clears the daily gates but stays unproven (failed on the wider ETF set after 2014). Forward ledger: 5 sessions.
+- **New: two single rules** from the universe-search queue, pre-registered (50-day average fixed in advance),
+  judged after 2014, Jensen's alpha vs buy-and-hold, next-open fills and costs:
+
+| rule | alpha t (bar 2.0) | placebo beats | costs x2 t | 1-day delay t | verdict |
+|---|---|---|---|---|---|
+| credit: SPY while HYG/IEF > 50-day average | +1.97 | 100% | +1.84 | +1.04 | FAIL |
+| xle: USO while XLE > 50-day average | +1.30 | 92% | +0.90 | +1.23 | FAIL |
+
+Reading: credit timing is the closest thing to an edge seen in weeks (beats every random-timing placebo, about
+2.2 bp a day of alpha) but misses the pre-registered t bar by 0.03 and weakens with a one-day delay. The bar
+stays; the rule goes to the forward ledger (scored only on new data from now on). XLE on oil fails.
+Research, not financial advice.
