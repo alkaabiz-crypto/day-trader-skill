@@ -1,0 +1,53 @@
+[
+ {
+  "symbol": "HONA",
+  "side": "buy",
+  "entry_est": 169.98,
+  "stop": 168.02,
+  "target": 171.94,
+  "shares": 5,
+  "max_loss_usd": 9.8,
+  "cost_bps": 2.3,
+  "reward_bps": 115.3,
+  "premarket_hit": true,
+  "or_low": 166.73,
+  "or_high": 169.31,
+  "pct_over": 0.4,
+  "date": "2026-11-30",
+  "decided_at": "09:50"
+ },
+ {
+  "symbol": "AKAM",
+  "side": "buy",
+  "entry_est": 90.6,
+  "stop": 89.83,
+  "target": 91.37,
+  "shares": 11,
+  "max_loss_usd": 8.47,
+  "cost_bps": 8.44,
+  "reward_bps": 85.0,
+  "premarket_hit": false,
+  "or_low": 89.06,
+  "or_high": 90.59,
+  "pct_over": 0.01,
+  "date": "2026-11-30",
+  "decided_at": "09:50"
+ },
+ {
+  "symbol": "CAT",
+  "side": "buy",
+  "entry_est": 580.07,
+  "stop": 574.75,
+  "target": 585.39,
+  "shares": 1,
+  "max_loss_usd": 5.32,
+  "cost_bps": 2.3,
+  "reward_bps": 91.7,
+  "premarket_hit": false,
+  "or_low": 569.5,
+  "or_high": 580.0,
+  "pct_over": 0.01,
+  "date": "2026-11-30",
+  "decided_at": "09:50"
+ }
+]
