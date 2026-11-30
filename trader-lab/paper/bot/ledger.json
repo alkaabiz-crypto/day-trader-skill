@@ -15203,9 +15203,14 @@
    "date": "2026-11-30",
    "opened_at": "2026-11-30 19:36Z",
    "start_ts": 1796065200,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-btctrend-2026-11-30 19:36Z-SOL-USD"
+   "id": "F-btctrend-2026-11-30 19:36Z-SOL-USD",
+   "entry": 70.379997,
+   "exit": 71.383927,
+   "how": "stop",
+   "pnl_usd": -10.73,
+   "closed_at": "2026-11-30 22:35Z"
   },
   {
    "symbol": "BNB-USD",
@@ -15306,32 +15311,61 @@
    "status": "open",
    "setup": "20-hour closing-low breakdown",
    "id": "F-btctrend-2026-11-30 21:35Z-SI=F"
+  },
+  {
+   "symbol": "SOL-USD",
+   "side": "buy",
+   "entry_est": 71.37000274658203,
+   "stop": 70.301787512643,
+   "target": 73.5064332144601,
+   "risk_usd": 10.0,
+   "notional_usd": 668.12,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-11-30",
+   "opened_at": "2026-11-30 22:35Z",
+   "start_ts": 1796076000,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-11-30 22:35Z-SOL-USD"
   }
  ],
  "last_fx": {
   "BTC-USD": [],
   "ETH-USD": [],
-  "SOL-USD": [],
+  "SOL-USD": [
+   "reclaim_ma20"
+  ],
   "XRP-USD": [],
   "BNB-USD": [],
-  "DOGE-USD": [
+  "DOGE-USD": [],
+  "ADA-USD": [
    "reclaim_ma20"
   ],
-  "ADA-USD": [],
-  "AVAX-USD": [],
-  "LINK-USD": [],
-  "LTC-USD": [],
+  "AVAX-USD": [
+   "breakout_20d",
+   "reclaim_ma20"
+  ],
+  "LINK-USD": [
+   "reclaim_ma20"
+  ],
+  "LTC-USD": [
+   "reclaim_ma20"
+  ],
   "DOT-USD": [
+   "breakout_20d"
+  ],
+  "BCH-USD": [
    "reclaim_ma20"
   ],
-  "BCH-USD": [],
   "EURUSD=X": [],
   "GBPUSD=X": [],
   "USDJPY=X": [],
   "AUDUSD=X": [],
-  "USDCAD=X": [
-   "breakout_20d"
-  ],
+  "USDCAD=X": [],
   "USDCHF=X": [],
   "NZDUSD=X": [],
   "EURJPY=X": [],
@@ -15341,9 +15375,7 @@
   "EURCHF=X": [],
   "EURAUD=X": [],
   "GBPCHF=X": [],
-  "GC=F": [
-   "breakdown_20h"
-  ],
+  "GC=F": [],
   "SI=F": [
    "breakdown_20h"
   ]
