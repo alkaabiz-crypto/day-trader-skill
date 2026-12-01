@@ -15984,41 +15984,19 @@
   }
  ],
  "last_fx": {
-  "BTC-USD": [
-   "breakout_20d"
-  ],
-  "ETH-USD": [
-   "breakout_20d"
-  ],
-  "SOL-USD": [
-   "breakout_20d"
-  ],
-  "XRP-USD": [
-   "breakout_20d"
-  ],
-  "BNB-USD": [
-   "breakout_20d"
-  ],
-  "DOGE-USD": [
-   "breakout_20d",
-   "overbought"
-  ],
+  "BTC-USD": [],
+  "ETH-USD": [],
+  "SOL-USD": [],
+  "XRP-USD": [],
+  "BNB-USD": [],
+  "DOGE-USD": [],
   "ADA-USD": [
-   "breakout_20d",
    "overbought"
   ],
-  "AVAX-USD": [
-   "breakout_20d",
-   "overbought"
-  ],
-  "LINK-USD": [
-   "breakout_20d"
-  ],
-  "LTC-USD": [
-   "breakout_20d"
-  ],
+  "AVAX-USD": [],
+  "LINK-USD": [],
+  "LTC-USD": [],
   "DOT-USD": [
-   "breakout_20d",
    "overbought"
   ],
   "BCH-USD": [],
@@ -16028,10 +16006,10 @@
   "AUDUSD=X": [
    "breakout_20d"
   ],
-  "USDCAD=X": [
-   "breakdown_20h"
+  "USDCAD=X": [],
+  "USDCHF=X": [
+   "reclaim_ma20"
   ],
-  "USDCHF=X": [],
   "NZDUSD=X": [],
   "EURJPY=X": [],
   "GBPJPY=X": [],
@@ -16044,11 +16022,7 @@
    "breakdown_20h"
   ],
   "GBPCHF=X": [],
-  "GC=F": [
-   "reclaim_ma20"
-  ],
-  "SI=F": [
-   "reclaim_ma20"
-  ]
+  "GC=F": [],
+  "SI=F": []
  }
 }
