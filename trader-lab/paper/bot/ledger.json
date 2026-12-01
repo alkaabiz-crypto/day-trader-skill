@@ -15573,9 +15573,14 @@
    "date": "2026-11-30",
    "opened_at": "2026-11-30 23:34Z",
    "start_ts": 1796079600,
-   "status": "open",
+   "status": "closed",
    "setup": "reclaimed the 20-hour average",
-   "id": "F-live-2026-11-30 23:34Z-ETH-USD"
+   "id": "F-live-2026-11-30 23:34Z-ETH-USD",
+   "entry": 1658.900024,
+   "exit": 1713.626447,
+   "how": "target",
+   "pnl_usd": 19.38,
+   "closed_at": "2026-12-01 10:35Z"
   },
   {
    "symbol": "LINK-USD",
@@ -16341,6 +16346,106 @@
    "status": "open",
    "setup": "20-hour closing-high breakout",
    "id": "F-noweekend-2026-12-01 09:34Z-AUDUSD=X"
+  },
+  {
+   "symbol": "XRP-USD",
+   "side": "buy",
+   "entry_est": 0.957099974155426,
+   "stop": 0.945196407181876,
+   "target": 0.980907108102526,
+   "risk_usd": 10.0,
+   "notional_usd": 804.04,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 10:35Z",
+   "start_ts": 1796119200,
+   "status": "open",
+   "setup": "20-hour closing-high breakout",
+   "id": "F-live-2026-12-01 10:35Z-XRP-USD"
+  },
+  {
+   "symbol": "GBPCHF=X",
+   "side": "buy",
+   "entry_est": 1.097640037536621,
+   "stop": 1.0957339576312475,
+   "target": 1.1014521973473685,
+   "risk_usd": 10.0,
+   "notional_usd": 5758.63,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 10:35Z",
+   "start_ts": 1796119200,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-01 10:35Z-GBPCHF=X"
+  },
+  {
+   "symbol": "GBPCHF=X",
+   "side": "buy",
+   "entry_est": 1.097640037536621,
+   "stop": 1.0957339576312475,
+   "target": 1.1014521973473685,
+   "risk_usd": 10.0,
+   "notional_usd": 5758.63,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 10:35Z",
+   "start_ts": 1796119200,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-btctrend-2026-12-01 10:35Z-GBPCHF=X"
+  },
+  {
+   "symbol": "XRP-USD",
+   "side": "buy",
+   "entry_est": 0.957099974155426,
+   "stop": 0.945196407181876,
+   "target": 0.980907108102526,
+   "risk_usd": 10.0,
+   "notional_usd": 804.04,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 10:35Z",
+   "start_ts": 1796119200,
+   "status": "open",
+   "setup": "20-hour closing-high breakout",
+   "id": "F-noweekend-2026-12-01 10:35Z-XRP-USD"
+  },
+  {
+   "symbol": "GBPCHF=X",
+   "side": "buy",
+   "entry_est": 1.097640037536621,
+   "stop": 1.0957339576312475,
+   "target": 1.1014521973473685,
+   "risk_usd": 10.0,
+   "notional_usd": 5758.63,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 10:35Z",
+   "start_ts": 1796119200,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-noweekend-2026-12-01 10:35Z-GBPCHF=X"
   }
  ],
  "last_fx": {
@@ -16349,17 +16454,19 @@
   ],
   "ETH-USD": [],
   "SOL-USD": [],
-  "XRP-USD": [],
+  "XRP-USD": [
+   "breakout_20d"
+  ],
   "BNB-USD": [],
   "DOGE-USD": [],
   "ADA-USD": [],
   "AVAX-USD": [],
   "LINK-USD": [],
-  "LTC-USD": [
-   "reclaim_ma20"
-  ],
+  "LTC-USD": [],
   "DOT-USD": [],
-  "BCH-USD": [],
+  "BCH-USD": [
+   "breakout_20d"
+  ],
   "EURUSD=X": [
    "breakout_20d"
   ],
@@ -16367,12 +16474,12 @@
    "breakout_20d"
   ],
   "USDJPY=X": [],
-  "AUDUSD=X": [
-   "breakout_20d"
-  ],
+  "AUDUSD=X": [],
   "USDCAD=X": [],
   "USDCHF=X": [],
-  "NZDUSD=X": [],
+  "NZDUSD=X": [
+   "breakout_20d"
+  ],
   "EURJPY=X": [
    "breakout_20d"
   ],
@@ -16380,18 +16487,15 @@
    "breakout_20d"
   ],
   "EURGBP=X": [],
-  "AUDJPY=X": [
-   "breakout_20d",
-   "overbought"
+  "AUDJPY=X": [],
+  "EURCHF=X": [
+   "reclaim_ma20"
   ],
-  "EURCHF=X": [],
-  "EURAUD=X": [
-   "breakdown_20h"
+  "EURAUD=X": [],
+  "GBPCHF=X": [
+   "reclaim_ma20"
   ],
-  "GBPCHF=X": [],
   "GC=F": [],
-  "SI=F": [
-   "breakout_20d"
-  ]
+  "SI=F": []
  }
 }
