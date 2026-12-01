@@ -19016,6 +19016,126 @@
    "risk_usd": 9.0,
    "setup": "opening-range breakout",
    "id": "S-fresh-2026-12-01-SN"
+  },
+  {
+   "symbol": "ADA-USD",
+   "side": "buy",
+   "entry_est": 0.1502400040626526,
+   "stop": 0.1481475042445319,
+   "target": 0.15442500369889395,
+   "risk_usd": 10.0,
+   "notional_usd": 717.99,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 18:35Z",
+   "start_ts": 1796148000,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-01 18:35Z-ADA-USD"
+  },
+  {
+   "symbol": "USDCAD=X",
+   "side": "buy",
+   "entry_est": 1.4276399612426758,
+   "stop": 1.4247664085456304,
+   "target": 1.4333870666367667,
+   "risk_usd": 10.0,
+   "notional_usd": 4968.21,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 18:35Z",
+   "start_ts": 1796148000,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-01 18:35Z-USDCAD=X"
+  },
+  {
+   "symbol": "USDCAD=X",
+   "side": "buy",
+   "entry_est": 1.4276399612426758,
+   "stop": 1.4247664085456304,
+   "target": 1.4333870666367667,
+   "risk_usd": 10.0,
+   "notional_usd": 4968.21,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 18:35Z",
+   "start_ts": 1796148000,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-btctrend-2026-12-01 18:35Z-USDCAD=X"
+  },
+  {
+   "symbol": "GBPJPY=X",
+   "side": "buy",
+   "entry_est": 209.02099609375,
+   "stop": 208.59788840157645,
+   "target": 209.8672114780971,
+   "risk_usd": 10.0,
+   "notional_usd": 4940.14,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 18:35Z",
+   "start_ts": 1796148000,
+   "status": "open",
+   "setup": "20-hour closing-high breakout",
+   "id": "F-btctrend-2026-12-01 18:35Z-GBPJPY=X"
+  },
+  {
+   "symbol": "ADA-USD",
+   "side": "buy",
+   "entry_est": 0.1502400040626526,
+   "stop": 0.1481475042445319,
+   "target": 0.15442500369889395,
+   "risk_usd": 10.0,
+   "notional_usd": 717.99,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 18:35Z",
+   "start_ts": 1796148000,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-noweekend-2026-12-01 18:35Z-ADA-USD"
+  },
+  {
+   "symbol": "USDCAD=X",
+   "side": "buy",
+   "entry_est": 1.4276399612426758,
+   "stop": 1.4247664085456304,
+   "target": 1.4333870666367667,
+   "risk_usd": 10.0,
+   "notional_usd": 4968.21,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 18:35Z",
+   "start_ts": 1796148000,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-noweekend-2026-12-01 18:35Z-USDCAD=X"
   }
  ],
  "last_fx": {
@@ -19025,15 +19145,16 @@
   "XRP-USD": [],
   "BNB-USD": [],
   "DOGE-USD": [],
-  "ADA-USD": [],
+  "ADA-USD": [
+   "reclaim_ma20"
+  ],
   "AVAX-USD": [],
   "LINK-USD": [],
   "LTC-USD": [],
   "DOT-USD": [],
   "BCH-USD": [],
   "EURUSD=X": [
-   "oversold",
-   "breakdown_20h"
+   "oversold"
   ],
   "GBPUSD=X": [
    "breakdown_20h"
@@ -19043,18 +19164,22 @@
    "overbought"
   ],
   "AUDUSD=X": [],
-  "USDCAD=X": [],
+  "USDCAD=X": [
+   "reclaim_ma20"
+  ],
   "USDCHF=X": [
    "breakout_20d",
    "overbought"
   ],
-  "NZDUSD=X": [],
+  "NZDUSD=X": [
+   "breakdown_20h"
+  ],
   "EURJPY=X": [],
-  "GBPJPY=X": [],
-  "EURGBP=X": [],
-  "AUDJPY=X": [
+  "GBPJPY=X": [
    "breakout_20d"
   ],
+  "EURGBP=X": [],
+  "AUDJPY=X": [],
   "EURCHF=X": [],
   "EURAUD=X": [],
   "GBPCHF=X": [
