@@ -15581,37 +15581,81 @@
    "status": "open",
    "setup": "20-hour closing-high breakout",
    "id": "F-noweekend-2026-12-01 00:35Z-BCH-USD"
+  },
+  {
+   "symbol": "EURGBP=X",
+   "side": "buy",
+   "entry_est": 0.834909975528717,
+   "stop": 0.8339467495679855,
+   "target": 0.83683642745018,
+   "risk_usd": 10.0,
+   "notional_usd": 8667.85,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 01:34Z",
+   "start_ts": 1796086800,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-01 01:34Z-EURGBP=X"
+  },
+  {
+   "symbol": "EURGBP=X",
+   "side": "buy",
+   "entry_est": 0.834909975528717,
+   "stop": 0.8339467495679855,
+   "target": 0.83683642745018,
+   "risk_usd": 10.0,
+   "notional_usd": 8667.85,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 01:34Z",
+   "start_ts": 1796086800,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-btctrend-2026-12-01 01:34Z-EURGBP=X"
+  },
+  {
+   "symbol": "EURGBP=X",
+   "side": "buy",
+   "entry_est": 0.834909975528717,
+   "stop": 0.8339467495679855,
+   "target": 0.83683642745018,
+   "risk_usd": 10.0,
+   "notional_usd": 8667.85,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 01:34Z",
+   "start_ts": 1796086800,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-noweekend-2026-12-01 01:34Z-EURGBP=X"
   }
  ],
  "last_fx": {
   "BTC-USD": [],
   "ETH-USD": [],
-  "SOL-USD": [
-   "breakout_20d"
-  ],
+  "SOL-USD": [],
   "XRP-USD": [],
   "BNB-USD": [],
-  "DOGE-USD": [
-   "breakout_20d"
-  ],
-  "ADA-USD": [
-   "breakout_20d"
-  ],
-  "AVAX-USD": [
-   "breakout_20d"
-  ],
-  "LINK-USD": [
-   "breakout_20d"
-  ],
-  "LTC-USD": [
-   "breakout_20d"
-  ],
-  "DOT-USD": [
-   "breakout_20d"
-  ],
-  "BCH-USD": [
-   "breakout_20d"
-  ],
+  "DOGE-USD": [],
+  "ADA-USD": [],
+  "AVAX-USD": [],
+  "LINK-USD": [],
+  "LTC-USD": [],
+  "DOT-USD": [],
+  "BCH-USD": [],
   "EURUSD=X": [],
   "GBPUSD=X": [],
   "USDJPY=X": [],
@@ -15621,7 +15665,9 @@
   "NZDUSD=X": [],
   "EURJPY=X": [],
   "GBPJPY=X": [],
-  "EURGBP=X": [],
+  "EURGBP=X": [
+   "reclaim_ma20"
+  ],
   "AUDJPY=X": [],
   "EURCHF=X": [],
   "EURAUD=X": [],
@@ -15629,8 +15675,6 @@
   "GC=F": [
    "breakdown_20h"
   ],
-  "SI=F": [
-   "breakdown_20h"
-  ]
+  "SI=F": []
  }
 }
