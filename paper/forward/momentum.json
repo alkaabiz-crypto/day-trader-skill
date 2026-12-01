@@ -6,44 +6,44 @@
   "cash": -0.0,
   "holdings": {
     "MRNA": {
-      "shares": 2.562821,
-      "last_price": 243.8000030517578
+      "shares": 2.560025,
+      "last_price": 238.52999877929688
     },
-    "DELL": {
-      "shares": 1.797533,
-      "last_price": 328.3999938964844
+    "SNDK": {
+      "shares": 6.505197,
+      "last_price": 93.87000274658203
     },
     "MU": {
-      "shares": 0.840608,
-      "last_price": 690.4600219726562
+      "shares": 0.83469,
+      "last_price": 731.5800170898438
     },
-    "LITE": {
-      "shares": 1.085139,
-      "last_price": 550.739990234375
-    },
-    "MRVL": {
-      "shares": 4.086933,
-      "last_price": 144.92999267578125
+    "DELL": {
+      "shares": 1.729817,
+      "last_price": 353.010009765625
     },
     "OKTA": {
-      "shares": 2.610206,
-      "last_price": 216.1999969482422
+      "shares": 2.960262,
+      "last_price": 206.27999877929688
+    },
+    "LITE": {
+      "shares": 1.052198,
+      "last_price": 580.3499755859375
     },
     "STX": {
-      "shares": 1.093521,
-      "last_price": 563.5900268554688
-    },
-    "INTC": {
-      "shares": 9.745517,
-      "last_price": 59.20000076293945
-    },
-    "WDC": {
-      "shares": 1.913945,
-      "last_price": 321.6300048828125
+      "shares": 1.028624,
+      "last_price": 593.6500244140625
     },
     "AMD": {
-      "shares": 1.177573,
-      "last_price": 427.7799987792969
+      "shares": 1.316892,
+      "last_price": 463.70001220703125
+    },
+    "WDC": {
+      "shares": 1.810814,
+      "last_price": 337.2200012207031
+    },
+    "MRVL": {
+      "shares": 3.973728,
+      "last_price": 153.6699981689453
     }
   },
   "benchmark": {
@@ -93,6 +93,41 @@
         "WDC": 130.5,
         "AMD": 127.2
       }
+    },
+    {
+      "date": "2026-12-01",
+      "picks": [
+        "MRNA",
+        "SNDK",
+        "MU",
+        "DELL",
+        "OKTA",
+        "LITE",
+        "STX",
+        "AMD",
+        "WDC",
+        "MRVL"
+      ],
+      "sold": [
+        "INTC"
+      ],
+      "bought": [
+        "SNDK"
+      ],
+      "value_before": 6107.18,
+      "costs": 0.75,
+      "scores": {
+        "MRNA": 753.4,
+        "SNDK": 415.4,
+        "MU": 274.6,
+        "DELL": 221.5,
+        "OKTA": 159.2,
+        "LITE": 158.5,
+        "STX": 134.3,
+        "AMD": 132.1,
+        "WDC": 124.6,
+        "MRVL": 120.1
+      }
     }
   ],
   "marks": [
@@ -125,7 +160,12 @@
       "date": "2026-11-30",
       "value": 5862.36,
       "spy_value": 5312.48
+    },
+    {
+      "date": "2026-12-01",
+      "value": 6106.43,
+      "spy_value": 5356.91
     }
   ],
-  "last_rebalance": "2026-11-20"
+  "last_rebalance": "2026-12-01"
 }
