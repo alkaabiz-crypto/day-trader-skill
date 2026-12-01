@@ -1971,3 +1971,32 @@ Reading: credit timing is the closest thing to an edge seen in weeks (beats ever
 2.2 bp a day of alpha) but misses the pre-registered t bar by 0.03 and weakens with a one-day delay. The bar
 stays; the rule goes to the forward ledger (scored only on new data from now on). XLE on oil fails.
 Research, not financial advice.
+
+### 2026-12-01 (daily run): bots, trial, oil, and low-volatility sector rotation (`lowvol_sectors.py`). FAIL
+
+- **Bot.** Stocks: 168 closed, net $+401.79, 64% won (today 40 live trades, net $+97.79, 28 won); 11 open are
+  still the Nov 27 half-day names waiting for Yahoo's last two bars (a settle fallback needs the owner's ok).
+  Crypto/forex: 145 closed, net $-59.87, 38% won, daily t -0.30 over 8 days (a bad day: 7 stops on Dec 1).
+- **Paper trial.** 5 trading days, 9 shadow trades, net $+7.45, t 0.76, IN PROGRESS (needs 20+ days, 30+ trades).
+  Scanner track (not part of the bar): 15 trades, net $-36.88.
+- **Oil.** DCA ladder WAIT on both (USOIL 143.55, trigger 126.54; UKOIL 59.41, trigger 52.89). MA-cross track:
+  USOIL HOLD (4 of 25), UKOIL FLAT. No new oil candidate today. Oil candidates passing every gate: 0.
+- **Reruns.** 5-minute (recent and the 4-year store), hourly and trend: no pass. Daily: s_r3 again clears the
+  daily gates but stays unproven (failed on the wider ETF set after 2014). Forward ledger: 6 sessions, too few.
+  Tiingo long store topped up (3 requests). Alpaca 7-year download restarted (89 months stored).
+- **New: low-volatility sector rotation** (Blitz & van Vliet 2007; Baker, Bradley & Wurgler 2011), pre-registered
+  and committed before the run: hold the 3 of 9 SPDR sector funds with the lowest 63-day volatility, monthly,
+  traded at the next day's close, against all 9 equal weight:
+
+| measure | value |
+|---|---|
+| after 2014 | +9.5%/yr vs +12.6%/yr for equal weight, beta 0.72 |
+| Jensen's alpha t (bar 2.0) | -0.09 (in-sample -0.58) |
+| beats random 3-fund placebos | 51% |
+| costs x2 / 1-day delay | -0.14 / +0.03 |
+| neighbours 42/3, 126/3, 63/2, 63/4 | -0.50, +0.91, -0.31, +0.51 |
+| verdict | FAIL |
+
+Reading: on sectors the low-volatility effect is just lower beta; there is no alpha after adjusting for it,
+before or after 2014. Running total: passed every gate 0. Queue: credit timing on the forward ledger; CPI-day
+test (blocked, bls.gov 403); a hard-stop DCA variant for oil. Research, not financial advice.
