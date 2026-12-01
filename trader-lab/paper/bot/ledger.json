@@ -18571,6 +18571,126 @@
    "risk_usd": 8.0,
    "setup": "opening-range breakout",
    "id": "S-fresh-2026-12-01-TLN"
+  },
+  {
+   "symbol": "EURUSD=X",
+   "side": "sell",
+   "entry_est": 1.0863661766052246,
+   "stop": 1.0880834034511022,
+   "target": 1.0829317229134696,
+   "risk_usd": 10.0,
+   "notional_usd": 6326.28,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 17:34Z",
+   "start_ts": 1796144400,
+   "status": "open",
+   "setup": "oversold (RSI under 30), 20-hour closing-low breakdown",
+   "id": "F-live-2026-12-01 17:34Z-EURUSD=X"
+  },
+  {
+   "symbol": "USDJPY=X",
+   "side": "buy",
+   "entry_est": 160.46499633789062,
+   "stop": 160.21428080967493,
+   "target": 160.96642739432198,
+   "risk_usd": 10.0,
+   "notional_usd": 6400.28,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 17:34Z",
+   "start_ts": 1796144400,
+   "status": "open",
+   "setup": "20-hour closing-high breakout, overbought (RSI over 70)",
+   "id": "F-live-2026-12-01 17:34Z-USDJPY=X"
+  },
+  {
+   "symbol": "EURUSD=X",
+   "side": "sell",
+   "entry_est": 1.0863661766052246,
+   "stop": 1.0880834034511022,
+   "target": 1.0829317229134696,
+   "risk_usd": 10.0,
+   "notional_usd": 6326.28,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 17:34Z",
+   "start_ts": 1796144400,
+   "status": "open",
+   "setup": "oversold (RSI under 30), 20-hour closing-low breakdown",
+   "id": "F-btctrend-2026-12-01 17:34Z-EURUSD=X"
+  },
+  {
+   "symbol": "USDJPY=X",
+   "side": "buy",
+   "entry_est": 160.46499633789062,
+   "stop": 160.21428080967493,
+   "target": 160.96642739432198,
+   "risk_usd": 10.0,
+   "notional_usd": 6400.28,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 17:34Z",
+   "start_ts": 1796144400,
+   "status": "open",
+   "setup": "20-hour closing-high breakout, overbought (RSI over 70)",
+   "id": "F-btctrend-2026-12-01 17:34Z-USDJPY=X"
+  },
+  {
+   "symbol": "EURUSD=X",
+   "side": "sell",
+   "entry_est": 1.0863661766052246,
+   "stop": 1.0880834034511022,
+   "target": 1.0829317229134696,
+   "risk_usd": 10.0,
+   "notional_usd": 6326.28,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 17:34Z",
+   "start_ts": 1796144400,
+   "status": "open",
+   "setup": "oversold (RSI under 30), 20-hour closing-low breakdown",
+   "id": "F-noweekend-2026-12-01 17:34Z-EURUSD=X"
+  },
+  {
+   "symbol": "USDJPY=X",
+   "side": "buy",
+   "entry_est": 160.46499633789062,
+   "stop": 160.21428080967493,
+   "target": 160.96642739432198,
+   "risk_usd": 10.0,
+   "notional_usd": 6400.28,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 17:34Z",
+   "start_ts": 1796144400,
+   "status": "open",
+   "setup": "20-hour closing-high breakout, overbought (RSI over 70)",
+   "id": "F-noweekend-2026-12-01 17:34Z-USDJPY=X"
   }
  ],
  "last_fx": {
@@ -18579,24 +18699,26 @@
   "SOL-USD": [],
   "XRP-USD": [],
   "BNB-USD": [],
-  "DOGE-USD": [
-   "reclaim_ma20"
-  ],
+  "DOGE-USD": [],
   "ADA-USD": [],
   "AVAX-USD": [],
   "LINK-USD": [],
   "LTC-USD": [],
   "DOT-USD": [],
   "BCH-USD": [],
-  "EURUSD=X": [],
+  "EURUSD=X": [
+   "oversold",
+   "breakdown_20h"
+  ],
   "GBPUSD=X": [
    "breakdown_20h"
   ],
-  "USDJPY=X": [],
-  "AUDUSD=X": [],
-  "USDCAD=X": [
-   "breakdown_20h"
+  "USDJPY=X": [
+   "breakout_20d",
+   "overbought"
   ],
+  "AUDUSD=X": [],
+  "USDCAD=X": [],
   "USDCHF=X": [
    "breakout_20d",
    "overbought"
@@ -18605,16 +18727,12 @@
   "EURJPY=X": [],
   "GBPJPY=X": [],
   "EURGBP=X": [],
-  "AUDJPY=X": [],
-  "EURCHF=X": [
-   "breakout_20d",
-   "overbought"
+  "AUDJPY=X": [
+   "breakout_20d"
   ],
-  "EURAUD=X": [
-   "breakdown_20h"
-  ],
+  "EURCHF=X": [],
+  "EURAUD=X": [],
   "GBPCHF=X": [
-   "breakout_20d",
    "overbought"
   ],
   "GC=F": [],
