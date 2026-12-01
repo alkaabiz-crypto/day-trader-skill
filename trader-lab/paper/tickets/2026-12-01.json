@@ -1,0 +1,13 @@
+[
+ {
+  "instrument": "USTEC",
+  "proxy": "QQQ",
+  "side": "sell",
+  "move_bps": 182.3,
+  "proxy_1530": 669.9650268554688,
+  "proxy_prev_close": 657.969970703125,
+  "notional_usd": 1000,
+  "max_loss_usd": 5.0,
+  "stop_pct": 0.5
+ }
+]
