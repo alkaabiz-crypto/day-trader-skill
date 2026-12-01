@@ -15633,9 +15633,14 @@
    "date": "2026-12-01",
    "opened_at": "2026-12-01 00:35Z",
    "start_ts": 1796083200,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-btctrend-2026-12-01 00:35Z-GC=F"
+   "id": "F-btctrend-2026-12-01 00:35Z-GC=F",
+   "entry": 3645.199951,
+   "exit": 3670.71419,
+   "how": "stop",
+   "pnl_usd": -10.23,
+   "closed_at": "2026-12-01 07:34Z"
   },
   {
    "symbol": "SOL-USD",
@@ -16041,10 +16046,132 @@
    "status": "open",
    "setup": "20-hour closing-high breakout",
    "id": "F-noweekend-2026-12-01 06:35Z-USDJPY=X"
+  },
+  {
+   "symbol": "BTC-USD",
+   "side": "buy",
+   "entry_est": 60498.75,
+   "stop": 59716.73395647322,
+   "target": 62062.78208705357,
+   "risk_usd": 10.0,
+   "notional_usd": 773.63,
+   "cost_bps": 6.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 07:34Z",
+   "start_ts": 1796108400,
+   "status": "open",
+   "setup": "20-hour closing-high breakout",
+   "id": "F-live-2026-12-01 07:34Z-BTC-USD"
+  },
+  {
+   "symbol": "EURJPY=X",
+   "side": "buy",
+   "entry_est": 174.21299743652344,
+   "stop": 174.00910295758928,
+   "target": 174.62078639439173,
+   "risk_usd": 10.0,
+   "notional_usd": 8544.27,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 07:34Z",
+   "start_ts": 1796108400,
+   "status": "open",
+   "setup": "20-hour closing-high breakout",
+   "id": "F-live-2026-12-01 07:34Z-EURJPY=X"
+  },
+  {
+   "symbol": "EURJPY=X",
+   "side": "buy",
+   "entry_est": 174.21299743652344,
+   "stop": 174.00910295758928,
+   "target": 174.62078639439173,
+   "risk_usd": 10.0,
+   "notional_usd": 8544.27,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 07:34Z",
+   "start_ts": 1796108400,
+   "status": "open",
+   "setup": "20-hour closing-high breakout",
+   "id": "F-btctrend-2026-12-01 07:34Z-EURJPY=X"
+  },
+  {
+   "symbol": "GBPJPY=X",
+   "side": "buy",
+   "entry_est": 208.74200439453125,
+   "stop": 208.47596849714006,
+   "target": 209.2740761893136,
+   "risk_usd": 10.0,
+   "notional_usd": 7846.38,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 07:34Z",
+   "start_ts": 1796108400,
+   "status": "open",
+   "setup": "20-hour closing-high breakout",
+   "id": "F-btctrend-2026-12-01 07:34Z-GBPJPY=X"
+  },
+  {
+   "symbol": "BTC-USD",
+   "side": "buy",
+   "entry_est": 60498.75,
+   "stop": 59716.73395647322,
+   "target": 62062.78208705357,
+   "risk_usd": 10.0,
+   "notional_usd": 773.63,
+   "cost_bps": 6.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 07:34Z",
+   "start_ts": 1796108400,
+   "status": "open",
+   "setup": "20-hour closing-high breakout",
+   "id": "F-noweekend-2026-12-01 07:34Z-BTC-USD"
+  },
+  {
+   "symbol": "EURJPY=X",
+   "side": "buy",
+   "entry_est": 174.21299743652344,
+   "stop": 174.00910295758928,
+   "target": 174.62078639439173,
+   "risk_usd": 10.0,
+   "notional_usd": 8544.27,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01 07:34Z",
+   "start_ts": 1796108400,
+   "status": "open",
+   "setup": "20-hour closing-high breakout",
+   "id": "F-noweekend-2026-12-01 07:34Z-EURJPY=X"
   }
  ],
  "last_fx": {
-  "BTC-USD": [],
+  "BTC-USD": [
+   "breakout_20d"
+  ],
   "ETH-USD": [],
   "SOL-USD": [],
   "XRP-USD": [],
@@ -16055,10 +16182,10 @@
   "LINK-USD": [],
   "LTC-USD": [],
   "DOT-USD": [],
-  "BCH-USD": [
-   "breakout_20d"
+  "BCH-USD": [],
+  "EURUSD=X": [
+   "reclaim_ma20"
   ],
-  "EURUSD=X": [],
   "GBPUSD=X": [],
   "USDJPY=X": [
    "breakout_20d"
@@ -16067,8 +16194,12 @@
   "USDCAD=X": [],
   "USDCHF=X": [],
   "NZDUSD=X": [],
-  "EURJPY=X": [],
-  "GBPJPY=X": [],
+  "EURJPY=X": [
+   "breakout_20d"
+  ],
+  "GBPJPY=X": [
+   "breakout_20d"
+  ],
   "EURGBP=X": [],
   "AUDJPY=X": [
    "breakout_20d"
