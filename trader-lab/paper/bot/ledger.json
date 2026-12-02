@@ -23876,55 +23876,170 @@
    "risk_usd": 4.11,
    "setup": "opening-range breakout",
    "id": "S-fresh-2026-12-02-SPOT"
+  },
+  {
+   "symbol": "ETH-USD",
+   "side": "buy",
+   "entry_est": 1670.6400146484375,
+   "stop": 1650.063236781529,
+   "target": 1711.7935703822545,
+   "risk_usd": 10.0,
+   "notional_usd": 811.91,
+   "cost_bps": 6.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02 17:35Z",
+   "start_ts": 1796230800,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-02 17:35Z-ETH-USD"
+  },
+  {
+   "symbol": "AVAX-USD",
+   "side": "buy",
+   "entry_est": 6.492000102996826,
+   "stop": 6.4140000854219705,
+   "target": 6.648000138146537,
+   "risk_usd": 10.0,
+   "notional_usd": 832.31,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02 17:35Z",
+   "start_ts": 1796230800,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-02 17:35Z-AVAX-USD"
+  },
+  {
+   "symbol": "EURUSD=X",
+   "side": "sell",
+   "entry_est": 1.0838934183120728,
+   "stop": 1.0855867862701416,
+   "target": 1.080506682395935,
+   "risk_usd": 10.0,
+   "notional_usd": 6400.81,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02 17:35Z",
+   "start_ts": 1796230800,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-btctrend-2026-12-02 17:35Z-EURUSD=X"
+  },
+  {
+   "symbol": "USDJPY=X",
+   "side": "buy",
+   "entry_est": 160.94200134277344,
+   "stop": 160.57225091116769,
+   "target": 161.68150220598494,
+   "risk_usd": 10.0,
+   "notional_usd": 4352.72,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02 17:35Z",
+   "start_ts": 1796230800,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-btctrend-2026-12-02 17:35Z-USDJPY=X"
+  },
+  {
+   "symbol": "ETH-USD",
+   "side": "buy",
+   "entry_est": 1670.6400146484375,
+   "stop": 1650.063236781529,
+   "target": 1711.7935703822545,
+   "risk_usd": 10.0,
+   "notional_usd": 811.91,
+   "cost_bps": 6.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02 17:35Z",
+   "start_ts": 1796230800,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-noweekend-2026-12-02 17:35Z-ETH-USD"
+  },
+  {
+   "symbol": "AVAX-USD",
+   "side": "buy",
+   "entry_est": 6.492000102996826,
+   "stop": 6.4140000854219705,
+   "target": 6.648000138146537,
+   "risk_usd": 10.0,
+   "notional_usd": 832.31,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02 17:35Z",
+   "start_ts": 1796230800,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-noweekend-2026-12-02 17:35Z-AVAX-USD"
   }
  ],
  "last_fx": {
-  "BTC-USD": [
-   "breakdown_20h"
+  "BTC-USD": [],
+  "ETH-USD": [
+   "reclaim_ma20"
   ],
-  "ETH-USD": [],
   "SOL-USD": [],
   "XRP-USD": [],
   "BNB-USD": [],
   "DOGE-USD": [],
   "ADA-USD": [],
-  "AVAX-USD": [],
+  "AVAX-USD": [
+   "reclaim_ma20"
+  ],
   "LINK-USD": [],
   "LTC-USD": [],
   "DOT-USD": [],
   "BCH-USD": [],
-  "EURUSD=X": [],
-  "GBPUSD=X": [
-   "reclaim_ma20"
-  ],
-  "USDJPY=X": [],
-  "AUDUSD=X": [
-   "breakout_20d",
-   "reclaim_ma20"
-  ],
-  "USDCAD=X": [
+  "EURUSD=X": [
    "breakdown_20h"
   ],
-  "USDCHF=X": [],
-  "NZDUSD=X": [
+  "GBPUSD=X": [
+   "breakdown_20h"
+  ],
+  "USDJPY=X": [
    "reclaim_ma20"
   ],
+  "AUDUSD=X": [],
+  "USDCAD=X": [],
+  "USDCHF=X": [],
+  "NZDUSD=X": [],
   "EURJPY=X": [],
   "GBPJPY=X": [],
-  "EURGBP=X": [],
+  "EURGBP=X": [
+   "breakdown_20h"
+  ],
   "AUDJPY=X": [],
   "EURCHF=X": [],
   "EURAUD=X": [
-   "oversold",
    "breakdown_20h"
   ],
-  "GBPCHF=X": [
-   "overbought"
-  ],
+  "GBPCHF=X": [],
   "GC=F": [],
-  "SI=F": [
-   "breakout_20d",
-   "overbought"
-  ]
+  "SI=F": []
  }
 }
