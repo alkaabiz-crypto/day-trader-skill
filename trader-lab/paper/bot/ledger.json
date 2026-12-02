@@ -19848,9 +19848,14 @@
    "date": "2026-12-01",
    "opened_at": "2026-12-01 20:34Z",
    "start_ts": 1796155200,
-   "status": "open",
+   "status": "closed",
    "setup": "oversold (RSI under 30), 20-hour closing-low breakdown",
-   "id": "F-live-2026-12-01 20:34Z-GBPUSD=X"
+   "id": "F-live-2026-12-01 20:34Z-GBPUSD=X",
+   "entry": 1.301389,
+   "exit": 1.301575,
+   "how": "time",
+   "pnl_usd": -2.42,
+   "closed_at": "2026-12-02 20:18Z"
   },
   {
    "symbol": "GBPUSD=X",
@@ -19868,9 +19873,14 @@
    "date": "2026-12-01",
    "opened_at": "2026-12-01 20:34Z",
    "start_ts": 1796155200,
-   "status": "open",
+   "status": "closed",
    "setup": "oversold (RSI under 30), 20-hour closing-low breakdown",
-   "id": "F-btctrend-2026-12-01 20:34Z-GBPUSD=X"
+   "id": "F-btctrend-2026-12-01 20:34Z-GBPUSD=X",
+   "entry": 1.301389,
+   "exit": 1.301575,
+   "how": "time",
+   "pnl_usd": -2.42,
+   "closed_at": "2026-12-02 20:18Z"
   },
   {
    "symbol": "GBPUSD=X",
@@ -19888,9 +19898,14 @@
    "date": "2026-12-01",
    "opened_at": "2026-12-01 20:34Z",
    "start_ts": 1796155200,
-   "status": "open",
+   "status": "closed",
    "setup": "oversold (RSI under 30), 20-hour closing-low breakdown",
-   "id": "F-noweekend-2026-12-01 20:34Z-GBPUSD=X"
+   "id": "F-noweekend-2026-12-01 20:34Z-GBPUSD=X",
+   "entry": 1.301389,
+   "exit": 1.301575,
+   "how": "time",
+   "pnl_usd": -2.42,
+   "closed_at": "2026-12-02 20:18Z"
   },
   {
    "symbol": "LINK-USD",
