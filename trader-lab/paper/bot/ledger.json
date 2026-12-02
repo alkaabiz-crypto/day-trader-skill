@@ -19998,9 +19998,14 @@
    "date": "2026-12-01",
    "opened_at": "2026-12-01 23:35Z",
    "start_ts": 1796166000,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-live-2026-12-01 23:35Z-LTC-USD"
+   "id": "F-live-2026-12-01 23:35Z-LTC-USD",
+   "entry": 42.782001,
+   "exit": 41.897999,
+   "how": "time",
+   "pnl_usd": 12.66,
+   "closed_at": "2026-12-02 23:34Z"
   },
   {
    "symbol": "DOT-USD",
@@ -20018,9 +20023,14 @@
    "date": "2026-12-01",
    "opened_at": "2026-12-01 23:35Z",
    "start_ts": 1796166000,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-live-2026-12-01 23:35Z-DOT-USD"
+   "id": "F-live-2026-12-01 23:35Z-DOT-USD",
+   "entry": 0.6667,
+   "exit": 0.6683,
+   "how": "time",
+   "pnl_usd": -2.85,
+   "closed_at": "2026-12-02 23:34Z"
   },
   {
    "symbol": "LTC-USD",
@@ -20038,9 +20048,14 @@
    "date": "2026-12-01",
    "opened_at": "2026-12-01 23:35Z",
    "start_ts": 1796166000,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-btctrend-2026-12-01 23:35Z-LTC-USD"
+   "id": "F-btctrend-2026-12-01 23:35Z-LTC-USD",
+   "entry": 42.782001,
+   "exit": 41.897999,
+   "how": "time",
+   "pnl_usd": 12.66,
+   "closed_at": "2026-12-02 23:34Z"
   },
   {
    "symbol": "DOT-USD",
@@ -20058,9 +20073,14 @@
    "date": "2026-12-01",
    "opened_at": "2026-12-01 23:35Z",
    "start_ts": 1796166000,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-btctrend-2026-12-01 23:35Z-DOT-USD"
+   "id": "F-btctrend-2026-12-01 23:35Z-DOT-USD",
+   "entry": 0.6667,
+   "exit": 0.6683,
+   "how": "time",
+   "pnl_usd": -2.85,
+   "closed_at": "2026-12-02 23:34Z"
   },
   {
    "symbol": "GC=F",
@@ -25761,19 +25781,59 @@
    "status": "open",
    "setup": "20-hour closing-low breakdown",
    "id": "F-btctrend-2026-12-02 22:34Z-DOGE-USD"
+  },
+  {
+   "symbol": "AVAX-USD",
+   "side": "sell",
+   "entry_est": 6.447000026702881,
+   "stop": 6.529392838478088,
+   "target": 6.282214403152466,
+   "risk_usd": 10.0,
+   "notional_usd": 782.47,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02 23:34Z",
+   "start_ts": 1796252400,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-live-2026-12-02 23:34Z-AVAX-USD"
+  },
+  {
+   "symbol": "AVAX-USD",
+   "side": "sell",
+   "entry_est": 6.447000026702881,
+   "stop": 6.529392838478088,
+   "target": 6.282214403152466,
+   "risk_usd": 10.0,
+   "notional_usd": 782.47,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02 23:34Z",
+   "start_ts": 1796252400,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-btctrend-2026-12-02 23:34Z-AVAX-USD"
   }
  ],
  "last_fx": {
-  "BTC-USD": [
-   "breakdown_20h"
-  ],
+  "BTC-USD": [],
   "ETH-USD": [
    "breakdown_20h"
   ],
   "SOL-USD": [
    "breakdown_20h"
   ],
-  "XRP-USD": [],
+  "XRP-USD": [
+   "breakdown_20h"
+  ],
   "BNB-USD": [
    "breakdown_20h"
   ],
@@ -25783,11 +25843,11 @@
   "ADA-USD": [
    "breakdown_20h"
   ],
-  "AVAX-USD": [],
-  "LINK-USD": [],
-  "LTC-USD": [
+  "AVAX-USD": [
    "breakdown_20h"
   ],
+  "LINK-USD": [],
+  "LTC-USD": [],
   "DOT-USD": [],
   "BCH-USD": [],
   "EURUSD=X": [],
@@ -25797,15 +25857,18 @@
   "USDCAD=X": [],
   "USDCHF=X": [],
   "NZDUSD=X": [],
-  "EURJPY=X": [],
+  "EURJPY=X": [
+   "breakdown_20h"
+  ],
   "GBPJPY=X": [],
   "EURGBP=X": [
-   "oversold"
+   "oversold",
+   "breakdown_20h"
   ],
   "AUDJPY=X": [],
   "EURCHF=X": [],
   "EURAUD=X": [
-   "oversold"
+   "oversold_bounce"
   ],
   "GBPCHF=X": [],
   "GC=F": [],
