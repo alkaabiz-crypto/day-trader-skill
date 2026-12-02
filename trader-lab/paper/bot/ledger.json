@@ -20323,14 +20323,13 @@
   "ADA-USD": [],
   "AVAX-USD": [],
   "LINK-USD": [
-   "oversold_bounce"
+   "oversold"
   ],
   "LTC-USD": [],
   "DOT-USD": [],
   "BCH-USD": [],
   "EURUSD=X": [
-   "oversold",
-   "oversold_bounce"
+   "oversold"
   ],
   "GBPUSD=X": [],
   "USDJPY=X": [
@@ -20341,25 +20340,15 @@
   "USDCHF=X": [
    "overbought"
   ],
-  "NZDUSD=X": [
-   "reclaim_ma20"
-  ],
+  "NZDUSD=X": [],
   "EURJPY=X": [],
   "GBPJPY=X": [],
   "EURGBP=X": [],
-  "AUDJPY=X": [
-   "reclaim_ma20"
-  ],
+  "AUDJPY=X": [],
   "EURCHF=X": [],
   "EURAUD=X": [],
-  "GBPCHF=X": [
-   "overbought"
-  ],
-  "GC=F": [
-   "breakdown_20h"
-  ],
-  "SI=F": [
-   "breakdown_20h"
-  ]
+  "GBPCHF=X": [],
+  "GC=F": [],
+  "SI=F": []
  }
 }
