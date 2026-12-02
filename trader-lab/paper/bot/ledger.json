@@ -19723,9 +19723,14 @@
    "date": "2026-12-01",
    "opened_at": "2026-12-01 19:35Z",
    "start_ts": 1796151600,
-   "status": "open",
+   "status": "closed",
    "setup": "reclaimed the 20-hour average",
-   "id": "F-live-2026-12-01 19:35Z-BNB-USD"
+   "id": "F-live-2026-12-01 19:35Z-BNB-USD",
+   "entry": 563.25,
+   "exit": 562.849976,
+   "how": "time",
+   "pnl_usd": -2.74,
+   "closed_at": "2026-12-02 19:34Z"
   },
   {
    "symbol": "EURJPY=X",
@@ -19793,9 +19798,14 @@
    "date": "2026-12-01",
    "opened_at": "2026-12-01 19:35Z",
    "start_ts": 1796151600,
-   "status": "open",
+   "status": "closed",
    "setup": "reclaimed the 20-hour average",
-   "id": "F-noweekend-2026-12-01 19:35Z-BNB-USD"
+   "id": "F-noweekend-2026-12-01 19:35Z-BNB-USD",
+   "entry": 563.25,
+   "exit": 562.849976,
+   "how": "time",
+   "pnl_usd": -2.74,
+   "closed_at": "2026-12-02 19:34Z"
   },
   {
    "symbol": "EURJPY=X",
@@ -24766,6 +24776,106 @@
    "status": "open",
    "setup": "reclaimed the 20-hour average",
    "id": "F-noweekend-2026-12-02 18:34Z-DOT-USD"
+  },
+  {
+   "symbol": "EURJPY=X",
+   "side": "sell",
+   "entry_est": 174.27699279785156,
+   "stop": 174.68628093174524,
+   "target": 173.45841653006417,
+   "risk_usd": 10.0,
+   "notional_usd": 4258.05,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02 19:35Z",
+   "start_ts": 1796238000,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-live-2026-12-02 19:35Z-EURJPY=X"
+  },
+  {
+   "symbol": "USDCAD=X",
+   "side": "sell",
+   "entry_est": 1.4221999645233154,
+   "stop": 1.4247842601367406,
+   "target": 1.4170313732964652,
+   "risk_usd": 10.0,
+   "notional_usd": 5503.24,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02 19:35Z",
+   "start_ts": 1796238000,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-live-2026-12-02 19:35Z-USDCAD=X"
+  },
+  {
+   "symbol": "EURJPY=X",
+   "side": "sell",
+   "entry_est": 174.27699279785156,
+   "stop": 174.68628093174524,
+   "target": 173.45841653006417,
+   "risk_usd": 10.0,
+   "notional_usd": 4258.05,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02 19:35Z",
+   "start_ts": 1796238000,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-btctrend-2026-12-02 19:35Z-EURJPY=X"
+  },
+  {
+   "symbol": "XRP-USD",
+   "side": "sell",
+   "entry_est": 0.9330999851226807,
+   "stop": 0.942689278296062,
+   "target": 0.9139213987759182,
+   "risk_usd": 10.0,
+   "notional_usd": 973.06,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02 19:35Z",
+   "start_ts": 1796238000,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-noweekend-2026-12-02 19:35Z-XRP-USD"
+  },
+  {
+   "symbol": "EURJPY=X",
+   "side": "sell",
+   "entry_est": 174.27699279785156,
+   "stop": 174.68628093174524,
+   "target": 173.45841653006417,
+   "risk_usd": 10.0,
+   "notional_usd": 4258.05,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02 19:35Z",
+   "start_ts": 1796238000,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-noweekend-2026-12-02 19:35Z-EURJPY=X"
   }
  ],
  "last_fx": {
@@ -24776,7 +24886,9 @@
   "SOL-USD": [
    "breakdown_20h"
   ],
-  "XRP-USD": [],
+  "XRP-USD": [
+   "breakdown_20h"
+  ],
   "BNB-USD": [],
   "DOGE-USD": [],
   "ADA-USD": [
@@ -24785,24 +24897,25 @@
   "AVAX-USD": [],
   "LINK-USD": [],
   "LTC-USD": [],
-  "DOT-USD": [
-   "reclaim_ma20"
+  "DOT-USD": [],
+  "BCH-USD": [],
+  "EURUSD=X": [
+   "breakdown_20h"
   ],
-  "BCH-USD": [
-   "breakout_20d"
-  ],
-  "EURUSD=X": [],
   "GBPUSD=X": [],
   "USDJPY=X": [],
   "AUDUSD=X": [],
-  "USDCAD=X": [],
-  "USDCHF=X": [],
-  "NZDUSD=X": [
-   "reclaim_ma20"
+  "USDCAD=X": [
+   "breakdown_20h"
   ],
-  "EURJPY=X": [],
+  "USDCHF=X": [],
+  "NZDUSD=X": [],
+  "EURJPY=X": [
+   "breakdown_20h"
+  ],
   "GBPJPY=X": [],
   "EURGBP=X": [
+   "oversold",
    "breakdown_20h"
   ],
   "AUDJPY=X": [],
