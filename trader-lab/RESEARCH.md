@@ -2000,3 +2000,32 @@ Research, not financial advice.
 Reading: on sectors the low-volatility effect is just lower beta; there is no alpha after adjusting for it,
 before or after 2014. Running total: passed every gate 0. Queue: credit timing on the forward ledger; CPI-day
 test (blocked, bls.gov 403); a hard-stop DCA variant for oil. Research, not financial advice.
+
+### 2026-12-02 (daily run): bots, trial, oil, and the oil DCA ladder with a hard stop (`oil_dca_stop.py`). FAIL
+
+- **Bot.** Stocks: 208 closed, net $+431.48, 62% won, daily t 1.52 over 6 days (today 40 live trades, net
+  $+29.69, 22 won); the 11 Nov 27 half-day names still wait for the owner's ok on a settle fallback. A new
+  challenger (spytrend, added by another session) has 40 closes, net $+29.75. Crypto/forex: 178 closed, net
+  $-169.77, 35% won, daily t -0.78 over 9 days.
+- **Paper trial.** 6 trading days, 9 shadow trades (no ticket today: no index moved 1% by 15:30), net $+7.45,
+  t 0.76, IN PROGRESS. Scanner track (not part of the bar): 18 trades, net $-57.86.
+- **Oil.** DCA ladder WAIT on both (USOIL 145.46, trigger 118.73; UKOIL 62.64, trigger 50.11). MA-cross track:
+  USOIL HOLD (5 of 25), UKOIL FLAT. Oil candidates passing every gate: 0.
+- **New: the simulated track's DCA ladder (TRACK_DCA) with a 15% hard stop** below average cost, exit at the
+  next open, pre-registered and committed before the run (USO + BNO, 5 bp + 1 bp a night):
+
+| measure | value |
+|---|---|
+| campaigns / stopped out | 54 / 12 |
+| t in-sample / 2015-21 / 2022+ / after 2014 (bar 3.0) | -1.15 / -0.52 / +1.04 / -0.13 |
+| beats random-start placebos | 26% |
+| stops 10% / 20% (after 2014) | -0.36 / +0.59 |
+| costs x2 | -0.15 |
+| the same ladder with no stop (after 2014) | +1.09 |
+| verdict | FAIL |
+
+Reading: the stop turns a weak positive ladder (t +1.09 after 2014, no stop) into nothing: oil's deep drops
+often come back, and the stop sells near the bottom. Neither version is an edge; the simulated track keeps
+running unchanged as a forward check. Running total: passed every gate 0 (oil 0). Queue: credit timing on the
+forward ledger; CPI-day test (blocked, bls.gov 403); oil term structure from individual contract months.
+Research, not financial advice.
