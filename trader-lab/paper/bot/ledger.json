@@ -20191,59 +20191,165 @@
    "status": "open",
    "setup": "20-hour closing-low breakdown",
    "id": "F-noweekend-2026-12-02 02:35Z-SOL-USD"
+  },
+  {
+   "symbol": "AUDJPY=X",
+   "side": "buy",
+   "entry_est": 106.46399688720703,
+   "stop": 106.18124607631138,
+   "target": 107.02949850899833,
+   "risk_usd": 10.0,
+   "notional_usd": 3765.29,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02 03:34Z",
+   "start_ts": 1796180400,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-02 03:34Z-AUDJPY=X"
+  },
+  {
+   "symbol": "NZDUSD=X",
+   "side": "buy",
+   "entry_est": 0.5431535840034485,
+   "stop": 0.5422509695802417,
+   "target": 0.5449588128498623,
+   "risk_usd": 10.0,
+   "notional_usd": 6017.56,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02 03:34Z",
+   "start_ts": 1796180400,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-02 03:34Z-NZDUSD=X"
+  },
+  {
+   "symbol": "AUDJPY=X",
+   "side": "buy",
+   "entry_est": 106.46399688720703,
+   "stop": 106.18124607631138,
+   "target": 107.02949850899833,
+   "risk_usd": 10.0,
+   "notional_usd": 3765.29,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02 03:34Z",
+   "start_ts": 1796180400,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-btctrend-2026-12-02 03:34Z-AUDJPY=X"
+  },
+  {
+   "symbol": "NZDUSD=X",
+   "side": "buy",
+   "entry_est": 0.5431535840034485,
+   "stop": 0.5422509695802417,
+   "target": 0.5449588128498623,
+   "risk_usd": 10.0,
+   "notional_usd": 6017.56,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02 03:34Z",
+   "start_ts": 1796180400,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-btctrend-2026-12-02 03:34Z-NZDUSD=X"
+  },
+  {
+   "symbol": "AUDJPY=X",
+   "side": "buy",
+   "entry_est": 106.46399688720703,
+   "stop": 106.18124607631138,
+   "target": 107.02949850899833,
+   "risk_usd": 10.0,
+   "notional_usd": 3765.29,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02 03:34Z",
+   "start_ts": 1796180400,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-noweekend-2026-12-02 03:34Z-AUDJPY=X"
+  },
+  {
+   "symbol": "NZDUSD=X",
+   "side": "buy",
+   "entry_est": 0.5431535840034485,
+   "stop": 0.5422509695802417,
+   "target": 0.5449588128498623,
+   "risk_usd": 10.0,
+   "notional_usd": 6017.56,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02 03:34Z",
+   "start_ts": 1796180400,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-noweekend-2026-12-02 03:34Z-NZDUSD=X"
   }
  ],
  "last_fx": {
   "BTC-USD": [],
-  "ETH-USD": [
-   "breakdown_20h"
-  ],
-  "SOL-USD": [
-   "breakdown_20h"
-  ],
-  "XRP-USD": [
-   "breakdown_20h"
-  ],
+  "ETH-USD": [],
+  "SOL-USD": [],
+  "XRP-USD": [],
   "BNB-USD": [],
-  "DOGE-USD": [
-   "breakdown_20h"
-  ],
-  "ADA-USD": [
-   "breakdown_20h"
-  ],
-  "AVAX-USD": [
-   "breakdown_20h"
-  ],
+  "DOGE-USD": [],
+  "ADA-USD": [],
+  "AVAX-USD": [],
   "LINK-USD": [
-   "oversold"
+   "oversold_bounce"
   ],
   "LTC-USD": [],
-  "DOT-USD": [
-   "breakdown_20h"
-  ],
-  "BCH-USD": [
-   "breakdown_20h"
-  ],
+  "DOT-USD": [],
+  "BCH-USD": [],
   "EURUSD=X": [
    "oversold",
-   "breakdown_20h"
+   "oversold_bounce"
   ],
   "GBPUSD=X": [],
   "USDJPY=X": [
    "overbought"
   ],
-  "AUDUSD=X": [
-   "breakdown_20h"
-  ],
+  "AUDUSD=X": [],
   "USDCAD=X": [],
   "USDCHF=X": [
    "overbought"
   ],
-  "NZDUSD=X": [],
+  "NZDUSD=X": [
+   "reclaim_ma20"
+  ],
   "EURJPY=X": [],
   "GBPJPY=X": [],
   "EURGBP=X": [],
-  "AUDJPY=X": [],
+  "AUDJPY=X": [
+   "reclaim_ma20"
+  ],
   "EURCHF=X": [],
   "EURAUD=X": [],
   "GBPCHF=X": [
