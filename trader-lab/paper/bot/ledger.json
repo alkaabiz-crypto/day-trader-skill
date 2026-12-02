@@ -20451,6 +20451,126 @@
    "status": "open",
    "setup": "reclaimed the 20-hour average",
    "id": "F-noweekend-2026-12-02 06:35Z-GBPJPY=X"
+  },
+  {
+   "symbol": "SI=F",
+   "side": "buy",
+   "entry_est": 43.685001373291016,
+   "stop": 43.1144643511091,
+   "target": 44.826075417654856,
+   "risk_usd": 10.0,
+   "notional_usd": 765.68,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02 07:34Z",
+   "start_ts": 1796194800,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-02 07:34Z-SI=F"
+  },
+  {
+   "symbol": "AUDUSD=X",
+   "side": "buy",
+   "entry_est": 0.66361403465271,
+   "stop": 0.6624896270888192,
+   "target": 0.6658628497804914,
+   "risk_usd": 10.0,
+   "notional_usd": 5901.9,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02 07:34Z",
+   "start_ts": 1796194800,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-02 07:34Z-AUDUSD=X"
+  },
+  {
+   "symbol": "SI=F",
+   "side": "buy",
+   "entry_est": 43.685001373291016,
+   "stop": 43.1144643511091,
+   "target": 44.826075417654856,
+   "risk_usd": 10.0,
+   "notional_usd": 765.68,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02 07:34Z",
+   "start_ts": 1796194800,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-btctrend-2026-12-02 07:34Z-SI=F"
+  },
+  {
+   "symbol": "AUDUSD=X",
+   "side": "buy",
+   "entry_est": 0.66361403465271,
+   "stop": 0.6624896270888192,
+   "target": 0.6658628497804914,
+   "risk_usd": 10.0,
+   "notional_usd": 5901.9,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02 07:34Z",
+   "start_ts": 1796194800,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-btctrend-2026-12-02 07:34Z-AUDUSD=X"
+  },
+  {
+   "symbol": "LTC-USD",
+   "side": "sell",
+   "entry_est": 42.64899826049805,
+   "stop": 43.197998319353374,
+   "target": 41.550998142787385,
+   "risk_usd": 10.0,
+   "notional_usd": 776.85,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02 07:34Z",
+   "start_ts": 1796194800,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-noweekend-2026-12-02 07:34Z-LTC-USD"
+  },
+  {
+   "symbol": "SI=F",
+   "side": "buy",
+   "entry_est": 43.685001373291016,
+   "stop": 43.1144643511091,
+   "target": 44.826075417654856,
+   "risk_usd": 10.0,
+   "notional_usd": 765.68,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02 07:34Z",
+   "start_ts": 1796194800,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-noweekend-2026-12-02 07:34Z-SI=F"
   }
  ],
  "last_fx": {
@@ -20462,29 +20582,39 @@
   "DOGE-USD": [],
   "ADA-USD": [],
   "AVAX-USD": [],
-  "LINK-USD": [],
-  "LTC-USD": [],
-  "DOT-USD": [],
+  "LINK-USD": [
+   "breakdown_20h"
+  ],
+  "LTC-USD": [
+   "breakdown_20h"
+  ],
+  "DOT-USD": [
+   "breakdown_20h"
+  ],
   "BCH-USD": [],
   "EURUSD=X": [],
   "GBPUSD=X": [],
   "USDJPY=X": [],
-  "AUDUSD=X": [],
+  "AUDUSD=X": [
+   "reclaim_ma20"
+  ],
   "USDCAD=X": [],
   "USDCHF=X": [],
   "NZDUSD=X": [],
-  "EURJPY=X": [
+  "EURJPY=X": [],
+  "GBPJPY=X": [],
+  "EURGBP=X": [
    "reclaim_ma20"
   ],
-  "GBPJPY=X": [
-   "reclaim_ma20"
+  "AUDJPY=X": [
+   "breakout_20d"
   ],
-  "EURGBP=X": [],
-  "AUDJPY=X": [],
   "EURCHF=X": [],
   "EURAUD=X": [],
   "GBPCHF=X": [],
   "GC=F": [],
-  "SI=F": []
+  "SI=F": [
+   "reclaim_ma20"
+  ]
  }
 }
