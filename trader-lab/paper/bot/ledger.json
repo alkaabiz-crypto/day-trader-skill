@@ -28431,6 +28431,66 @@
    "risk_usd": 7.76,
    "setup": "opening-range breakout",
    "id": "S-fresh-2026-12-03-TXN"
+  },
+  {
+   "symbol": "USDCHF=X",
+   "side": "buy",
+   "entry_est": 0.8498799800872803,
+   "stop": 0.8475506923028401,
+   "target": 0.8545385556561607,
+   "risk_usd": 10.0,
+   "notional_usd": 3648.67,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-03",
+   "opened_at": "2026-12-03 15:35Z",
+   "start_ts": 1796310000,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-03 15:35Z-USDCHF=X"
+  },
+  {
+   "symbol": "USDCHF=X",
+   "side": "buy",
+   "entry_est": 0.8498799800872803,
+   "stop": 0.8475506923028401,
+   "target": 0.8545385556561607,
+   "risk_usd": 10.0,
+   "notional_usd": 3648.67,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-03",
+   "opened_at": "2026-12-03 15:35Z",
+   "start_ts": 1796310000,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-btctrend-2026-12-03 15:35Z-USDCHF=X"
+  },
+  {
+   "symbol": "USDCHF=X",
+   "side": "buy",
+   "entry_est": 0.8498799800872803,
+   "stop": 0.8475506923028401,
+   "target": 0.8545385556561607,
+   "risk_usd": 10.0,
+   "notional_usd": 3648.67,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-03",
+   "opened_at": "2026-12-03 15:35Z",
+   "start_ts": 1796310000,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-noweekend-2026-12-03 15:35Z-USDCHF=X"
   }
  ],
  "last_fx": {
@@ -28438,69 +28498,48 @@
    "oversold",
    "oversold_bounce"
   ],
-  "ETH-USD": [
-   "oversold_bounce"
-  ],
-  "SOL-USD": [
-   "oversold_bounce"
-  ],
+  "ETH-USD": [],
+  "SOL-USD": [],
   "XRP-USD": [
-   "oversold",
    "oversold_bounce"
   ],
   "BNB-USD": [
    "oversold",
    "oversold_bounce"
   ],
-  "DOGE-USD": [
-   "oversold_bounce"
-  ],
-  "ADA-USD": [
-   "oversold_bounce"
-  ],
-  "AVAX-USD": [
-   "oversold_bounce"
-  ],
-  "LINK-USD": [
-   "oversold_bounce"
-  ],
+  "DOGE-USD": [],
+  "ADA-USD": [],
+  "AVAX-USD": [],
+  "LINK-USD": [],
   "LTC-USD": [
-   "oversold",
    "oversold_bounce"
   ],
   "DOT-USD": [
-   "oversold",
    "oversold_bounce"
   ],
-  "BCH-USD": [
-   "oversold_bounce"
-  ],
-  "EURUSD=X": [
-   "breakdown_20h"
-  ],
+  "BCH-USD": [],
+  "EURUSD=X": [],
   "GBPUSD=X": [],
   "USDJPY=X": [],
-  "AUDUSD=X": [
-   "breakdown_20h"
-  ],
+  "AUDUSD=X": [],
   "USDCAD=X": [],
-  "USDCHF=X": [],
+  "USDCHF=X": [
+   "reclaim_ma20"
+  ],
   "NZDUSD=X": [
    "breakdown_20h"
   ],
   "EURJPY=X": [
-   "oversold",
-   "breakdown_20h"
+   "oversold_bounce"
   ],
   "GBPJPY=X": [],
   "EURGBP=X": [],
-  "AUDJPY=X": [
-   "breakdown_20h"
-  ],
+  "AUDJPY=X": [],
   "EURCHF=X": [],
   "EURAUD=X": [],
   "GBPCHF=X": [],
   "GC=F": [
+   "breakout_20d",
    "overbought"
   ],
   "SI=F": []
