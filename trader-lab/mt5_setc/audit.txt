@@ -1,0 +1,18 @@
+PASS SPXUSD winter: 1-min move spikes at the NY anchors (09:30 open, 15:50 imbalance) | top minutes NY [830, 930, 1550, 1000, 931], days 235
+PASS SPXUSD summer: 1-min move spikes at the NY anchors (09:30 open, 15:50 imbalance) | top minutes NY [830, 1550, 930, 1559, 1000], days 448
+PASS SPXUSD mismatch: 1-min move spikes at the NY anchors (09:30 open, 15:50 imbalance) | top minutes NY [1550, 930, 1559, 1000, 830], days 59
+PASS EURUSD winter: biggest 1-min move at 08:30 NY | top minutes NY [830, 1000, 831], days 235
+PASS EURUSD summer: biggest 1-min move at 08:30 NY | top minutes NY [830, 1000, 831], days 450
+PASS EURUSD mismatch: biggest 1-min move at 08:30 NY | top minutes NY [830, 705, 1000], days 60
+PASS XAUUSD winter: daily break 17:00-18:00 NY empty | bars in break 0 over 192 days; 16:45-17:00 2651, 18:00-18:15 2784
+PASS XAUUSD summer: daily break 17:00-18:00 NY empty | bars in break 2 over 360 days; 16:45-17:00 5263, 18:00-18:15 5326
+PASS XAUUSD mismatch: daily break 17:00-18:00 NY empty | bars in break 0 over 48 days; 16:45-17:00 719, 18:00-18:15 703
+PASS SPXUSD winter: 15:59 NY close = official S&P close (Yahoo ^GSPC) | 220 days, median diff 0.018%, 95th 0.051%
+PASS SPXUSD summer: 15:59 NY close = official S&P close (Yahoo ^GSPC) | 434 days, median diff 0.022%, 95th 0.070%
+PASS SPXUSD mismatch: 15:59 NY close = official S&P close (Yahoo ^GSPC) | 59 days, median diff 0.018%, 95th 0.078%
+   (control: session shifted -60 min -> median diff 0.121%)
+   (control: session shifted +60 min -> median diff 0.055%)
+PASS SPXUSD up/down day agrees with official S&P | 97.1% of 712 days
+PASS BTC Binance 1h vs Alpaca BTC/USD 1h closes (2nd source, same UTC hour) | 240 bars, median diff 0.057%
+PASS BTC Binance daily bars start 00:00 UTC | 1159 days
+ALL DATA CHECKS PASSED

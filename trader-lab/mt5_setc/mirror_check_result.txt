@@ -1,0 +1,37 @@
+EA time functions vs official tz database, every hour 2024-2030: 0 differences (New York and London)
+Data check: see audit.txt (must say ALL DATA CHECKS PASSED)
+
+US500_DN3_UP from 2024-10-22 (first day with 200 sessions of history, as the research requires) to 2026-11-13
+US500_DN3_UP: reference 27 trades, EA port 27 trades, identical entry+exit+P&L 27
+
+BTC_WKND_RSI2 2024-02-01 to 2026-12-02
+BTC_WKND_RSI2: reference 432 trades, EA port 430 trades, identical entry+exit+P&L 430
+   only in reference: entry 2025-09-28 23:00 UTC side -1 exit 2025-09-29 02:00 pnl 0.63 <- paper-code quirk: opened while the previous basket was still open (it closed later inside that same 5-min bar); the EA keeps one basket at a time, as the rule says
+   only in reference: entry 2025-11-23 23:00 UTC side -1 exit 2025-11-23 23:00 pnl 4.51 <- paper-code quirk: opened while the previous basket was still open (it closed later inside that same 5-min bar); the EA keeps one basket at a time, as the rule says
+   -> 430 of 430 rule-valid reference trades identical; 2 reference-only trades are the paper overlap quirk
+
+MONTHEND_FIX 2024-01-02 to 2026-10-30 (month-end days checked: reference 34, EA port 34)
+   month-end days agree: True | r agrees: True
+MONTHEND_FIX: reference 15 trades, EA port 15 trades, identical entry+exit+P&L 15
+   2024-01-31 15:00 UTC  S&P month +3.44%  USD weaker  7 legs  $-2.95
+   2024-02-29 15:00 UTC  S&P month +4.71%  USD weaker  7 legs  $-12.54
+   2024-03-28 15:00 UTC  S&P month +3.04%  USD weaker  7 legs  $+0.99
+   2024-05-31 14:00 UTC  S&P month +4.25%  USD weaker  7 legs  $-11.09
+   2024-06-28 14:00 UTC  S&P month +3.66%  USD weaker  7 legs  $+1.67
+   2024-11-29 15:00 UTC  S&P month +4.83%  USD weaker  7 legs  $+0.89
+   2025-03-31 14:00 UTC  S&P month -7.63%  USD stronger  7 legs  $+4.12
+   2025-05-30 14:00 UTC  S&P month +4.97%  USD weaker  7 legs  $+13.86
+   2025-06-30 14:00 UTC  S&P month +5.25%  USD weaker  7 legs  $+6.08
+   2025-07-31 14:00 UTC  S&P month +3.71%  USD weaker  7 legs  $+12.45
+   2025-08-29 14:00 UTC  S&P month +3.28%  USD weaker  7 legs  $+14.77
+   2025-10-31 15:00 UTC  S&P month +3.25%  USD weaker  7 legs  $-0.14
+   2026-03-31 14:00 UTC  S&P month -5.70%  USD stronger  7 legs  $+20.79
+   2026-04-30 14:00 UTC  S&P month +9.27%  USD weaker  7 legs  $+21.05
+   2026-05-29 14:00 UTC  S&P month +4.67%  USD weaker  7 legs  $+8.27
+
+Results of the EA port on 2024-01 to 2026-11 (Exness costs, min lots; same data as above):
+   US500_DN3_UP (from 2024-10-22): 27 trades, $+185 total, $+90/yr, won 85%, worst closed-trade drop $9
+   BTC_WKND_RSI2 (from 2024-02): 430 trades, $+221 total, $+78/yr, won 76%, worst closed-trade drop $82
+   MONTHEND_FIX: 15 trades, $+78 total, $+27/yr, won 73%, worst closed-trade drop $26
+
+MIRROR CHECK PASSED: the EA logic gives the same trades as the reference rules
