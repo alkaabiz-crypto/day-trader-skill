@@ -7,43 +7,43 @@
   "holdings": {
     "MRNA": {
       "shares": 2.560025,
-      "last_price": 252.6699981689453
+      "last_price": 245.9600067138672
     },
     "SNDK": {
       "shares": 6.505197,
-      "last_price": 90.06999969482422
+      "last_price": 101.12000274658203
     },
     "MU": {
       "shares": 0.83469,
-      "last_price": 719.510009765625
+      "last_price": 761.0999755859375
     },
     "DELL": {
       "shares": 1.729817,
-      "last_price": 357.1499938964844
+      "last_price": 376.17999267578125
     },
     "OKTA": {
       "shares": 2.960262,
-      "last_price": 210.33999633789062
+      "last_price": 232.1699981689453
     },
     "LITE": {
       "shares": 1.052198,
-      "last_price": 587.3200073242188
+      "last_price": 612.6400146484375
     },
     "STX": {
       "shares": 1.028624,
-      "last_price": 577.3800048828125
+      "last_price": 581.6900024414062
     },
     "AMD": {
       "shares": 1.316892,
-      "last_price": 457.75
+      "last_price": 490.42999267578125
     },
     "WDC": {
       "shares": 1.810814,
-      "last_price": 323.20001220703125
+      "last_price": 329.7799987792969
     },
     "MRVL": {
       "shares": 3.973728,
-      "last_price": 153.9199981689453
+      "last_price": 161.4499969482422
     }
   },
   "benchmark": {
@@ -170,6 +170,11 @@
       "date": "2026-12-02",
       "value": 6085.38,
       "spy_value": 5355.53
+    },
+    {
+      "date": "2026-12-03",
+      "value": 6388.29,
+      "spy_value": 5357.85
     }
   ],
   "last_rebalance": "2026-12-01"
