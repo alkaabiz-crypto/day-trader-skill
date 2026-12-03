@@ -32188,9 +32188,34 @@
    "date": "2026-12-03",
    "opened_at": "2026-12-03 22:34Z",
    "start_ts": 1796335200,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-high breakout",
-   "id": "F-btctrend-2026-12-03 22:34Z-GBPCHF=X"
+   "id": "F-btctrend-2026-12-03 22:34Z-GBPCHF=X",
+   "entry": 1.10538,
+   "exit": 1.102602,
+   "how": "stop",
+   "pnl_usd": -10.66,
+   "closed_at": "2026-12-03 23:34Z"
+  },
+  {
+   "symbol": "BNB-USD",
+   "side": "buy",
+   "entry_est": 523.5999755859375,
+   "stop": 506.974620274135,
+   "target": 556.8506862095425,
+   "risk_usd": 10.0,
+   "notional_usd": 314.94,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-03",
+   "opened_at": "2026-12-03 23:34Z",
+   "start_ts": 1796338800,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-03 23:34Z-BNB-USD"
   }
  ],
  "last_fx": {
@@ -32198,18 +32223,14 @@
   "ETH-USD": [],
   "SOL-USD": [],
   "XRP-USD": [],
-  "BNB-USD": [],
+  "BNB-USD": [
+   "reclaim_ma20"
+  ],
   "DOGE-USD": [],
-  "ADA-USD": [
-   "reclaim_ma20"
-  ],
+  "ADA-USD": [],
   "AVAX-USD": [],
-  "LINK-USD": [
-   "reclaim_ma20"
-  ],
-  "LTC-USD": [
-   "reclaim_ma20"
-  ],
+  "LINK-USD": [],
+  "LTC-USD": [],
   "DOT-USD": [],
   "BCH-USD": [],
   "EURUSD=X": [],
@@ -32223,13 +32244,9 @@
   "GBPJPY=X": [],
   "EURGBP=X": [],
   "AUDJPY=X": [],
-  "EURCHF=X": [
-   "breakout_20d"
-  ],
+  "EURCHF=X": [],
   "EURAUD=X": [],
-  "GBPCHF=X": [
-   "breakout_20d"
-  ],
+  "GBPCHF=X": [],
   "GC=F": [],
   "SI=F": []
  }
