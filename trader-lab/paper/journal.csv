@@ -28,3 +28,6 @@ date,source,instrument,proxy,side,move_bps,entry,exit,stopped,gross_bps,cost_bps
 2026-12-02,scanner-sim,CMI,CMI,buy,0.08,459.66,456.17,1,-75.93,2.3,-78.23,919.32,-7.19
 2026-12-02,scanner-sim,CCL,CCL,buy,0.15,29.565,29.23,1,-113.31,2.3,-115.61,857.39,-9.91
 2026-12-02,scanner-sim,DD,DD,buy,0.15,158.14,157.53,1,-38.57,2.3,-40.87,948.84,-3.88
+2026-12-03,shadow-day,,,,,,,,,,,,
+2026-12-03,scanner-sim,AZN,AZN,buy,0.09,187.12,186.25,1,-46.49,2.3,-48.79,935.6,-4.57
+2026-12-03,scanner-sim,TT,TT,buy,0.12,432.535,435.71,0,73.4,2.3,71.1,865.07,6.15

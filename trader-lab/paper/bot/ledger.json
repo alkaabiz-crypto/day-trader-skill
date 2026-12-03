@@ -27492,10 +27492,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.03,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-SNDK"
+   "id": "S-live-2026-12-03-SNDK",
+   "entry": 98.730003,
+   "exit": 99.949997,
+   "how": "close",
+   "pnl_usd": 2.42,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "IONQ",
@@ -27517,10 +27522,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.37,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-IONQ"
+   "id": "S-live-2026-12-03-IONQ",
+   "entry": 33.334999,
+   "exit": 34.625,
+   "how": "close",
+   "pnl_usd": 5.52,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "IBM",
@@ -27542,10 +27552,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 5.3,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-IBM"
+   "id": "S-live-2026-12-03-IBM",
+   "entry": 268.899994,
+   "exit": 275.339996,
+   "how": "close",
+   "pnl_usd": 5.95,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "HOOD",
@@ -27567,10 +27582,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.8,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-HOOD"
+   "id": "S-live-2026-12-03-HOOD",
+   "entry": 73.010002,
+   "exit": 73.150002,
+   "how": "close",
+   "pnl_usd": 0.62,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "NBIS",
@@ -27592,10 +27612,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.62,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-NBIS"
+   "id": "S-live-2026-12-03-NBIS",
+   "entry": 110.120003,
+   "exit": 114.660004,
+   "how": "close",
+   "pnl_usd": 9.03,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "LSCC",
@@ -27617,10 +27642,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.18,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-LSCC"
+   "id": "S-live-2026-12-03-LSCC",
+   "entry": 151.179993,
+   "exit": 142.09,
+   "how": "stop",
+   "pnl_usd": -10.75,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "GEV",
@@ -27642,10 +27672,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.79,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-GEV"
+   "id": "S-live-2026-12-03-GEV",
+   "entry": 851.899902,
+   "exit": 868.72,
+   "how": "target",
+   "pnl_usd": 16.01,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "MCD",
@@ -27667,10 +27702,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 3.85,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-MCD"
+   "id": "S-live-2026-12-03-MCD",
+   "entry": 277.609985,
+   "exit": 280.21,
+   "how": "target",
+   "pnl_usd": 7.06,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "NTSK",
@@ -27692,10 +27732,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.4,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-NTSK"
+   "id": "S-live-2026-12-03-NTSK",
+   "entry": 36.68,
+   "exit": 36.439999,
+   "how": "close",
+   "pnl_usd": -0.75,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "TXN",
@@ -27717,10 +27762,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 7.76,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-TXN"
+   "id": "S-live-2026-12-03-TXN",
+   "entry": 290.329987,
+   "exit": 293.170013,
+   "how": "close",
+   "pnl_usd": 5.55,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "SNDK",
@@ -27742,10 +27792,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.03,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-SNDK"
+   "id": "S-spytrend-2026-12-03-SNDK",
+   "entry": 98.730003,
+   "exit": 99.949997,
+   "how": "close",
+   "pnl_usd": 2.42,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "IONQ",
@@ -27767,10 +27822,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.37,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-IONQ"
+   "id": "S-spytrend-2026-12-03-IONQ",
+   "entry": 33.334999,
+   "exit": 34.625,
+   "how": "close",
+   "pnl_usd": 5.52,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "IBM",
@@ -27792,10 +27852,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 5.3,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-IBM"
+   "id": "S-spytrend-2026-12-03-IBM",
+   "entry": 268.899994,
+   "exit": 275.339996,
+   "how": "close",
+   "pnl_usd": 5.95,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "HOOD",
@@ -27817,10 +27882,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.8,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-HOOD"
+   "id": "S-spytrend-2026-12-03-HOOD",
+   "entry": 73.010002,
+   "exit": 73.150002,
+   "how": "close",
+   "pnl_usd": 0.62,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "NBIS",
@@ -27842,10 +27912,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.62,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-NBIS"
+   "id": "S-spytrend-2026-12-03-NBIS",
+   "entry": 110.120003,
+   "exit": 114.660004,
+   "how": "close",
+   "pnl_usd": 9.03,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "LSCC",
@@ -27867,10 +27942,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.18,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-LSCC"
+   "id": "S-spytrend-2026-12-03-LSCC",
+   "entry": 151.179993,
+   "exit": 142.09,
+   "how": "stop",
+   "pnl_usd": -10.75,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "GEV",
@@ -27892,10 +27972,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.79,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-GEV"
+   "id": "S-spytrend-2026-12-03-GEV",
+   "entry": 851.899902,
+   "exit": 868.72,
+   "how": "target",
+   "pnl_usd": 16.01,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "MCD",
@@ -27917,10 +28002,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 3.85,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-MCD"
+   "id": "S-spytrend-2026-12-03-MCD",
+   "entry": 277.609985,
+   "exit": 280.21,
+   "how": "target",
+   "pnl_usd": 7.06,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "NTSK",
@@ -27942,10 +28032,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.4,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-NTSK"
+   "id": "S-spytrend-2026-12-03-NTSK",
+   "entry": 36.68,
+   "exit": 36.439999,
+   "how": "close",
+   "pnl_usd": -0.75,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "TXN",
@@ -27967,10 +28062,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 7.76,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-TXN"
+   "id": "S-spytrend-2026-12-03-TXN",
+   "entry": 290.329987,
+   "exit": 293.170013,
+   "how": "close",
+   "pnl_usd": 5.55,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "SNDK",
@@ -27992,10 +28092,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.03,
    "setup": "opening-range breakout",
-   "id": "S-first-2026-12-03-SNDK"
+   "id": "S-first-2026-12-03-SNDK",
+   "entry": 98.730003,
+   "exit": 99.949997,
+   "how": "close",
+   "pnl_usd": 2.42,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "IONQ",
@@ -28017,10 +28122,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.37,
    "setup": "opening-range breakout",
-   "id": "S-first-2026-12-03-IONQ"
+   "id": "S-first-2026-12-03-IONQ",
+   "entry": 33.334999,
+   "exit": 34.625,
+   "how": "close",
+   "pnl_usd": 5.52,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "IBM",
@@ -28042,10 +28152,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 5.3,
    "setup": "opening-range breakout",
-   "id": "S-first-2026-12-03-IBM"
+   "id": "S-first-2026-12-03-IBM",
+   "entry": 268.899994,
+   "exit": 275.339996,
+   "how": "close",
+   "pnl_usd": 5.95,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "HOOD",
@@ -28067,10 +28182,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.8,
    "setup": "opening-range breakout",
-   "id": "S-first-2026-12-03-HOOD"
+   "id": "S-first-2026-12-03-HOOD",
+   "entry": 73.010002,
+   "exit": 73.150002,
+   "how": "close",
+   "pnl_usd": 0.62,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "NBIS",
@@ -28092,10 +28212,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.62,
    "setup": "opening-range breakout",
-   "id": "S-first-2026-12-03-NBIS"
+   "id": "S-first-2026-12-03-NBIS",
+   "entry": 110.120003,
+   "exit": 114.660004,
+   "how": "close",
+   "pnl_usd": 9.03,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "LSCC",
@@ -28117,10 +28242,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.18,
    "setup": "opening-range breakout",
-   "id": "S-first-2026-12-03-LSCC"
+   "id": "S-first-2026-12-03-LSCC",
+   "entry": 151.179993,
+   "exit": 142.09,
+   "how": "stop",
+   "pnl_usd": -10.75,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "GEV",
@@ -28142,10 +28272,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.79,
    "setup": "opening-range breakout",
-   "id": "S-first-2026-12-03-GEV"
+   "id": "S-first-2026-12-03-GEV",
+   "entry": 851.899902,
+   "exit": 868.72,
+   "how": "target",
+   "pnl_usd": 16.01,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "MCD",
@@ -28167,10 +28302,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 3.85,
    "setup": "opening-range breakout",
-   "id": "S-first-2026-12-03-MCD"
+   "id": "S-first-2026-12-03-MCD",
+   "entry": 277.609985,
+   "exit": 280.21,
+   "how": "target",
+   "pnl_usd": 7.06,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "NTSK",
@@ -28192,10 +28332,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.4,
    "setup": "opening-range breakout",
-   "id": "S-first-2026-12-03-NTSK"
+   "id": "S-first-2026-12-03-NTSK",
+   "entry": 36.68,
+   "exit": 36.439999,
+   "how": "close",
+   "pnl_usd": -0.75,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "TXN",
@@ -28217,10 +28362,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 7.76,
    "setup": "opening-range breakout",
-   "id": "S-first-2026-12-03-TXN"
+   "id": "S-first-2026-12-03-TXN",
+   "entry": 290.329987,
+   "exit": 293.170013,
+   "how": "close",
+   "pnl_usd": 5.55,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "SNDK",
@@ -28242,10 +28392,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.03,
    "setup": "opening-range breakout",
-   "id": "S-fresh-2026-12-03-SNDK"
+   "id": "S-fresh-2026-12-03-SNDK",
+   "entry": 98.730003,
+   "exit": 99.949997,
+   "how": "close",
+   "pnl_usd": 2.42,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "IONQ",
@@ -28267,10 +28422,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.37,
    "setup": "opening-range breakout",
-   "id": "S-fresh-2026-12-03-IONQ"
+   "id": "S-fresh-2026-12-03-IONQ",
+   "entry": 33.334999,
+   "exit": 34.625,
+   "how": "close",
+   "pnl_usd": 5.52,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "IBM",
@@ -28292,10 +28452,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 5.3,
    "setup": "opening-range breakout",
-   "id": "S-fresh-2026-12-03-IBM"
+   "id": "S-fresh-2026-12-03-IBM",
+   "entry": 268.899994,
+   "exit": 275.339996,
+   "how": "close",
+   "pnl_usd": 5.95,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "HOOD",
@@ -28317,10 +28482,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.8,
    "setup": "opening-range breakout",
-   "id": "S-fresh-2026-12-03-HOOD"
+   "id": "S-fresh-2026-12-03-HOOD",
+   "entry": 73.010002,
+   "exit": 73.150002,
+   "how": "close",
+   "pnl_usd": 0.62,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "NBIS",
@@ -28342,10 +28512,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.62,
    "setup": "opening-range breakout",
-   "id": "S-fresh-2026-12-03-NBIS"
+   "id": "S-fresh-2026-12-03-NBIS",
+   "entry": 110.120003,
+   "exit": 114.660004,
+   "how": "close",
+   "pnl_usd": 9.03,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "LSCC",
@@ -28367,10 +28542,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.18,
    "setup": "opening-range breakout",
-   "id": "S-fresh-2026-12-03-LSCC"
+   "id": "S-fresh-2026-12-03-LSCC",
+   "entry": 151.179993,
+   "exit": 142.09,
+   "how": "stop",
+   "pnl_usd": -10.75,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "GEV",
@@ -28392,10 +28572,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.79,
    "setup": "opening-range breakout",
-   "id": "S-fresh-2026-12-03-GEV"
+   "id": "S-fresh-2026-12-03-GEV",
+   "entry": 851.899902,
+   "exit": 868.72,
+   "how": "target",
+   "pnl_usd": 16.01,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "MCD",
@@ -28417,10 +28602,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 3.85,
    "setup": "opening-range breakout",
-   "id": "S-fresh-2026-12-03-MCD"
+   "id": "S-fresh-2026-12-03-MCD",
+   "entry": 277.609985,
+   "exit": 280.21,
+   "how": "target",
+   "pnl_usd": 7.06,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "NTSK",
@@ -28442,10 +28632,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.4,
    "setup": "opening-range breakout",
-   "id": "S-fresh-2026-12-03-NTSK"
+   "id": "S-fresh-2026-12-03-NTSK",
+   "entry": 36.68,
+   "exit": 36.439999,
+   "how": "close",
+   "pnl_usd": -0.75,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "TXN",
@@ -28467,10 +28662,15 @@
    "opened_at": "2026-12-03 15:18Z",
    "decided_at": "10:18",
    "slot": 10,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 7.76,
    "setup": "opening-range breakout",
-   "id": "S-fresh-2026-12-03-TXN"
+   "id": "S-fresh-2026-12-03-TXN",
+   "entry": 290.329987,
+   "exit": 293.170013,
+   "how": "close",
+   "pnl_usd": 5.55,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "USDCHF=X",
@@ -28552,10 +28752,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.28,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-NVDA"
+   "id": "S-live-2026-12-03-NVDA",
+   "entry": 149.610001,
+   "exit": 150.200104,
+   "how": "close",
+   "pnl_usd": 2.22,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "ANT",
@@ -28577,10 +28782,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.43,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-ANT"
+   "id": "S-live-2026-12-03-ANT",
+   "entry": 122.129997,
+   "exit": 118.41,
+   "how": "stop",
+   "pnl_usd": -8.7,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "TSLA",
@@ -28602,10 +28812,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 5.45,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-TSLA"
+   "id": "S-live-2026-12-03-TSLA",
+   "entry": 426.190002,
+   "exit": 423.829987,
+   "how": "close",
+   "pnl_usd": -2.89,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "MRVL",
@@ -28627,10 +28842,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.12,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-MRVL"
+   "id": "S-live-2026-12-03-MRVL",
+   "entry": 162.990005,
+   "exit": 160.764999,
+   "how": "close",
+   "pnl_usd": -4.52,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "INTC",
@@ -28652,10 +28872,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.54,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-INTC"
+   "id": "S-live-2026-12-03-INTC",
+   "entry": 62.75,
+   "exit": 61.91,
+   "how": "stop",
+   "pnl_usd": -7.69,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "CRM",
@@ -28677,10 +28902,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.94,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-CRM"
+   "id": "S-live-2026-12-03-CRM",
+   "entry": 174.830002,
+   "exit": 182.044998,
+   "how": "close",
+   "pnl_usd": 13.3,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "CSCO",
@@ -28702,10 +28932,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.93,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-CSCO"
+   "id": "S-live-2026-12-03-CSCO",
+   "entry": 109.510002,
+   "exit": 108.900002,
+   "how": "close",
+   "pnl_usd": -2.18,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "TSM",
@@ -28727,10 +28962,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.64,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-TSM"
+   "id": "S-live-2026-12-03-TSM",
+   "entry": 378.160004,
+   "exit": 374.18,
+   "how": "stop",
+   "pnl_usd": -8.13,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "COIN",
@@ -28752,10 +28992,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.4,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-COIN"
+   "id": "S-live-2026-12-03-COIN",
+   "entry": 99.773598,
+   "exit": 97.61,
+   "how": "stop",
+   "pnl_usd": -9.91,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "DELL",
@@ -28777,10 +29022,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.62,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-DELL"
+   "id": "S-live-2026-12-03-DELL",
+   "entry": 380.980103,
+   "exit": 375.799988,
+   "how": "close",
+   "pnl_usd": -5.36,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "NVDA",
@@ -28802,10 +29052,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.28,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-NVDA"
+   "id": "S-spytrend-2026-12-03-NVDA",
+   "entry": 149.610001,
+   "exit": 150.200104,
+   "how": "close",
+   "pnl_usd": 2.22,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "ANT",
@@ -28827,10 +29082,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.43,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-ANT"
+   "id": "S-spytrend-2026-12-03-ANT",
+   "entry": 122.129997,
+   "exit": 118.41,
+   "how": "stop",
+   "pnl_usd": -8.7,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "TSLA",
@@ -28852,10 +29112,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 5.45,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-TSLA"
+   "id": "S-spytrend-2026-12-03-TSLA",
+   "entry": 426.190002,
+   "exit": 423.829987,
+   "how": "close",
+   "pnl_usd": -2.89,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "MRVL",
@@ -28877,10 +29142,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.12,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-MRVL"
+   "id": "S-spytrend-2026-12-03-MRVL",
+   "entry": 162.990005,
+   "exit": 160.764999,
+   "how": "close",
+   "pnl_usd": -4.52,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "INTC",
@@ -28902,10 +29172,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.54,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-INTC"
+   "id": "S-spytrend-2026-12-03-INTC",
+   "entry": 62.75,
+   "exit": 61.91,
+   "how": "stop",
+   "pnl_usd": -7.69,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "CRM",
@@ -28927,10 +29202,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.94,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-CRM"
+   "id": "S-spytrend-2026-12-03-CRM",
+   "entry": 174.830002,
+   "exit": 182.044998,
+   "how": "close",
+   "pnl_usd": 13.3,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "CSCO",
@@ -28952,10 +29232,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.93,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-CSCO"
+   "id": "S-spytrend-2026-12-03-CSCO",
+   "entry": 109.510002,
+   "exit": 108.900002,
+   "how": "close",
+   "pnl_usd": -2.18,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "TSM",
@@ -28977,10 +29262,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.64,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-TSM"
+   "id": "S-spytrend-2026-12-03-TSM",
+   "entry": 378.160004,
+   "exit": 374.18,
+   "how": "stop",
+   "pnl_usd": -8.13,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "COIN",
@@ -29002,10 +29292,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.4,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-COIN"
+   "id": "S-spytrend-2026-12-03-COIN",
+   "entry": 99.773598,
+   "exit": 97.61,
+   "how": "stop",
+   "pnl_usd": -9.91,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "DELL",
@@ -29027,10 +29322,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.62,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-DELL"
+   "id": "S-spytrend-2026-12-03-DELL",
+   "entry": 380.980103,
+   "exit": 375.799988,
+   "how": "close",
+   "pnl_usd": -5.36,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "NVDA",
@@ -29052,10 +29352,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.28,
    "setup": "opening-range breakout",
-   "id": "S-fresh-2026-12-03-NVDA"
+   "id": "S-fresh-2026-12-03-NVDA",
+   "entry": 149.610001,
+   "exit": 150.200104,
+   "how": "close",
+   "pnl_usd": 2.22,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "ANT",
@@ -29077,10 +29382,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.43,
    "setup": "opening-range breakout",
-   "id": "S-fresh-2026-12-03-ANT"
+   "id": "S-fresh-2026-12-03-ANT",
+   "entry": 122.129997,
+   "exit": 118.41,
+   "how": "stop",
+   "pnl_usd": -8.7,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "CRM",
@@ -29102,10 +29412,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.94,
    "setup": "opening-range breakout",
-   "id": "S-fresh-2026-12-03-CRM"
+   "id": "S-fresh-2026-12-03-CRM",
+   "entry": 174.830002,
+   "exit": 182.044998,
+   "how": "close",
+   "pnl_usd": 13.3,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "TSM",
@@ -29127,10 +29442,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.64,
    "setup": "opening-range breakout",
-   "id": "S-fresh-2026-12-03-TSM"
+   "id": "S-fresh-2026-12-03-TSM",
+   "entry": 378.160004,
+   "exit": 374.18,
+   "how": "stop",
+   "pnl_usd": -8.13,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "COIN",
@@ -29152,10 +29472,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.4,
    "setup": "opening-range breakout",
-   "id": "S-fresh-2026-12-03-COIN"
+   "id": "S-fresh-2026-12-03-COIN",
+   "entry": 99.773598,
+   "exit": 97.61,
+   "how": "stop",
+   "pnl_usd": -9.91,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "DELL",
@@ -29177,10 +29502,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.62,
    "setup": "opening-range breakout",
-   "id": "S-fresh-2026-12-03-DELL"
+   "id": "S-fresh-2026-12-03-DELL",
+   "entry": 380.980103,
+   "exit": 375.799988,
+   "how": "close",
+   "pnl_usd": -5.36,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "CRWV",
@@ -29202,10 +29532,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.34,
    "setup": "opening-range breakout",
-   "id": "S-fresh-2026-12-03-CRWV"
+   "id": "S-fresh-2026-12-03-CRWV",
+   "entry": 55.110001,
+   "exit": 54.669998,
+   "how": "close",
+   "pnl_usd": -1.62,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "JPM",
@@ -29227,10 +29562,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.68,
    "setup": "opening-range breakout",
-   "id": "S-fresh-2026-12-03-JPM"
+   "id": "S-fresh-2026-12-03-JPM",
+   "entry": 321.890015,
+   "exit": 321.320007,
+   "how": "close",
+   "pnl_usd": -2.46,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "FTNT",
@@ -29252,10 +29592,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 6.41,
    "setup": "opening-range breakout",
-   "id": "S-fresh-2026-12-03-FTNT"
+   "id": "S-fresh-2026-12-03-FTNT",
+   "entry": 167.962494,
+   "exit": 164.630005,
+   "how": "close",
+   "pnl_usd": -3.37,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "WDC",
@@ -29277,10 +29622,15 @@
    "opened_at": "2026-12-03 16:19Z",
    "decided_at": "11:19",
    "slot": 22,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 7.61,
    "setup": "opening-range breakout",
-   "id": "S-fresh-2026-12-03-WDC"
+   "id": "S-fresh-2026-12-03-WDC",
+   "entry": 335.959991,
+   "exit": 329.84,
+   "how": "stop",
+   "pnl_usd": -7.18,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "AMZN",
@@ -29302,10 +29652,15 @@
    "opened_at": "2026-12-03 17:18Z",
    "decided_at": "12:18",
    "slot": 34,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.72,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-AMZN"
+   "id": "S-live-2026-12-03-AMZN",
+   "entry": 259.75,
+   "exit": 258.529999,
+   "how": "close",
+   "pnl_usd": -4.42,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "CRWV",
@@ -29327,10 +29682,15 @@
    "opened_at": "2026-12-03 17:18Z",
    "decided_at": "12:18",
    "slot": 34,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.08,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-CRWV"
+   "id": "S-live-2026-12-03-CRWV",
+   "entry": 56.360001,
+   "exit": 54.669998,
+   "how": "close",
+   "pnl_usd": -3.58,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "SKHY",
@@ -29352,10 +29712,15 @@
    "opened_at": "2026-12-03 17:18Z",
    "decided_at": "12:18",
    "slot": 34,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.09,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-SKHY"
+   "id": "S-live-2026-12-03-SKHY",
+   "entry": 140.048096,
+   "exit": 139.059998,
+   "how": "close",
+   "pnl_usd": -2.47,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "PLTR",
@@ -29377,10 +29742,15 @@
    "opened_at": "2026-12-03 17:18Z",
    "decided_at": "12:18",
    "slot": 34,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.9,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-PLTR"
+   "id": "S-live-2026-12-03-PLTR",
+   "entry": 184.0,
+   "exit": 182.41,
+   "how": "stop",
+   "pnl_usd": -8.62,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "V",
@@ -29402,10 +29772,15 @@
    "opened_at": "2026-12-03 17:18Z",
    "decided_at": "12:18",
    "slot": 34,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.11,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-V"
+   "id": "S-live-2026-12-03-V",
+   "entry": 430.290009,
+   "exit": 430.089996,
+   "how": "close",
+   "pnl_usd": -0.95,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "COHR",
@@ -29427,10 +29802,15 @@
    "opened_at": "2026-12-03 17:18Z",
    "decided_at": "12:18",
    "slot": 34,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.38,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-COHR"
+   "id": "S-live-2026-12-03-COHR",
+   "entry": 272.420013,
+   "exit": 268.799988,
+   "how": "close",
+   "pnl_usd": -3.96,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "ANET",
@@ -29452,10 +29832,15 @@
    "opened_at": "2026-12-03 17:18Z",
    "decided_at": "12:18",
    "slot": 34,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 6.34,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-ANET"
+   "id": "S-live-2026-12-03-ANET",
+   "entry": 202.889999,
+   "exit": 200.740005,
+   "how": "close",
+   "pnl_usd": -2.47,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "IREN",
@@ -29477,10 +29862,15 @@
    "opened_at": "2026-12-03 17:18Z",
    "decided_at": "12:18",
    "slot": 34,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.54,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-IREN"
+   "id": "S-live-2026-12-03-IREN",
+   "entry": 16.91,
+   "exit": 16.355,
+   "how": "close",
+   "pnl_usd": -5.24,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "OKTA",
@@ -29502,10 +29892,15 @@
    "opened_at": "2026-12-03 17:18Z",
    "decided_at": "12:18",
    "slot": 34,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 7.61,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-OKTA"
+   "id": "S-live-2026-12-03-OKTA",
+   "entry": 242.850006,
+   "exit": 235.42,
+   "how": "stop",
+   "pnl_usd": -7.72,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "WDC",
@@ -29527,10 +29922,15 @@
    "opened_at": "2026-12-03 17:18Z",
    "decided_at": "12:18",
    "slot": 34,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 6.02,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-WDC"
+   "id": "S-live-2026-12-03-WDC",
+   "entry": 335.320007,
+   "exit": 329.84,
+   "how": "stop",
+   "pnl_usd": -6.06,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "AMZN",
@@ -29552,10 +29952,15 @@
    "opened_at": "2026-12-03 17:18Z",
    "decided_at": "12:18",
    "slot": 34,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.72,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-AMZN"
+   "id": "S-spytrend-2026-12-03-AMZN",
+   "entry": 259.75,
+   "exit": 258.529999,
+   "how": "close",
+   "pnl_usd": -4.42,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "CRWV",
@@ -29577,10 +29982,15 @@
    "opened_at": "2026-12-03 17:18Z",
    "decided_at": "12:18",
    "slot": 34,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.08,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-CRWV"
+   "id": "S-spytrend-2026-12-03-CRWV",
+   "entry": 56.360001,
+   "exit": 54.669998,
+   "how": "close",
+   "pnl_usd": -3.58,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "SKHY",
@@ -29602,10 +30012,15 @@
    "opened_at": "2026-12-03 17:18Z",
    "decided_at": "12:18",
    "slot": 34,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.09,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-SKHY"
+   "id": "S-spytrend-2026-12-03-SKHY",
+   "entry": 140.048096,
+   "exit": 139.059998,
+   "how": "close",
+   "pnl_usd": -2.47,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "PLTR",
@@ -29627,10 +30042,15 @@
    "opened_at": "2026-12-03 17:18Z",
    "decided_at": "12:18",
    "slot": 34,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.9,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-PLTR"
+   "id": "S-spytrend-2026-12-03-PLTR",
+   "entry": 184.0,
+   "exit": 182.41,
+   "how": "stop",
+   "pnl_usd": -8.62,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "V",
@@ -29652,10 +30072,15 @@
    "opened_at": "2026-12-03 17:18Z",
    "decided_at": "12:18",
    "slot": 34,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.11,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-V"
+   "id": "S-spytrend-2026-12-03-V",
+   "entry": 430.290009,
+   "exit": 430.089996,
+   "how": "close",
+   "pnl_usd": -0.95,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "COHR",
@@ -29677,10 +30102,15 @@
    "opened_at": "2026-12-03 17:18Z",
    "decided_at": "12:18",
    "slot": 34,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.38,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-COHR"
+   "id": "S-spytrend-2026-12-03-COHR",
+   "entry": 272.420013,
+   "exit": 268.799988,
+   "how": "close",
+   "pnl_usd": -3.96,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "ANET",
@@ -29702,10 +30132,15 @@
    "opened_at": "2026-12-03 17:18Z",
    "decided_at": "12:18",
    "slot": 34,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 6.34,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-ANET"
+   "id": "S-spytrend-2026-12-03-ANET",
+   "entry": 202.889999,
+   "exit": 200.740005,
+   "how": "close",
+   "pnl_usd": -2.47,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "IREN",
@@ -29727,10 +30162,15 @@
    "opened_at": "2026-12-03 17:18Z",
    "decided_at": "12:18",
    "slot": 34,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.54,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-IREN"
+   "id": "S-spytrend-2026-12-03-IREN",
+   "entry": 16.91,
+   "exit": 16.355,
+   "how": "close",
+   "pnl_usd": -5.24,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "OKTA",
@@ -29752,10 +30192,15 @@
    "opened_at": "2026-12-03 17:18Z",
    "decided_at": "12:18",
    "slot": 34,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 7.61,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-OKTA"
+   "id": "S-spytrend-2026-12-03-OKTA",
+   "entry": 242.850006,
+   "exit": 235.42,
+   "how": "stop",
+   "pnl_usd": -7.72,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "WDC",
@@ -29777,10 +30222,15 @@
    "opened_at": "2026-12-03 17:18Z",
    "decided_at": "12:18",
    "slot": 34,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 6.02,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-WDC"
+   "id": "S-spytrend-2026-12-03-WDC",
+   "entry": 335.320007,
+   "exit": 329.84,
+   "how": "stop",
+   "pnl_usd": -6.06,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "PLTR",
@@ -29802,10 +30252,15 @@
    "opened_at": "2026-12-03 17:18Z",
    "decided_at": "12:18",
    "slot": 34,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.9,
    "setup": "opening-range breakout",
-   "id": "S-fresh-2026-12-03-PLTR"
+   "id": "S-fresh-2026-12-03-PLTR",
+   "entry": 184.0,
+   "exit": 182.41,
+   "how": "stop",
+   "pnl_usd": -8.62,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "ANET",
@@ -29827,10 +30282,15 @@
    "opened_at": "2026-12-03 17:18Z",
    "decided_at": "12:18",
    "slot": 34,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 6.34,
    "setup": "opening-range breakout",
-   "id": "S-fresh-2026-12-03-ANET"
+   "id": "S-fresh-2026-12-03-ANET",
+   "entry": 202.889999,
+   "exit": 200.740005,
+   "how": "close",
+   "pnl_usd": -2.47,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "DDOG",
@@ -29852,10 +30312,15 @@
    "opened_at": "2026-12-03 17:18Z",
    "decided_at": "12:18",
    "slot": 34,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 7.22,
    "setup": "opening-range breakout",
-   "id": "S-fresh-2026-12-03-DDOG"
+   "id": "S-fresh-2026-12-03-DDOG",
+   "entry": 197.919998,
+   "exit": 191.18,
+   "how": "stop",
+   "pnl_usd": -6.95,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "SOL-USD",
@@ -29997,10 +30462,15 @@
    "opened_at": "2026-12-03 18:17Z",
    "decided_at": "13:17",
    "slot": 46,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.7,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-CRWD"
+   "id": "S-live-2026-12-03-CRWD",
+   "entry": 275.195007,
+   "exit": 271.290009,
+   "how": "close",
+   "pnl_usd": -4.12,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "ZS",
@@ -30022,10 +30492,15 @@
    "opened_at": "2026-12-03 18:17Z",
    "decided_at": "13:17",
    "slot": 46,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 10.0,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-ZS"
+   "id": "S-live-2026-12-03-ZS",
+   "entry": 306.01001,
+   "exit": 301.76001,
+   "how": "close",
+   "pnl_usd": -4.54,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "LRCX",
@@ -30047,10 +30522,15 @@
    "opened_at": "2026-12-03 18:17Z",
    "decided_at": "13:17",
    "slot": 46,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.46,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-LRCX"
+   "id": "S-live-2026-12-03-LRCX",
+   "entry": 209.559998,
+   "exit": 209.970001,
+   "how": "close",
+   "pnl_usd": 0.36,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "FTNT",
@@ -30072,10 +30552,15 @@
    "opened_at": "2026-12-03 18:17Z",
    "decided_at": "13:17",
    "slot": 46,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 5.02,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-FTNT"
+   "id": "S-live-2026-12-03-FTNT",
+   "entry": 166.824997,
+   "exit": 164.630005,
+   "how": "close",
+   "pnl_usd": -2.32,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "JPM",
@@ -30097,10 +30582,15 @@
    "opened_at": "2026-12-03 18:17Z",
    "decided_at": "13:17",
    "slot": 46,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 5.94,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-JPM"
+   "id": "S-live-2026-12-03-JPM",
+   "entry": 320.994995,
+   "exit": 321.320007,
+   "how": "close",
+   "pnl_usd": 0.23,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "CBRS",
@@ -30122,10 +30612,15 @@
    "opened_at": "2026-12-03 18:17Z",
    "decided_at": "13:17",
    "slot": 46,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 7.28,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-CBRS"
+   "id": "S-live-2026-12-03-CBRS",
+   "entry": 129.335007,
+   "exit": 127.519997,
+   "how": "close",
+   "pnl_usd": -2.17,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "PG",
@@ -30147,10 +30642,15 @@
    "opened_at": "2026-12-03 18:17Z",
    "decided_at": "13:17",
    "slot": 46,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 3.3,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-PG"
+   "id": "S-live-2026-12-03-PG",
+   "entry": 174.375,
+   "exit": 175.300003,
+   "how": "close",
+   "pnl_usd": 4.23,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "CAT",
@@ -30172,10 +30672,15 @@
    "opened_at": "2026-12-03 18:17Z",
    "decided_at": "13:17",
    "slot": 46,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.09,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-CAT"
+   "id": "S-live-2026-12-03-CAT",
+   "entry": 599.419983,
+   "exit": 595.859985,
+   "how": "close",
+   "pnl_usd": -3.7,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "GS",
@@ -30197,10 +30702,15 @@
    "opened_at": "2026-12-03 18:17Z",
    "decided_at": "13:17",
    "slot": 46,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 7.88,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-GS"
+   "id": "S-live-2026-12-03-GS",
+   "entry": 843.109985,
+   "exit": 841.76001,
+   "how": "close",
+   "pnl_usd": -1.85,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "ADI",
@@ -30222,10 +30732,15 @@
    "opened_at": "2026-12-03 18:17Z",
    "decided_at": "13:17",
    "slot": 46,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.79,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-ADI"
+   "id": "S-live-2026-12-03-ADI",
+   "entry": 361.029999,
+   "exit": 362.98999,
+   "how": "close",
+   "pnl_usd": 1.75,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "CRWD",
@@ -30247,10 +30762,15 @@
    "opened_at": "2026-12-03 18:17Z",
    "decided_at": "13:17",
    "slot": 46,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.7,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-CRWD"
+   "id": "S-spytrend-2026-12-03-CRWD",
+   "entry": 275.195007,
+   "exit": 271.290009,
+   "how": "close",
+   "pnl_usd": -4.12,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "ZS",
@@ -30272,10 +30792,15 @@
    "opened_at": "2026-12-03 18:17Z",
    "decided_at": "13:17",
    "slot": 46,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 10.0,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-ZS"
+   "id": "S-spytrend-2026-12-03-ZS",
+   "entry": 306.01001,
+   "exit": 301.76001,
+   "how": "close",
+   "pnl_usd": -4.54,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "LRCX",
@@ -30297,10 +30822,15 @@
    "opened_at": "2026-12-03 18:17Z",
    "decided_at": "13:17",
    "slot": 46,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.46,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-LRCX"
+   "id": "S-spytrend-2026-12-03-LRCX",
+   "entry": 209.559998,
+   "exit": 209.970001,
+   "how": "close",
+   "pnl_usd": 0.36,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "FTNT",
@@ -30322,10 +30852,15 @@
    "opened_at": "2026-12-03 18:17Z",
    "decided_at": "13:17",
    "slot": 46,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 5.02,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-FTNT"
+   "id": "S-spytrend-2026-12-03-FTNT",
+   "entry": 166.824997,
+   "exit": 164.630005,
+   "how": "close",
+   "pnl_usd": -2.32,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "JPM",
@@ -30347,10 +30882,15 @@
    "opened_at": "2026-12-03 18:17Z",
    "decided_at": "13:17",
    "slot": 46,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 5.94,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-JPM"
+   "id": "S-spytrend-2026-12-03-JPM",
+   "entry": 320.994995,
+   "exit": 321.320007,
+   "how": "close",
+   "pnl_usd": 0.23,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "CBRS",
@@ -30372,10 +30912,15 @@
    "opened_at": "2026-12-03 18:17Z",
    "decided_at": "13:17",
    "slot": 46,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 7.28,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-CBRS"
+   "id": "S-spytrend-2026-12-03-CBRS",
+   "entry": 129.335007,
+   "exit": 127.519997,
+   "how": "close",
+   "pnl_usd": -2.17,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "PG",
@@ -30397,10 +30942,15 @@
    "opened_at": "2026-12-03 18:17Z",
    "decided_at": "13:17",
    "slot": 46,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 3.3,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-PG"
+   "id": "S-spytrend-2026-12-03-PG",
+   "entry": 174.375,
+   "exit": 175.300003,
+   "how": "close",
+   "pnl_usd": 4.23,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "CAT",
@@ -30422,10 +30972,15 @@
    "opened_at": "2026-12-03 18:17Z",
    "decided_at": "13:17",
    "slot": 46,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.09,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-CAT"
+   "id": "S-spytrend-2026-12-03-CAT",
+   "entry": 599.419983,
+   "exit": 595.859985,
+   "how": "close",
+   "pnl_usd": -3.7,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "GS",
@@ -30447,10 +31002,15 @@
    "opened_at": "2026-12-03 18:17Z",
    "decided_at": "13:17",
    "slot": 46,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 7.88,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-GS"
+   "id": "S-spytrend-2026-12-03-GS",
+   "entry": 843.109985,
+   "exit": 841.76001,
+   "how": "close",
+   "pnl_usd": -1.85,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "ADI",
@@ -30472,10 +31032,15 @@
    "opened_at": "2026-12-03 18:17Z",
    "decided_at": "13:17",
    "slot": 46,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 8.79,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-ADI"
+   "id": "S-spytrend-2026-12-03-ADI",
+   "entry": 361.029999,
+   "exit": 362.98999,
+   "how": "close",
+   "pnl_usd": 1.75,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "INTU",
@@ -30497,10 +31062,15 @@
    "opened_at": "2026-12-03 18:17Z",
    "decided_at": "13:17",
    "slot": 46,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 7.32,
    "setup": "opening-range breakout",
-   "id": "S-fresh-2026-12-03-INTU"
+   "id": "S-fresh-2026-12-03-INTU",
+   "entry": 271.690002,
+   "exit": 271.929993,
+   "how": "close",
+   "pnl_usd": 0.14,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "USDCAD=X",
@@ -30742,10 +31312,15 @@
    "opened_at": "2026-12-03 19:35Z",
    "decided_at": "14:35",
    "slot": 61,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 2.12,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-BRK.B"
+   "id": "S-live-2026-12-03-BRK.B",
+   "entry": 573.460022,
+   "exit": 574.289978,
+   "how": "close",
+   "pnl_usd": 0.59,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "AMAT",
@@ -30767,10 +31342,15 @@
    "opened_at": "2026-12-03 19:35Z",
    "decided_at": "14:35",
    "slot": 61,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.54,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-AMAT"
+   "id": "S-live-2026-12-03-AMAT",
+   "entry": 342.179993,
+   "exit": 342.320007,
+   "how": "close",
+   "pnl_usd": -0.25,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "MA",
@@ -30792,10 +31372,15 @@
    "opened_at": "2026-12-03 19:35Z",
    "decided_at": "14:35",
    "slot": 61,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 3.73,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-MA"
+   "id": "S-live-2026-12-03-MA",
+   "entry": 663.844971,
+   "exit": 666.51001,
+   "how": "close",
+   "pnl_usd": 2.32,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "KO",
@@ -30817,10 +31402,15 @@
    "opened_at": "2026-12-03 19:35Z",
    "decided_at": "14:35",
    "slot": 61,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.18,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-KO"
+   "id": "S-live-2026-12-03-KO",
+   "entry": 94.949997,
+   "exit": 95.0,
+   "how": "close",
+   "pnl_usd": 0.06,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "PWR",
@@ -30842,10 +31432,15 @@
    "opened_at": "2026-12-03 19:35Z",
    "decided_at": "14:35",
    "slot": 61,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 5.6,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-PWR"
+   "id": "S-live-2026-12-03-PWR",
+   "entry": 688.265015,
+   "exit": 682.82,
+   "how": "stop",
+   "pnl_usd": -5.73,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "KLAC",
@@ -30867,10 +31462,15 @@
    "opened_at": "2026-12-03 19:35Z",
    "decided_at": "14:35",
    "slot": 61,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 7.48,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-KLAC"
+   "id": "S-live-2026-12-03-KLAC",
+   "entry": 152.970001,
+   "exit": 153.029999,
+   "how": "close",
+   "pnl_usd": -0.13,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "AKAM",
@@ -30892,10 +31492,15 @@
    "opened_at": "2026-12-03 19:35Z",
    "decided_at": "14:35",
    "slot": 61,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 7.18,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-AKAM"
+   "id": "S-live-2026-12-03-AKAM",
+   "entry": 102.389999,
+   "exit": 101.485001,
+   "how": "close",
+   "pnl_usd": -1.86,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "ALNY",
@@ -30917,10 +31522,15 @@
    "opened_at": "2026-12-03 19:35Z",
    "decided_at": "14:35",
    "slot": 61,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.34,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-ALNY"
+   "id": "S-live-2026-12-03-ALNY",
+   "entry": 175.410004,
+   "exit": 176.815002,
+   "how": "close",
+   "pnl_usd": 1.32,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "HPE",
@@ -30942,10 +31552,15 @@
    "opened_at": "2026-12-03 19:35Z",
    "decided_at": "14:35",
    "slot": 61,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.4,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-HPE"
+   "id": "S-live-2026-12-03-HPE",
+   "entry": 47.98,
+   "exit": 47.945,
+   "how": "close",
+   "pnl_usd": -0.78,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "AAL",
@@ -30967,10 +31582,15 @@
    "opened_at": "2026-12-03 19:35Z",
    "decided_at": "14:35",
    "slot": 61,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 7.9,
    "setup": "opening-range breakout",
-   "id": "S-live-2026-12-03-AAL"
+   "id": "S-live-2026-12-03-AAL",
+   "entry": 12.485,
+   "exit": 12.535,
+   "how": "close",
+   "pnl_usd": 2.8,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "BRK.B",
@@ -30992,10 +31612,15 @@
    "opened_at": "2026-12-03 19:35Z",
    "decided_at": "14:35",
    "slot": 61,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 2.12,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-BRK.B"
+   "id": "S-spytrend-2026-12-03-BRK.B",
+   "entry": 573.460022,
+   "exit": 574.289978,
+   "how": "close",
+   "pnl_usd": 0.59,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "AMAT",
@@ -31017,10 +31642,15 @@
    "opened_at": "2026-12-03 19:35Z",
    "decided_at": "14:35",
    "slot": 61,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.54,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-AMAT"
+   "id": "S-spytrend-2026-12-03-AMAT",
+   "entry": 342.179993,
+   "exit": 342.320007,
+   "how": "close",
+   "pnl_usd": -0.25,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "MA",
@@ -31042,10 +31672,15 @@
    "opened_at": "2026-12-03 19:35Z",
    "decided_at": "14:35",
    "slot": 61,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 3.73,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-MA"
+   "id": "S-spytrend-2026-12-03-MA",
+   "entry": 663.844971,
+   "exit": 666.51001,
+   "how": "close",
+   "pnl_usd": 2.32,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "KO",
@@ -31067,10 +31702,15 @@
    "opened_at": "2026-12-03 19:35Z",
    "decided_at": "14:35",
    "slot": 61,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.18,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-KO"
+   "id": "S-spytrend-2026-12-03-KO",
+   "entry": 94.949997,
+   "exit": 95.0,
+   "how": "close",
+   "pnl_usd": 0.06,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "PWR",
@@ -31092,10 +31732,15 @@
    "opened_at": "2026-12-03 19:35Z",
    "decided_at": "14:35",
    "slot": 61,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 5.6,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-PWR"
+   "id": "S-spytrend-2026-12-03-PWR",
+   "entry": 688.265015,
+   "exit": 682.82,
+   "how": "stop",
+   "pnl_usd": -5.73,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "KLAC",
@@ -31117,10 +31762,15 @@
    "opened_at": "2026-12-03 19:35Z",
    "decided_at": "14:35",
    "slot": 61,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 7.48,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-KLAC"
+   "id": "S-spytrend-2026-12-03-KLAC",
+   "entry": 152.970001,
+   "exit": 153.029999,
+   "how": "close",
+   "pnl_usd": -0.13,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "AKAM",
@@ -31142,10 +31792,15 @@
    "opened_at": "2026-12-03 19:35Z",
    "decided_at": "14:35",
    "slot": 61,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 7.18,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-AKAM"
+   "id": "S-spytrend-2026-12-03-AKAM",
+   "entry": 102.389999,
+   "exit": 101.485001,
+   "how": "close",
+   "pnl_usd": -1.86,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "ALNY",
@@ -31167,10 +31822,15 @@
    "opened_at": "2026-12-03 19:35Z",
    "decided_at": "14:35",
    "slot": 61,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.34,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-ALNY"
+   "id": "S-spytrend-2026-12-03-ALNY",
+   "entry": 175.410004,
+   "exit": 176.815002,
+   "how": "close",
+   "pnl_usd": 1.32,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "HPE",
@@ -31192,10 +31852,15 @@
    "opened_at": "2026-12-03 19:35Z",
    "decided_at": "14:35",
    "slot": 61,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 9.4,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-HPE"
+   "id": "S-spytrend-2026-12-03-HPE",
+   "entry": 47.98,
+   "exit": 47.945,
+   "how": "close",
+   "pnl_usd": -0.78,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "AAL",
@@ -31217,10 +31882,15 @@
    "opened_at": "2026-12-03 19:35Z",
    "decided_at": "14:35",
    "slot": 61,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 7.9,
    "setup": "opening-range breakout",
-   "id": "S-spytrend-2026-12-03-AAL"
+   "id": "S-spytrend-2026-12-03-AAL",
+   "entry": 12.485,
+   "exit": 12.535,
+   "how": "close",
+   "pnl_usd": 2.8,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "BRK.B",
@@ -31242,10 +31912,15 @@
    "opened_at": "2026-12-03 19:35Z",
    "decided_at": "14:35",
    "slot": 61,
-   "status": "open",
+   "status": "closed",
    "risk_usd": 2.12,
    "setup": "opening-range breakout",
-   "id": "S-fresh-2026-12-03-BRK.B"
+   "id": "S-fresh-2026-12-03-BRK.B",
+   "entry": 573.460022,
+   "exit": 574.289978,
+   "how": "close",
+   "pnl_usd": 0.59,
+   "closed_at": "2026-12-03 21:41Z"
   },
   {
    "symbol": "BTC-USD",
@@ -31346,43 +32021,137 @@
    "status": "open",
    "setup": "reclaimed the 20-hour average",
    "id": "F-noweekend-2026-12-03 20:34Z-GBPJPY=X"
+  },
+  {
+   "symbol": "DOT-USD",
+   "side": "buy",
+   "entry_est": 0.6453999876976013,
+   "stop": 0.6152178559984479,
+   "target": 0.705764251095908,
+   "risk_usd": 10.0,
+   "notional_usd": 213.84,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-03",
+   "opened_at": "2026-12-03 21:43Z",
+   "start_ts": 1796331600,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-03 21:43Z-DOT-USD"
+  },
+  {
+   "symbol": "ETH-USD",
+   "side": "buy",
+   "entry_est": 1612.3399658203125,
+   "stop": 1561.4760262625557,
+   "target": 1714.0678449358259,
+   "risk_usd": 10.0,
+   "notional_usd": 316.99,
+   "cost_bps": 6.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-03",
+   "opened_at": "2026-12-03 21:43Z",
+   "start_ts": 1796331600,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-03 21:43Z-ETH-USD"
+  },
+  {
+   "symbol": "EURCHF=X",
+   "side": "buy",
+   "entry_est": 0.9217900037765503,
+   "stop": 0.9193353610379356,
+   "target": 0.9266992892537799,
+   "risk_usd": 10.0,
+   "notional_usd": 3755.29,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-03",
+   "opened_at": "2026-12-03 21:43Z",
+   "start_ts": 1796331600,
+   "status": "open",
+   "setup": "20-hour closing-high breakout",
+   "id": "F-btctrend-2026-12-03 21:43Z-EURCHF=X"
+  },
+  {
+   "symbol": "EURJPY=X",
+   "side": "buy",
+   "entry_est": 173.9429931640625,
+   "stop": 173.5850317818778,
+   "target": 174.65891592843192,
+   "risk_usd": 10.0,
+   "notional_usd": 4859.27,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-03",
+   "opened_at": "2026-12-03 21:43Z",
+   "start_ts": 1796331600,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-btctrend-2026-12-03 21:43Z-EURJPY=X"
   }
  ],
  "last_fx": {
   "BTC-USD": [
-   "oversold",
-   "breakdown_20h"
+   "oversold_bounce"
   ],
-  "ETH-USD": [],
-  "SOL-USD": [],
+  "ETH-USD": [
+   "reclaim_ma20"
+  ],
+  "SOL-USD": [
+   "reclaim_ma20"
+  ],
   "XRP-USD": [
-   "oversold",
    "oversold_bounce"
   ],
   "BNB-USD": [
-   "oversold"
+   "oversold_bounce"
   ],
-  "DOGE-USD": [],
+  "DOGE-USD": [
+   "reclaim_ma20"
+  ],
   "ADA-USD": [],
-  "AVAX-USD": [],
+  "AVAX-USD": [
+   "reclaim_ma20"
+  ],
   "LINK-USD": [],
   "LTC-USD": [],
-  "DOT-USD": [],
-  "BCH-USD": [],
+  "DOT-USD": [
+   "reclaim_ma20"
+  ],
+  "BCH-USD": [
+   "reclaim_ma20"
+  ],
   "EURUSD=X": [],
   "GBPUSD=X": [],
   "USDJPY=X": [],
   "AUDUSD=X": [],
   "USDCAD=X": [],
-  "USDCHF=X": [],
+  "USDCHF=X": [
+   "breakout_20d"
+  ],
   "NZDUSD=X": [],
-  "EURJPY=X": [],
-  "GBPJPY=X": [
+  "EURJPY=X": [
    "reclaim_ma20"
   ],
+  "GBPJPY=X": [],
   "EURGBP=X": [],
   "AUDJPY=X": [],
-  "EURCHF=X": [],
+  "EURCHF=X": [
+   "breakout_20d"
+  ],
   "EURAUD=X": [],
   "GBPCHF=X": [],
   "GC=F": [],
