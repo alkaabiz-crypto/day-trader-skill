@@ -29856,57 +29856,164 @@
    "risk_usd": 7.22,
    "setup": "opening-range breakout",
    "id": "S-fresh-2026-12-03-DDOG"
+  },
+  {
+   "symbol": "SOL-USD",
+   "side": "buy",
+   "entry_est": 68.37999725341797,
+   "stop": 66.00356660570417,
+   "target": 73.13285854884556,
+   "risk_usd": 10.0,
+   "notional_usd": 287.74,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-03",
+   "opened_at": "2026-12-03 17:35Z",
+   "start_ts": 1796317200,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-03 17:35Z-SOL-USD"
+  },
+  {
+   "symbol": "AUDJPY=X",
+   "side": "buy",
+   "entry_est": 106.5479965209961,
+   "stop": 106.20106724330357,
+   "target": 107.24185507638114,
+   "risk_usd": 10.0,
+   "notional_usd": 3071.17,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-03",
+   "opened_at": "2026-12-03 17:35Z",
+   "start_ts": 1796317200,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-03 17:35Z-AUDJPY=X"
+  },
+  {
+   "symbol": "AUDJPY=X",
+   "side": "buy",
+   "entry_est": 106.5479965209961,
+   "stop": 106.20106724330357,
+   "target": 107.24185507638114,
+   "risk_usd": 10.0,
+   "notional_usd": 3071.17,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-03",
+   "opened_at": "2026-12-03 17:35Z",
+   "start_ts": 1796317200,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-btctrend-2026-12-03 17:35Z-AUDJPY=X"
+  },
+  {
+   "symbol": "GBPJPY=X",
+   "side": "buy",
+   "entry_est": 208.67599487304688,
+   "stop": 208.16803250994002,
+   "target": 209.69191959926061,
+   "risk_usd": 10.0,
+   "notional_usd": 4108.1,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-03",
+   "opened_at": "2026-12-03 17:35Z",
+   "start_ts": 1796317200,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-btctrend-2026-12-03 17:35Z-GBPJPY=X"
+  },
+  {
+   "symbol": "SOL-USD",
+   "side": "buy",
+   "entry_est": 68.37999725341797,
+   "stop": 66.00356660570417,
+   "target": 73.13285854884556,
+   "risk_usd": 10.0,
+   "notional_usd": 287.74,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-03",
+   "opened_at": "2026-12-03 17:35Z",
+   "start_ts": 1796317200,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-noweekend-2026-12-03 17:35Z-SOL-USD"
+  },
+  {
+   "symbol": "AUDJPY=X",
+   "side": "buy",
+   "entry_est": 106.5479965209961,
+   "stop": 106.20106724330357,
+   "target": 107.24185507638114,
+   "risk_usd": 10.0,
+   "notional_usd": 3071.17,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-03",
+   "opened_at": "2026-12-03 17:35Z",
+   "start_ts": 1796317200,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-noweekend-2026-12-03 17:35Z-AUDJPY=X"
   }
  ],
  "last_fx": {
-  "BTC-USD": [
-   "oversold",
-   "oversold_bounce"
-  ],
+  "BTC-USD": [],
   "ETH-USD": [],
-  "SOL-USD": [],
-  "XRP-USD": [
-   "oversold_bounce"
+  "SOL-USD": [
+   "reclaim_ma20"
   ],
-  "BNB-USD": [
-   "oversold",
-   "oversold_bounce"
-  ],
+  "XRP-USD": [],
+  "BNB-USD": [],
   "DOGE-USD": [],
   "ADA-USD": [],
   "AVAX-USD": [],
   "LINK-USD": [],
-  "LTC-USD": [
-   "oversold_bounce"
-  ],
-  "DOT-USD": [
-   "oversold_bounce"
-  ],
+  "LTC-USD": [],
+  "DOT-USD": [],
   "BCH-USD": [],
   "EURUSD=X": [],
   "GBPUSD=X": [],
   "USDJPY=X": [],
   "AUDUSD=X": [],
   "USDCAD=X": [],
-  "USDCHF=X": [
+  "USDCHF=X": [],
+  "NZDUSD=X": [],
+  "EURJPY=X": [
    "reclaim_ma20"
   ],
-  "NZDUSD=X": [
-   "breakdown_20h"
+  "GBPJPY=X": [
+   "reclaim_ma20"
   ],
-  "EURJPY=X": [
-   "oversold_bounce"
-  ],
-  "GBPJPY=X": [],
   "EURGBP=X": [],
-  "AUDJPY=X": [],
+  "AUDJPY=X": [
+   "reclaim_ma20"
+  ],
   "EURCHF=X": [],
   "EURAUD=X": [],
   "GBPCHF=X": [],
-  "GC=F": [
-   "breakout_20d",
-   "overbought"
-  ],
+  "GC=F": [],
   "SI=F": []
  }
 }
