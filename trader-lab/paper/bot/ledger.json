@@ -30501,14 +30501,132 @@
    "risk_usd": 7.32,
    "setup": "opening-range breakout",
    "id": "S-fresh-2026-12-03-INTU"
+  },
+  {
+   "symbol": "USDCAD=X",
+   "side": "buy",
+   "entry_est": 1.4263900518417358,
+   "stop": 1.4235217869281769,
+   "target": 1.4321265816688538,
+   "risk_usd": 10.0,
+   "notional_usd": 4973.01,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-03",
+   "opened_at": "2026-12-03 18:34Z",
+   "start_ts": 1796320800,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-03 18:34Z-USDCAD=X"
+  },
+  {
+   "symbol": "EURUSD=X",
+   "side": "sell",
+   "entry_est": 1.0814317464828491,
+   "stop": 1.0831014599118913,
+   "target": 1.0780923196247645,
+   "risk_usd": 10.0,
+   "notional_usd": 6476.75,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-03",
+   "opened_at": "2026-12-03 18:34Z",
+   "start_ts": 1796320800,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-live-2026-12-03 18:34Z-EURUSD=X"
+  },
+  {
+   "symbol": "USDCAD=X",
+   "side": "buy",
+   "entry_est": 1.4263900518417358,
+   "stop": 1.4235217869281769,
+   "target": 1.4321265816688538,
+   "risk_usd": 10.0,
+   "notional_usd": 4973.01,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-03",
+   "opened_at": "2026-12-03 18:34Z",
+   "start_ts": 1796320800,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-btctrend-2026-12-03 18:34Z-USDCAD=X"
+  },
+  {
+   "symbol": "EURUSD=X",
+   "side": "sell",
+   "entry_est": 1.0814317464828491,
+   "stop": 1.0831014599118913,
+   "target": 1.0780923196247645,
+   "risk_usd": 10.0,
+   "notional_usd": 6476.75,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-03",
+   "opened_at": "2026-12-03 18:34Z",
+   "start_ts": 1796320800,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-btctrend-2026-12-03 18:34Z-EURUSD=X"
+  },
+  {
+   "symbol": "USDCAD=X",
+   "side": "buy",
+   "entry_est": 1.4263900518417358,
+   "stop": 1.4235217869281769,
+   "target": 1.4321265816688538,
+   "risk_usd": 10.0,
+   "notional_usd": 4973.01,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-03",
+   "opened_at": "2026-12-03 18:34Z",
+   "start_ts": 1796320800,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-noweekend-2026-12-03 18:34Z-USDCAD=X"
+  },
+  {
+   "symbol": "EURUSD=X",
+   "side": "sell",
+   "entry_est": 1.0814317464828491,
+   "stop": 1.0831014599118913,
+   "target": 1.0780923196247645,
+   "risk_usd": 10.0,
+   "notional_usd": 6476.75,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-03",
+   "opened_at": "2026-12-03 18:34Z",
+   "start_ts": 1796320800,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-noweekend-2026-12-03 18:34Z-EURUSD=X"
   }
  ],
  "last_fx": {
   "BTC-USD": [],
   "ETH-USD": [],
-  "SOL-USD": [
-   "reclaim_ma20"
-  ],
+  "SOL-USD": [],
   "XRP-USD": [],
   "BNB-USD": [],
   "DOGE-USD": [],
@@ -30518,27 +30636,29 @@
   "LTC-USD": [],
   "DOT-USD": [],
   "BCH-USD": [],
-  "EURUSD=X": [],
+  "EURUSD=X": [
+   "breakdown_20h"
+  ],
   "GBPUSD=X": [],
   "USDJPY=X": [],
   "AUDUSD=X": [],
-  "USDCAD=X": [],
-  "USDCHF=X": [],
+  "USDCAD=X": [
+   "reclaim_ma20"
+  ],
+  "USDCHF=X": [
+   "breakout_20d"
+  ],
   "NZDUSD=X": [],
-  "EURJPY=X": [
-   "reclaim_ma20"
-  ],
-  "GBPJPY=X": [
-   "reclaim_ma20"
-  ],
+  "EURJPY=X": [],
+  "GBPJPY=X": [],
   "EURGBP=X": [],
-  "AUDJPY=X": [
-   "reclaim_ma20"
-  ],
+  "AUDJPY=X": [],
   "EURCHF=X": [],
   "EURAUD=X": [],
   "GBPCHF=X": [],
   "GC=F": [],
-  "SI=F": []
+  "SI=F": [
+   "breakout_20d"
+  ]
  }
 }
