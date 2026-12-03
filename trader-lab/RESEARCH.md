@@ -2029,3 +2029,31 @@ often come back, and the stop sells near the bottom. Neither version is an edge;
 running unchanged as a forward check. Running total: passed every gate 0 (oil 0). Queue: credit timing on the
 forward ledger; CPI-day test (blocked, bls.gov 403); oil term structure from individual contract months.
 Research, not financial advice.
+
+### 2026-12-03 (daily run): bots, trial, oil, and weekly sector reversal (`sector_reversal.py`). FAIL
+
+- **Bot.** Stocks: 258 closed, net $+379.00, 57% won, daily t 1.24 over 7 days (today 50 live trades, net
+  $-52.48, 19 won); the 11 Nov 27 half-day names still wait for the owner's ok on a settle fallback.
+  Crypto/forex: 216 closed, net $-28.97, 38% won (today 31 closes, net $+166.97: Bitcoin fell about 14% and the
+  breakdown shorts paid, which shows how much one big move can swing a short record).
+- **Paper trial.** 7 trading days, 9 shadow trades (no ticket today), net $+7.45, t 0.76, IN PROGRESS.
+  Scanner track (not part of the bar): 20 trades, net $-56.28.
+- **Oil.** DCA ladder WAIT on both (USOIL 140.18, trigger 118.73; UKOIL 60.72, trigger 50.11). MA-cross track:
+  USOIL HOLD (6 of 25), UKOIL FLAT. Oil candidates passing every gate: 0.
+- **New: weekly short-term reversal on the 9 SPDR sectors** (Lehmann 1990; Lo & MacKinlay 1990), pre-registered
+  and committed before the run: hold the 3 worst funds of the last 5 days for the next week, traded at the next
+  day's close, against all 9 equal weight:
+
+| measure | value |
+|---|---|
+| after 2014 | +10.3%/yr vs +12.7%/yr for equal weight, beta 1.07 |
+| Jensen's alpha t (bar 2.0) | -1.43 (in-sample +0.70) |
+| beats random 3-fund placebos | 26% |
+| costs x2 / 1-day delay | -2.03 / -1.78 |
+| neighbours 3/3, 10/3, 5/2, 5/4 | -0.60, +0.11, -1.38, -1.21 |
+| verdict | FAIL |
+
+Reading: the stock-level weekly reversal does not carry over to sector funds after 2014; the weekly turnover
+also costs more than any reversal it catches. Running total: passed every gate 0 (oil 0). Queue: credit timing
+on the forward ledger; CPI-day test (blocked, bls.gov 403); oil term structure from individual contract months.
+Research, not financial advice.
