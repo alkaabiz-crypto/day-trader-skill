@@ -129,3 +129,7 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 - Signal: long-bond fund (VUSTX to 2002, TLT after) daily return > 1.5 sd of prior 60 days; buy US500 at close.
 - BU_UP (exit first up close, max 5): 1990-2011 win 71% t2.56 rnd 99% $33/yr; 2012-23 win 73% t2.53 rnd 98% $35/yr; 2024+ win 67% t0.26 rnd 36% $4/yr. Frozen NDX/DJI positive to 2023.
 - Worked for 34 years, then stopped when stocks and bonds started moving together (2022+). Fails the 2024+ gate. Bond-selloff shorts/longs: nothing.
+
+## B100 (Dec 4 23:00 UTC): weekly short-term reversal across 54 large US stocks (buy the 3/5 worst weekly losers above their 200-day average): FAIL (decayed)
+- K5: 1996-2011 t3.98 rnd 100% $239/yr; 2012-23 t2.07 rnd 78% $121/yr drop -$415; 2024+ t0.37 rnd 17%. K3 and "only in down weeks" same story.
+- Classic reversal effect was strong before 2012 and no longer beats random picks of the same stocks. Not added.
