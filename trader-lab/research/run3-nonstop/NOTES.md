@@ -114,3 +114,7 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 - Dec 4: Yahoo daily-chart QQQ IBS 0.20 (< 0.2 -> signal said HOLD/buy) vs ledger (5-min bars at 16:10 NY) 0.21 (no buy). signals.py now reads ibs_paper/ledger.csv for the same session and uses its IBS and position. Re-run: "none today", matching the ledger. Backup in scratchpad (signals.bak).
 
 ## Dec 4 22:10 UTC: repo's trend lab (trader-lab/trend.py, 17 ETFs 1998+): 0 passers (no strategy beats equal-weight in every period). daily.py freeze: added s_d7 and s_donch (fill=open) as near misses for the lab's forward test (results/frozen.json).
+
+## B97 (Dec 4 22:20 UTC): robustness of ACTIVE BTC_WKND_BAND on 2h / 4h bars (same 12 h hold)
+- All 12 cells have positive mean return (BTC 2h/4h +24 to +105bp), but few trades: BTC 2h 2017-23 t0.75 rnd 70%, 4h t0.48. ETH 2h strong (t2.18/4.27).
+- Read: the effect is not a 1-hour-bar fluke (same sign everywhere), but the 1h version is the one with enough trades to trust. No change.
