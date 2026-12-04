@@ -37006,10 +37006,132 @@
    "risk_usd": 8.48,
    "setup": "opening-range breakout",
    "id": "S-fresh-2026-12-04-BAH"
+  },
+  {
+   "symbol": "DOT-USD",
+   "side": "sell",
+   "entry_est": 0.5809999704360962,
+   "stop": 0.6004571041890553,
+   "target": 0.542085702930178,
+   "risk_usd": 10.0,
+   "notional_usd": 298.61,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-04",
+   "opened_at": "2026-12-04 18:34Z",
+   "start_ts": 1796407200,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-live-2026-12-04 18:34Z-DOT-USD"
+  },
+  {
+   "symbol": "ADA-USD",
+   "side": "sell",
+   "entry_est": 0.1354999989271164,
+   "stop": 0.13916428600038802,
+   "target": 0.12817142478057317,
+   "risk_usd": 10.0,
+   "notional_usd": 369.79,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-04",
+   "opened_at": "2026-12-04 18:34Z",
+   "start_ts": 1796407200,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-live-2026-12-04 18:34Z-ADA-USD"
+  },
+  {
+   "symbol": "DOT-USD",
+   "side": "sell",
+   "entry_est": 0.5809999704360962,
+   "stop": 0.6004571041890553,
+   "target": 0.542085702930178,
+   "risk_usd": 10.0,
+   "notional_usd": 298.61,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-04",
+   "opened_at": "2026-12-04 18:34Z",
+   "start_ts": 1796407200,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-btctrend-2026-12-04 18:34Z-DOT-USD"
+  },
+  {
+   "symbol": "ADA-USD",
+   "side": "sell",
+   "entry_est": 0.1354999989271164,
+   "stop": 0.13916428600038802,
+   "target": 0.12817142478057317,
+   "risk_usd": 10.0,
+   "notional_usd": 369.79,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-04",
+   "opened_at": "2026-12-04 18:34Z",
+   "start_ts": 1796407200,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-btctrend-2026-12-04 18:34Z-ADA-USD"
+  },
+  {
+   "symbol": "DOT-USD",
+   "side": "sell",
+   "entry_est": 0.5809999704360962,
+   "stop": 0.6004571041890553,
+   "target": 0.542085702930178,
+   "risk_usd": 10.0,
+   "notional_usd": 298.61,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-04",
+   "opened_at": "2026-12-04 18:34Z",
+   "start_ts": 1796407200,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-noweekend-2026-12-04 18:34Z-DOT-USD"
+  },
+  {
+   "symbol": "ADA-USD",
+   "side": "sell",
+   "entry_est": 0.1354999989271164,
+   "stop": 0.13916428600038802,
+   "target": 0.12817142478057317,
+   "risk_usd": 10.0,
+   "notional_usd": 369.79,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-04",
+   "opened_at": "2026-12-04 18:34Z",
+   "start_ts": 1796407200,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-noweekend-2026-12-04 18:34Z-ADA-USD"
   }
  ],
  "last_fx": {
-  "BTC-USD": [],
+  "BTC-USD": [
+   "breakdown_20h"
+  ],
   "ETH-USD": [],
   "SOL-USD": [
    "breakdown_20h"
@@ -37018,26 +37140,36 @@
    "oversold",
    "breakdown_20h"
   ],
-  "BNB-USD": [],
-  "DOGE-USD": [],
-  "ADA-USD": [],
-  "AVAX-USD": [],
-  "LINK-USD": [],
+  "BNB-USD": [
+   "breakdown_20h"
+  ],
+  "DOGE-USD": [
+   "breakdown_20h"
+  ],
+  "ADA-USD": [
+   "breakdown_20h"
+  ],
+  "AVAX-USD": [
+   "breakdown_20h"
+  ],
+  "LINK-USD": [
+   "breakdown_20h"
+  ],
   "LTC-USD": [
    "breakdown_20h"
   ],
-  "DOT-USD": [],
-  "BCH-USD": [],
+  "DOT-USD": [
+   "breakdown_20h"
+  ],
+  "BCH-USD": [
+   "breakdown_20h"
+  ],
   "EURUSD=X": [],
-  "GBPUSD=X": [
-   "breakout_20d"
-  ],
+  "GBPUSD=X": [],
   "USDJPY=X": [],
-  "AUDUSD=X": [
-   "reclaim_ma20"
-  ],
+  "AUDUSD=X": [],
   "USDCAD=X": [
-   "oversold"
+   "oversold_bounce"
   ],
   "USDCHF=X": [],
   "NZDUSD=X": [],
@@ -37052,9 +37184,7 @@
   "GBPCHF=X": [
    "breakout_20d"
   ],
-  "GC=F": [
-   "breakout_20d"
-  ],
+  "GC=F": [],
   "SI=F": []
  }
 }
