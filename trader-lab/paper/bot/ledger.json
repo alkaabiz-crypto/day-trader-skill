@@ -36336,6 +36336,66 @@
    "risk_usd": 5.85,
    "setup": "opening-range breakout",
    "id": "S-fresh-2026-12-04-SNY"
+  },
+  {
+   "symbol": "AUDUSD=X",
+   "side": "buy",
+   "entry_est": 0.6598917841911316,
+   "stop": 0.6579499159540448,
+   "target": 0.663775520665305,
+   "risk_usd": 10.0,
+   "notional_usd": 3398.23,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-04",
+   "opened_at": "2026-12-04 17:34Z",
+   "start_ts": 1796403600,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-04 17:34Z-AUDUSD=X"
+  },
+  {
+   "symbol": "AUDUSD=X",
+   "side": "buy",
+   "entry_est": 0.6598917841911316,
+   "stop": 0.6579499159540448,
+   "target": 0.663775520665305,
+   "risk_usd": 10.0,
+   "notional_usd": 3398.23,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-04",
+   "opened_at": "2026-12-04 17:34Z",
+   "start_ts": 1796403600,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-btctrend-2026-12-04 17:34Z-AUDUSD=X"
+  },
+  {
+   "symbol": "AUDUSD=X",
+   "side": "buy",
+   "entry_est": 0.6598917841911316,
+   "stop": 0.6579499159540448,
+   "target": 0.663775520665305,
+   "risk_usd": 10.0,
+   "notional_usd": 3398.23,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-04",
+   "opened_at": "2026-12-04 17:34Z",
+   "start_ts": 1796403600,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-noweekend-2026-12-04 17:34Z-AUDUSD=X"
   }
  ],
  "last_fx": {
@@ -36344,7 +36404,10 @@
   "SOL-USD": [
    "breakdown_20h"
   ],
-  "XRP-USD": [],
+  "XRP-USD": [
+   "oversold",
+   "breakdown_20h"
+  ],
   "BNB-USD": [],
   "DOGE-USD": [],
   "ADA-USD": [],
@@ -36360,28 +36423,28 @@
    "breakout_20d"
   ],
   "USDJPY=X": [],
-  "AUDUSD=X": [],
+  "AUDUSD=X": [
+   "reclaim_ma20"
+  ],
   "USDCAD=X": [
    "oversold"
   ],
-  "USDCHF=X": [
-   "breakdown_20h"
-  ],
+  "USDCHF=X": [],
   "NZDUSD=X": [],
-  "EURJPY=X": [
-   "reclaim_ma20"
-  ],
-  "GBPJPY=X": [
-   "reclaim_ma20"
-  ],
+  "EURJPY=X": [],
+  "GBPJPY=X": [],
   "EURGBP=X": [
    "breakdown_20h"
   ],
   "AUDJPY=X": [],
   "EURCHF=X": [],
   "EURAUD=X": [],
-  "GBPCHF=X": [],
-  "GC=F": [],
+  "GBPCHF=X": [
+   "breakout_20d"
+  ],
+  "GC=F": [
+   "breakout_20d"
+  ],
   "SI=F": []
  }
 }
