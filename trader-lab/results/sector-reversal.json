@@ -1,0 +1,22 @@
+{
+ "dates": [
+  "1998-12-22",
+  "2026-12-02"
+ ],
+ "alpha_t": -1.43,
+ "alpha_bp_day": -1.26,
+ "in_sample_alpha_t": 0.7,
+ "beta": 1.07,
+ "placebo_beats": 0.26,
+ "t_costs_x2": -2.03,
+ "t_delay_1d": -1.78,
+ "neighbours_t": {
+  "3/3": -0.6,
+  "10/3": 0.11,
+  "5/2": -1.38,
+  "5/4": -1.21
+ },
+ "strategy_ann_pct_after_2014": 10.26,
+ "benchmark_ann_pct_after_2014": 12.69,
+ "verdict": "FAIL"
+}
