@@ -1,0 +1,89 @@
+Strategy Lab: 68 sessions 2026-08-28 to 2026-12-04, 40 symbols, 5.0 bps round-trip cost
+In-sample before 2026-10-16, OOS 2026-10-16 to 2026-11-10, HOLDOUT from 2026-11-10 (OOS and HOLDOUT never pick a variant).
+
+strat  params                         trades    win  avg bp |      IS t | OOS / HOLDOUT bp a day    | after IS
+----------------------------------------------------------------------------------------------------------------------
+eodrev k=4,side=long                    264    47%    -1.0 | IS t -1.01 | OOS   -0.5bp HO   11.1bp | post    5.3bp t= 0.56
+eodrev k=8,side=long                    528    45%    -1.7 | IS t -1.53 | OOS   -0.7bp HO    9.6bp | post    4.5bp t= 0.60
+eodrev k=4,side=both                    528    48%    -2.5 | IS t -1.99 | OOS    7.0bp HO   -0.7bp | post    3.2bp t= 0.63
+eodrev k=8,side=both                   1056    47%    -2.4 | IS t -2.85 | OOS    6.0bp HO    1.9bp | post    4.0bp t= 1.19
+gap    min_pct=0.5,mode=fade           1729    23%    -1.8 | IS t  0.85 | OOS   -2.8bp HO  -14.0bp | post   -8.4bp t=-1.46
+gap    min_pct=1.0,mode=fade           1117    23%    -0.9 | IS t  0.70 | OOS   -0.3bp HO  -18.8bp | post   -9.5bp t=-1.31
+gap    min_pct=1.0,mode=go             1117    20%    -4.0 | IS t -0.41 | OOS    5.3bp HO   -4.8bp | post    0.3bp t= 0.02
+gap    min_pct=0.5,mode=go             1729    21%    -1.5 | IS t -1.06 | OOS   12.4bp HO   -4.1bp | post    4.2bp t= 0.34
+imom   entry=72,min_bps=25             2278    39%    -8.8 | IS t -1.65 | OOS  -13.6bp HO  -13.0bp | post  -13.3bp t=-5.21
+imom   entry=66,min_bps=25             2278    41%    -7.7 | IS t -1.69 | OOS  -11.4bp HO   -7.4bp | post   -9.4bp t=-2.20
+imom   entry=66,min_bps=0              2640    41%    -7.5 | IS t -2.00 | OOS  -10.5bp HO   -7.7bp | post   -9.1bp t=-2.26
+imom   entry=72,min_bps=0              2640    40%    -8.5 | IS t -2.40 | OOS  -12.5bp HO  -12.2bp | post  -12.4bp t=-5.21
+lunch                                  2720    43%    -8.2 | IS t -0.86 | OOS  -35.0bp HO    9.7bp | post  -12.7bp t=-1.08
+noise  lookback=10,mult=1.5            1041    41%    10.7 | IS t -0.84 | OOS   11.0bp HO    5.4bp | post    8.2bp t= 1.07
+noise  lookback=10,mult=1.0            1623    36%     5.8 | IS t -1.20 | OOS   10.7bp HO   -2.0bp | post    4.4bp t= 0.56
+noise  lookback=14,mult=1.0            1498    37%     6.3 | IS t -1.25 | OOS    9.8bp HO   -2.3bp | post    3.7bp t= 0.47
+noise  lookback=14,mult=1.5             967    40%     8.3 | IS t -1.56 | OOS   10.1bp HO    4.3bp | post    7.2bp t= 0.92
+noiseg gate=none,long_only=True,lookb   680    32%   -10.1 | IS t -0.14 | OOS   -9.2bp HO  -39.0bp | post  -24.1bp t=-3.14
+noiseg gate=none,long_only=True,lookb   419    37%    -5.8 | IS t -0.24 | OOS   -1.5bp HO  -14.8bp | post   -8.1bp t=-1.07
+noiseg gate=high,long_only=True,lookb   429    31%    -9.8 | IS t -0.41 | OOS   -6.6bp HO  -43.7bp | post  -25.2bp t=-3.16
+noiseg gate=high,long_only=False,look   914    38%    15.4 | IS t -0.68 | OOS   11.3bp HO   -1.9bp | post    4.7bp t= 0.55
+noiseg gate=none,long_only=False,look  1498    37%     6.3 | IS t -1.25 | OOS    9.8bp HO   -2.3bp | post    3.7bp t= 0.47
+noiseg gate=none,long_only=False,look   967    40%     8.3 | IS t -1.56 | OOS   10.1bp HO    4.3bp | post    7.2bp t= 0.92
+noiseg gate=high,long_only=False,look   613    40%    15.8 | IS t -1.73 | OOS   11.3bp HO    5.8bp | post    8.5bp t= 0.99
+noiseg gate=high,long_only=True,lookb   274    36%    -6.7 | IS t -1.85 | OOS    0.0bp HO  -23.0bp | post  -11.5bp t=-1.22
+noisepb lookback=14,mult=1.0,wait=3     1594    37%     3.2 | IS t -0.70 | OOS    7.8bp HO   -3.9bp | post    2.0bp t= 0.32
+noisepb lookback=14,mult=1.0,wait=5     1647    37%     3.3 | IS t -0.73 | OOS    8.9bp HO   -3.8bp | post    2.6bp t= 0.42
+noisepb lookback=14,mult=1.5,wait=3      934    38%     5.9 | IS t -0.84 | OOS    6.7bp HO   -0.0bp | post    3.3bp t= 0.46
+noisepb lookback=14,mult=1.5,wait=5      963    38%     5.5 | IS t -0.86 | OOS    7.2bp HO    0.3bp | post    3.7bp t= 0.53
+orb    bars=6,last=23,stop=opposite    1981    46%     4.2 | IS t -0.86 | OOS   -1.1bp HO   14.2bp | post    6.6bp t= 0.49
+orb    bars=3,last=23,stop=opposite    2301    44%    -0.1 | IS t -1.17 | OOS   -0.5bp HO    7.7bp | post    3.6bp t= 0.31
+orb    bars=6,last=23,stop=mid         1981    40%     2.0 | IS t -1.35 | OOS    4.2bp HO    4.4bp | post    4.3bp t= 0.32
+orb    bars=3,last=23,stop=mid         2301    36%    -2.6 | IS t -1.78 | OOS    4.6bp HO   -3.2bp | post    0.7bp t= 0.07
+orb5   stop=none                       2715    49%    -4.0 | IS t -0.00 | OOS   13.9bp HO  -30.1bp | post   -8.1bp t=-0.52
+orb5   stop=bar                        2715    33%     0.8 | IS t -0.02 | OOS   11.7bp HO   -8.6bp | post    1.6bp t= 0.14
+orb5g  gate=high,stop=bar              1282    35%    13.6 | IS t  1.91 | OOS   18.5bp HO   -5.3bp | post    6.6bp t= 0.58
+orb5g  gate=high,stop=none             1282    53%    10.1 | IS t  1.55 | OOS   22.6bp HO  -30.6bp | post   -4.0bp t=-0.22
+orb5g  gate=low,stop=none              1034    46%   -21.0 | IS t -0.95 | OOS   -7.5bp HO  -32.6bp | post  -20.1bp t=-1.36
+orb5g  gate=low,stop=bar               1034    32%   -12.5 | IS t -1.28 | OOS   -3.8bp HO   -9.2bp | post   -6.5bp t=-0.61
+orbfail bars=3,within=3                 1206    27%    -2.1 | IS t -0.77 | OOS    1.1bp HO    2.4bp | post    1.7bp t= 0.18
+orbfail bars=3,within=6                 1494    29%    -1.6 | IS t -1.08 | OOS    1.1bp HO    6.0bp | post    3.5bp t= 0.32
+orbfail bars=6,within=6                 1340    28%    -3.0 | IS t -1.70 | OOS    2.8bp HO   -2.0bp | post    0.4bp t= 0.08
+orbfail bars=6,within=3                 1098    25%    -2.4 | IS t -2.08 | OOS    7.0bp HO   -2.5bp | post    2.2bp t= 0.42
+rod    min_bps=100,mode=mom            1547    41%    -9.8 | IS t -0.99 | OOS  -17.4bp HO  -12.9bp | post  -15.1bp t=-3.80
+rod    min_bps=50,mode=mom             2060    40%    -9.0 | IS t -2.21 | OOS  -13.8bp HO  -12.2bp | post  -13.0bp t=-3.76
+rod    min_bps=100,mode=rev            1547    49%    -0.2 | IS t -2.31 | OOS    7.4bp HO    3.5bp | post    5.4bp t= 1.37
+rod    min_bps=50,mode=rev             2060    48%    -1.0 | IS t -2.40 | OOS    3.8bp HO    2.7bp | post    3.3bp t= 0.95
+rod    min_bps=0,mode=mom              2640    40%    -8.4 | IS t -2.60 | OOS  -11.9bp HO  -11.2bp | post  -11.6bp t=-3.75
+rod    min_bps=0,mode=rev              2640    47%    -1.6 | IS t -2.81 | OOS    1.9bp HO    1.8bp | post    1.9bp t= 0.61
+sip    min_rvol=1.0,stop=bar,top=5      235    40%   -13.7 | IS t  0.03 | OOS    4.6bp HO  -52.2bp | post  -23.8bp t=-1.07
+sip    min_rvol=1.0,stop=bar,top=10     430    41%    -1.4 | IS t -0.10 | OOS   12.7bp HO  -23.6bp | post   -5.4bp t=-0.30
+sip    min_rvol=1.5,stop=bar,top=5      175    40%   -10.9 | IS t -0.54 | OOS   -2.0bp HO  -70.2bp | post  -36.1bp t=-1.50
+sip    min_rvol=1.5,stop=bar,top=10     243    41%     1.4 | IS t -0.86 | OOS   14.0bp HO  -64.9bp | post  -25.5bp t=-1.08
+sip    min_rvol=1.0,stop=atr10,top=10   430    12%   -15.6 | IS t -1.83 | OOS  -13.5bp HO  -24.3bp | post  -18.9bp t=-2.23
+sip    min_rvol=1.0,stop=atr10,top=5    235    11%   -18.7 | IS t -1.90 | OOS  -16.3bp HO  -29.0bp | post  -22.6bp t=-2.44
+sip    min_rvol=1.5,stop=atr10,top=5    175    10%   -18.7 | IS t -2.70 | OOS  -18.6bp HO  -24.6bp | post  -21.6bp t=-2.23
+sip    min_rvol=1.5,stop=atr10,top=10   243     8%   -19.6 | IS t -3.60 | OOS  -17.1bp HO  -25.5bp | post  -21.3bp t=-2.21
+vwap   at=11                           2720    26%    -4.4 | IS t -1.80 | OOS   -9.1bp HO    9.2bp | post    0.0bp t= 0.00
+vwap   at=5                            2720    26%    -8.0 | IS t -2.23 | OOS   -5.7bp HO  -11.4bp | post   -8.5bp t=-1.14
+vwapre n=6                              952    21%    -7.0 | IS t -1.24 | OOS  -15.8bp HO   -7.3bp | post  -11.5bp t=-1.58
+vwapre n=12                             507    22%    -6.9 | IS t -1.46 | OOS  -17.2bp HO  -10.3bp | post  -13.8bp t=-1.61
+
+Chosen (best in-sample variant per strategy):
+  orb5g   watch IS t  1.91 | after IS    6.6 bp/day t  0.58 | placebo p   -   | weight 0.00  {"gate": "high", "stop": "bar"}
+  noise   drop  IS t -0.84 | after IS    8.2 bp/day t  1.07 | placebo p   -   | weight 0.00  {"lookback": 10, "mult": 1.5}
+  eodrev  drop  IS t -1.01 | after IS    5.3 bp/day t  0.56 | placebo p   -   | weight 0.00  {"k": 4, "side": "long"}
+  orb     drop  IS t -0.86 | after IS    6.6 bp/day t  0.49 | placebo p   -   | weight 0.00  {"bars": 6, "last": 23, "stop": "opposite"}
+  noisepb drop  IS t -0.70 | after IS    2.0 bp/day t  0.32 | placebo p   -   | weight 0.00  {"lookback": 14, "mult": 1.0, "wait": 3}
+  orbfail drop  IS t -0.77 | after IS    1.7 bp/day t  0.18 | placebo p   -   | weight 0.00  {"bars": 3, "within": 3}
+  vwap    drop  IS t -1.80 | after IS    0.0 bp/day t  0.00 | placebo p   -   | weight 0.00  {"at": 11}
+  orb5    drop  IS t -0.00 | after IS   -8.1 bp/day t -0.52 | placebo p   -   | weight 0.00  {"stop": "none"}
+  sip     drop  IS t  0.03 | after IS  -23.8 bp/day t -1.07 | placebo p   -   | weight 0.00  {"min_rvol": 1.0, "stop": "bar", "top": 5}
+  lunch   drop  IS t -0.86 | after IS  -12.7 bp/day t -1.08 | placebo p   -   | weight 0.00  {}
+  gap     drop  IS t  0.85 | after IS   -8.4 bp/day t -1.46 | placebo p   -   | weight 0.00  {"min_pct": 0.5, "mode": "fade"}
+  vwapre  drop  IS t -1.24 | after IS  -11.5 bp/day t -1.58 | placebo p   -   | weight 0.00  {"n": 6}
+  noiseg  drop  IS t -0.14 | after IS  -24.1 bp/day t -3.14 | placebo p   -   | weight 0.00  {"gate": "none", "long_only": true, "lookback": 14, "mult": 1.0}
+  rod     drop  IS t -0.99 | after IS  -15.1 bp/day t -3.80 | placebo p   -   | weight 0.00  {"min_bps": 100, "mode": "mom"}
+  imom    drop  IS t -1.65 | after IS  -13.3 bp/day t -5.21 | placebo p   -   | weight 0.00  {"entry": 72, "min_bps": 25}
+
+PASS needs: IS t >= 2.0, OOS and HOLDOUT means > 0, t >= 3.0 on everything after IS (Harvey,
+Liu & Zhu 2016), 20 IS / 10 later trades, and beating random side flips of its own trades at
+p < 0.05 / strategies tested. 'watch' = IS Sharpe >= 0.5 and a positive mean after IS: not in the
+live signal. Research, not financial advice.
+DONE

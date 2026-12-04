@@ -93,3 +93,24 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 
 ## B94 (Dec 4 20:20 UTC): weekday mirror of the band dip (placebo for B93): FAIL as expected
 - BTC weekdays 12 h exit: 2017-23 t0.05 rnd 13%, 2024+ t-1.10; MEAN exit t0.97 / -0.72. ETH and 8 coins mostly ~0. The weekend effect is real (weekdays have none).
+
+## Dec 4 21:15 UTC: repo's own daily lab (trader-lab/daily.py fetch + backtest, 177 variants, 40 symbols, IS to 2014, OOS to 2021, HOLDOUT after): log daily_lab_dec4.log
+- Data: daily.py maps Yahoo timestamps with the symbol's gmtoffset; daily bars are stamped at the session open, so the date never crosses midnight in summer or winter -> dates OK (DST cannot shift a daily date).
+- Only s_r3 (Connors R3) passes (holdout t2.65, placebo p 0.000); still passes at 10 bp. On SPY/QQQ/DIA/IWM alone it fails (OOS t0.46, holdout t0.44).
+## B95: frozen re-test of R3 on names the lab never used: FAIL
+- 38 unseen large stocks: 1996-2011 t10.2, 2012-23 t2.77 rnd 100%, 2024+ t1.64 rnd 90%; $1k/day pooled drop -$406/-$672/-$518 (> $400). Survivor bias (today's big names).
+- 33 unseen ETFs: 2012-23 t0.08 rnd 8% -> fails. Not added.
+
+## Dec 4 21:30 UTC: repo's hourly lab (trader-lab/hourly.py, 732 sessions 2023-12 to 2026-12, 49 symbols, 54 variants): 0 passers
+- Best: gap/first-hour extend (holdout t1.99 but OOS t-1.74), first-hour momentum (post t0.14). Time-of-day, lunch, ORB60, 80-20, stretch: all negative. Log hourly_lab_dec4.log.
+
+## Dec 4 21:45 UTC: repo's 5-minute lab (trader-lab/lab.py, 68 sessions Aug-Dec 2026, 40 symbols, 5 bp): 0 survivors
+- ORB5, noise band, gap, intraday momentum, lunch, EOD reversal: none positive in-sample and out-of-sample. Only 68 sessions -> weak evidence either way. Log lab5min_dec4.log.
+
+## B96 (Dec 4 21:55 UTC): DN3 overnight only (buy close, sell next open): FAIL
+- US500 2012-23 t1.57 rnd 86%, $9/yr; NDX 2012-23 t0.99; ETFs 2012-23 t-1.9. 2024+ strong (t~3) but one era. Keep the first-up-close exit.
+
+## Fix (Dec 4 21:55 UTC): signals.py USTEC IBS now follows the paper ledger
+- Dec 4: Yahoo daily-chart QQQ IBS 0.20 (< 0.2 -> signal said HOLD/buy) vs ledger (5-min bars at 16:10 NY) 0.21 (no buy). signals.py now reads ibs_paper/ledger.csv for the same session and uses its IBS and position. Re-run: "none today", matching the ledger. Backup in scratchpad (signals.bak).
+
+## Dec 4 22:10 UTC: repo's trend lab (trader-lab/trend.py, 17 ETFs 1998+): 0 passers (no strategy beats equal-weight in every period). daily.py freeze: added s_d7 and s_donch (fill=open) as near misses for the lab's forward test (results/frozen.json).
