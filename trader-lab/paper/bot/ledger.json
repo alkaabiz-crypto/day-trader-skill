@@ -32583,9 +32583,14 @@
    "date": "2026-12-04",
    "opened_at": "2026-12-04 03:34Z",
    "start_ts": 1796353200,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-live-2026-12-04 03:34Z-SI=F"
+   "id": "F-live-2026-12-04 03:34Z-SI=F",
+   "entry": 44.830002,
+   "exit": 43.316785,
+   "how": "target",
+   "pnl_usd": 19.76,
+   "closed_at": "2026-12-04 08:34Z"
   },
   {
    "symbol": "AUDUSD=X",
@@ -32628,9 +32633,14 @@
    "date": "2026-12-04",
    "opened_at": "2026-12-04 03:34Z",
    "start_ts": 1796353200,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-btctrend-2026-12-04 03:34Z-SI=F"
+   "id": "F-btctrend-2026-12-04 03:34Z-SI=F",
+   "entry": 44.830002,
+   "exit": 43.316785,
+   "how": "target",
+   "pnl_usd": 19.76,
+   "closed_at": "2026-12-04 08:34Z"
   },
   {
    "symbol": "AUDUSD=X",
@@ -32673,9 +32683,14 @@
    "date": "2026-12-04",
    "opened_at": "2026-12-04 03:34Z",
    "start_ts": 1796353200,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-noweekend-2026-12-04 03:34Z-SI=F"
+   "id": "F-noweekend-2026-12-04 03:34Z-SI=F",
+   "entry": 44.830002,
+   "exit": 43.316785,
+   "how": "target",
+   "pnl_usd": 19.76,
+   "closed_at": "2026-12-04 08:34Z"
   },
   {
    "symbol": "EURAUD=X",
@@ -32693,9 +32708,14 @@
    "date": "2026-12-04",
    "opened_at": "2026-12-04 03:34Z",
    "start_ts": 1796353200,
-   "status": "open",
+   "status": "closed",
    "setup": "reclaimed the 20-hour average",
-   "id": "F-noweekend-2026-12-04 03:34Z-EURAUD=X"
+   "id": "F-noweekend-2026-12-04 03:34Z-EURAUD=X",
+   "entry": 1.63619,
+   "exit": 1.642914,
+   "how": "target",
+   "pnl_usd": 18.65,
+   "closed_at": "2026-12-04 08:34Z"
   },
   {
    "symbol": "EURJPY=X",
@@ -32976,22 +32996,143 @@
    "status": "open",
    "setup": "reclaimed the 20-hour average",
    "id": "F-noweekend-2026-12-04 07:34Z-DOGE-USD"
+  },
+  {
+   "symbol": "BTC-USD",
+   "side": "sell",
+   "entry_est": 50504.75,
+   "stop": 52253.955078125,
+   "target": 47006.33984375,
+   "risk_usd": 10.0,
+   "notional_usd": 288.73,
+   "cost_bps": 6.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-04",
+   "opened_at": "2026-12-04 08:34Z",
+   "start_ts": 1796371200,
+   "status": "open",
+   "setup": "oversold (RSI under 30), 20-hour closing-low breakdown",
+   "id": "F-live-2026-12-04 08:34Z-BTC-USD"
+  },
+  {
+   "symbol": "BNB-USD",
+   "side": "sell",
+   "entry_est": 502.1600036621094,
+   "stop": 514.9228570120675,
+   "target": 476.63429696219305,
+   "risk_usd": 10.0,
+   "notional_usd": 393.45,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-04",
+   "opened_at": "2026-12-04 08:34Z",
+   "start_ts": 1796371200,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-live-2026-12-04 08:34Z-BNB-USD"
+  },
+  {
+   "symbol": "BTC-USD",
+   "side": "sell",
+   "entry_est": 50504.75,
+   "stop": 52253.955078125,
+   "target": 47006.33984375,
+   "risk_usd": 10.0,
+   "notional_usd": 288.73,
+   "cost_bps": 6.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-04",
+   "opened_at": "2026-12-04 08:34Z",
+   "start_ts": 1796371200,
+   "status": "open",
+   "setup": "oversold (RSI under 30), 20-hour closing-low breakdown",
+   "id": "F-btctrend-2026-12-04 08:34Z-BTC-USD"
+  },
+  {
+   "symbol": "BNB-USD",
+   "side": "sell",
+   "entry_est": 502.1600036621094,
+   "stop": 514.9228570120675,
+   "target": 476.63429696219305,
+   "risk_usd": 10.0,
+   "notional_usd": 393.45,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-04",
+   "opened_at": "2026-12-04 08:34Z",
+   "start_ts": 1796371200,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-btctrend-2026-12-04 08:34Z-BNB-USD"
+  },
+  {
+   "symbol": "BTC-USD",
+   "side": "sell",
+   "entry_est": 50504.75,
+   "stop": 52253.955078125,
+   "target": 47006.33984375,
+   "risk_usd": 10.0,
+   "notional_usd": 288.73,
+   "cost_bps": 6.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-04",
+   "opened_at": "2026-12-04 08:34Z",
+   "start_ts": 1796371200,
+   "status": "open",
+   "setup": "oversold (RSI under 30), 20-hour closing-low breakdown",
+   "id": "F-noweekend-2026-12-04 08:34Z-BTC-USD"
+  },
+  {
+   "symbol": "BNB-USD",
+   "side": "sell",
+   "entry_est": 502.1600036621094,
+   "stop": 514.9228570120675,
+   "target": 476.63429696219305,
+   "risk_usd": 10.0,
+   "notional_usd": 393.45,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-04",
+   "opened_at": "2026-12-04 08:34Z",
+   "start_ts": 1796371200,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-noweekend-2026-12-04 08:34Z-BNB-USD"
   }
  ],
  "last_fx": {
-  "BTC-USD": [],
+  "BTC-USD": [
+   "oversold",
+   "breakdown_20h"
+  ],
   "ETH-USD": [],
-  "SOL-USD": [
-   "reclaim_ma20"
+  "SOL-USD": [],
+  "XRP-USD": [
+   "breakdown_20h"
   ],
-  "XRP-USD": [],
-  "BNB-USD": [],
-  "DOGE-USD": [
-   "reclaim_ma20"
+  "BNB-USD": [
+   "breakdown_20h"
   ],
-  "ADA-USD": [
-   "reclaim_ma20"
-  ],
+  "DOGE-USD": [],
+  "ADA-USD": [],
   "AVAX-USD": [],
   "LINK-USD": [],
   "LTC-USD": [],
@@ -33003,30 +33144,35 @@
   "GBPUSD=X": [
    "breakdown_20h"
   ],
-  "USDJPY=X": [
-   "reclaim_ma20"
-  ],
+  "USDJPY=X": [],
   "AUDUSD=X": [
-   "oversold"
+   "oversold",
+   "breakdown_20h"
   ],
   "USDCAD=X": [],
-  "USDCHF=X": [
-   "reclaim_ma20"
-  ],
+  "USDCHF=X": [],
   "NZDUSD=X": [
    "breakdown_20h"
   ],
   "EURJPY=X": [],
   "GBPJPY=X": [],
-  "EURGBP=X": [],
+  "EURGBP=X": [
+   "breakout_20d"
+  ],
   "AUDJPY=X": [],
-  "EURCHF=X": [],
-  "EURAUD=X": [],
+  "EURCHF=X": [
+   "reclaim_ma20"
+  ],
+  "EURAUD=X": [
+   "breakout_20d"
+  ],
   "GBPCHF=X": [],
-  "GC=F": [],
+  "GC=F": [
+   "breakdown_20h"
+  ],
   "SI=F": [
    "oversold",
-   "oversold_bounce"
+   "breakdown_20h"
   ]
  }
 }
