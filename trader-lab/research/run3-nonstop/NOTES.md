@@ -118,3 +118,14 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 ## B97 (Dec 4 22:20 UTC): robustness of ACTIVE BTC_WKND_BAND on 2h / 4h bars (same 12 h hold)
 - All 12 cells have positive mean return (BTC 2h/4h +24 to +105bp), but few trades: BTC 2h 2017-23 t0.75 rnd 70%, 4h t0.48. ETH 2h strong (t2.18/4.27).
 - Read: the effect is not a 1-hour-bar fluke (same sign everywhere), but the 1h version is the one with enough trades to trust. No change.
+
+## B98 (Dec 4 22:40 UTC): month-end pension rebalancing on US500 (new to this repo): FAIL (near miss, consistent but too weak)
+- Rule: at the close of the 4th-last trading day, US500 MTD return minus long-bond fund MTD return; trade against the winner (long if bonds won, short if stocks won) to month-end close.
+- SIGN version (VUSTX bonds): 1990-2011 t1.02 rnd 87% $13/yr; 2012-23 t1.93 rnd 98% $27/yr; 2024+ t1.67 rnd 93% $35/yr; drop -$266. 2nd source TLT: same picture (2024+ rnd 86%).
+- Frozen ^DJI/^RUT mostly positive (DJI t1.2-3.1), ^NDX weaker. z>1 versions too few trades (t<1 in 2012-23).
+- Positive in every era but random-check misses 95% in 2024+ and money is tiny ($13-35/yr at min lot). Not added.
+
+## B99 (Dec 4 22:50 UTC): big bond-rally day -> buy US500 (rates lead-lag): FAIL (dead since 2024)
+- Signal: long-bond fund (VUSTX to 2002, TLT after) daily return > 1.5 sd of prior 60 days; buy US500 at close.
+- BU_UP (exit first up close, max 5): 1990-2011 win 71% t2.56 rnd 99% $33/yr; 2012-23 win 73% t2.53 rnd 98% $35/yr; 2024+ win 67% t0.26 rnd 36% $4/yr. Frozen NDX/DJI positive to 2023.
+- Worked for 34 years, then stopped when stocks and bonds started moving together (2022+). Fails the 2024+ gate. Bond-selloff shorts/longs: nothing.
