@@ -33678,9 +33678,14 @@
    "date": "2026-12-04",
    "opened_at": "2026-12-04 14:56Z",
    "start_ts": 1796392800,
-   "status": "open",
+   "status": "closed",
    "setup": "reclaimed the 20-hour average",
-   "id": "F-live-2026-12-04 14:56Z-GC=F"
+   "id": "F-live-2026-12-04 14:56Z-GC=F",
+   "entry": 3732.199951,
+   "exit": 3802.613926,
+   "how": "target",
+   "pnl_usd": 19.6,
+   "closed_at": "2026-12-04 20:17Z"
   },
   {
    "symbol": "SI=F",
@@ -33718,9 +33723,14 @@
    "date": "2026-12-04",
    "opened_at": "2026-12-04 14:56Z",
    "start_ts": 1796392800,
-   "status": "open",
+   "status": "closed",
    "setup": "reclaimed the 20-hour average",
-   "id": "F-btctrend-2026-12-04 14:56Z-GC=F"
+   "id": "F-btctrend-2026-12-04 14:56Z-GC=F",
+   "entry": 3732.199951,
+   "exit": 3802.613926,
+   "how": "target",
+   "pnl_usd": 19.6,
+   "closed_at": "2026-12-04 20:17Z"
   },
   {
    "symbol": "SI=F",
@@ -33758,9 +33768,14 @@
    "date": "2026-12-04",
    "opened_at": "2026-12-04 14:56Z",
    "start_ts": 1796392800,
-   "status": "open",
+   "status": "closed",
    "setup": "reclaimed the 20-hour average",
-   "id": "F-noweekend-2026-12-04 14:56Z-GC=F"
+   "id": "F-noweekend-2026-12-04 14:56Z-GC=F",
+   "entry": 3732.199951,
+   "exit": 3802.613926,
+   "how": "target",
+   "pnl_usd": 19.6,
+   "closed_at": "2026-12-04 20:17Z"
   },
   {
    "symbol": "WMT",
