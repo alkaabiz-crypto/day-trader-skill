@@ -133,3 +133,7 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 ## B100 (Dec 4 23:00 UTC): weekly short-term reversal across 54 large US stocks (buy the 3/5 worst weekly losers above their 200-day average): FAIL (decayed)
 - K5: 1996-2011 t3.98 rnd 100% $239/yr; 2012-23 t2.07 rnd 78% $121/yr drop -$415; 2024+ t0.37 rnd 17%. K3 and "only in down weeks" same story.
 - Classic reversal effect was strong before 2012 and no longer beats random picks of the same stocks. Not added.
+
+## B101 (Dec 4 23:10 UTC): lunar cycle (days around new moon vs other days): FAIL
+- US500 new-moon days: 1990-2011 +5.4 bp/day vs other days (t 1.41); 2012-23 t 0.36; 2024+ t -0.38. DJI/RUT/NDX same fade-out. BTC/ETH: new moon worse since 2024 (t -2.2/-1.7). No effect.
+- Also checked: CBOE put/call history (2006-2019 only) cannot meet the 2024+ gate; AAII sentiment download blocked by the site (not retried).
