@@ -67,3 +67,29 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 
 ## B88 (Dec 4 13:45 UTC): weekly 3-down on US500: FAIL
 - 1990-2002 t0.6 rnd 47%, 2024+ win 40% (n5); frozen ETFs t -0.1 to 1.7. Only 2012-23 works. The 3-down effect is a daily one.
+
+## Check (Dec 4 17:15 UTC): mix_paper index books (incl. Set C US500_DN3_UP) convert Yahoo timestamps with America/New_York zoneinfo -> DST-correct; no change needed.
+## B89 (Dec 4 17:15 UTC): DN3_UP on gold, silver, oil, FX and bond ETFs: 0/12 pass
+- Gold (GC=F) t0.2/0.3/1.1, XAU 1 oz drops -$423 to -$879. Bonds TLT works pre-2024 (t2.6/2.3) but 2024+ t-0.2. Equity-only effect.
+
+## Dec 4 17:30 UTC: Hazza away, full permission to find ideas/skills on GitHub. Read (not run) tradermonty/claude-trading-skills (public) for ideas; all tests are my own code.
+## B90: Stockbee momentum burst (4% up day on rising volume, close near high, no prior run-up; hold 3 days, stop = signal-day low), 54 stocks: FAIL
+- Discovery stocks t0.5/1.1/0.6; frozen 2012-23 t2.25 but 1990-2011 t0.4 and 2024+ t1.1 rnd 93%; win ~49%, $1k/trade drops -$500 to -$2,300.
+## B91: exhaustion / undercut-reclaim hammer (undercut 5-day low, reclaim, long lower wick, after a 3% pullback; first up close exit): FAIL
+- SPX 2012-23 90% win t4.7 but only 20 trades, 1990-2011 t0.3 rnd 44%, 0 trades 2024+. ETFs t-0.4/0.3/1.0. Stocks 2012+ t2.0/2.9 but 1990-2011 rnd 6%.
+
+## B92 (Dec 4 17:50 UTC): COT contrarian (leveraged funds crowded short = 10th pct of 3 years -> buy), CFTC TFF data (publicreporting.cftc.gov, saved in data_cot/): FAIL
+- Timing check: COT is as of Tuesday, released Friday 15:30 ET; I act at the close of the first session >= report date + 6 days (Monday) -> no look-ahead even on holiday-delayed releases.
+- US500 2009-15 win 83% t3.0 rnd 90%; 2016-23 t1.6 rnd 63%; 2024+ t0.0. NDX/DJI/BTC similar: no era-stable edge, 2024+ dead everywhere. Crowded-long side: nothing.
+
+## Check (Dec 4 19:40 UTC): paper_bots ledgers looked missing in `ls` on the network mount but exist (test -f + read): US500_DN3_UP updated 13:34 NY, 0 trades, ACTIVE. Mount listings can lag; read files directly.
+## B93 (Dec 4 19:45 UTC): BTC_WKND_BAND exit variants (pre-registered): MEAN exit = SHADOW paper
+| exit | 2017-23 | 2024+ |
+| BASE 12 h (paper) | win 65% t3.04 rnd 100% $52/yr drop -$45 | win 71% t1.90 rnd 97% $43/yr drop -$43 |
+| MEAN (first close >= SMA20, max 12 h) | win 68% t2.93 rnd 100% $39/yr drop -$37 | win 79% t1.83 rnd 100% $33/yr drop -$31 |
+| MID (first close in profit) | win 89% t2.33 | win 86% t0.66 rnd 77% -> fail |
+- MEAN frozen on 8 other coins: 2024+ all positive (t0.6-2.5), rnd 92-100%; pre-2024 XRP/DOGE ~0. Passes the gates, but it is a variant of the active bot, not a new edge (same entries), and makes ~25% less.
+- -> SHADOW paper BTC_WKND_BAND_MEAN (paper_bots/crypto_wkband.py exit="mean", run_all.py crypto group). Checked on Sep 2026: same entries, mean exit after 4 h on one trade (+$3.98 vs +$3.17).
+
+## B94 (Dec 4 20:20 UTC): weekday mirror of the band dip (placebo for B93): FAIL as expected
+- BTC weekdays 12 h exit: 2017-23 t0.05 rnd 13%, 2024+ t-1.10; MEAN exit t0.97 / -0.72. ETH and 8 coins mostly ~0. The weekend effect is real (weekdays have none).
