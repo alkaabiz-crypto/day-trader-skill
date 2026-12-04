@@ -2057,3 +2057,29 @@ Reading: the stock-level weekly reversal does not carry over to sector funds aft
 also costs more than any reversal it catches. Running total: passed every gate 0 (oil 0). Queue: credit timing
 on the forward ledger; CPI-day test (blocked, bls.gov 403); oil term structure from individual contract months.
 Research, not financial advice.
+
+### 2026-12-04 (daily run): bots, trial, oil, and the January small-cap effect (`january_effect.py`). FAIL
+
+- **Bot.** Stocks: 308 closed, net $+165.45, 51% won, daily t 0.41 over 8 days (today 50 live trades, net
+  $-213.55, 8 won: a sharp AI and chip selloff after OpenAI revenue headlines stopped out most breakouts). The 11
+  Nov 27 half-day names still wait for the owner's ok on a settle fallback. Crypto/forex: 248 closed, net
+  $-116.93, 37% won, daily t -0.41 over 11 days.
+- **Paper trial.** 8 trading days, 11 shadow trades (today two BUY tickets: QQQ -2.86%, SPY -1.72% by 15:30),
+  net $+12.58, t 1.27, IN PROGRESS. Scanner track (not part of the bar): 22 trades, net $-60.85.
+- **Oil.** DCA ladder WAIT on both (USOIL 138.58, trigger 118.73; UKOIL 60.03, trigger 50.11). MA-cross track:
+  USOIL HOLD (7 of 25), UKOIL FLAT. Oil candidates passing every gate: 0.
+- **New: the January small-cap effect** (Keim 1983; Rozeff & Kinney 1976), pre-registered and committed before
+  the run: long IWM, short SPY from the first open of January to its last close, 2 bp a side per leg:
+
+| measure | value |
+|---|---|
+| Januaries after 2014 | 12 |
+| mean January spread after 2014 (t) | -0.68% (-0.65) |
+| mean 2001-2014 | +0.31% |
+| January beats the other months (after 2014) | 27% |
+| verdict | FAIL |
+
+Reading: the January effect on funds is gone after 2014 (it was weak even before). Small caps did worst in
+March and best in November over these years, which is noise at 12 observations a month. Running total: passed
+every gate 0 (oil 0). Queue: credit timing on the forward ledger; CPI-day test (blocked, bls.gov 403); oil term
+structure from individual contract months. Research, not financial advice.
