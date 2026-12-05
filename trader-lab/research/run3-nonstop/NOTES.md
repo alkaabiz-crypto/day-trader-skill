@@ -265,3 +265,7 @@ Hour-of-day effects in crypto do not hold out of sample. Nothing on paper.
 ## B132 (Dec 5 14:35 UTC): "first dip after a new 52-week high" (down close within 5 sessions of a 52-week closing high, exit first up close): FAIL
 US500 2012-23 -$1/yr (rnd 2%), 2024+ $21/yr rnd 10%; USTEC $37/$30 per yr rnd 25-28%; DJI/RUT rnd 13-69%. Win rates ~70% but WORSE than random entries with the same exit:
 shallow dips near highs bounce less than ordinary days. Dip-buys need a real dip (3 down closes etc.). Nothing on paper.
+
+## B133 (Dec 5 15:05 UTC): BTC weekend move -> Monday US500/USTEC (lead-lag): FAIL
+Monday open->close on BTC Fri->Sun return: 2018-23 t+0.9 (US500) / -0.1 (USTEC), 2024+ t-2.4 / -2.7 (reversal, only 135 Mondays, 4 big weekends). Sign not stable; Mon->Tue t -0.3 to -0.8.
+No trade rule run (pre-registered gate: same sign |t|>2 in both eras). Nothing on paper.
