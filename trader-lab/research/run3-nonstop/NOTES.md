@@ -325,3 +325,6 @@ Idea noted for a frozen re-test if more index 1-min data is added; not on paper.
 Data: UKXGBP and JPXJPY 2012-Nov 2026 pass audit_v2 (93 / 89 checks incl. mismatch weeks + Yahoo 2nd source); GRXEUR fails audit (known: different instrument 2020-23) -> skipped as pre-registered. Feb-Jul 2023 skipped (histdata holes).
 Pre-open (open - 90 min) <= prior cash close -1.5% -> buy, sell open + 30 min, 2 bp cost: UK100 2012-23 n22 -3.9 bp; JP225 n72 +5.7 bp t0.8, 2024+ n42 -12.9 bp. Pooled 2012-23 rnd 92.5%, 2024+ mean -15.8 bp rnd 5%.
 The US 1.5% result does not carry to other markets -> treat it as luck. Nothing on paper.
+
+## B147 (Dec 5 22:45 UTC): gold 3-down on clean 1-min sessions (17:00 NY closes, buy 18:05 after rollover, exit first up close): FAIL
+2012-23 n139 win 51% -$54/yr rnd 23%, drop $1,471 (1 oz at today's price); 2024+ $252/yr rnd 84% (bull market drift). Confirms B89 on clean data: 3-down is an equity-index effect only. Nothing on paper.
