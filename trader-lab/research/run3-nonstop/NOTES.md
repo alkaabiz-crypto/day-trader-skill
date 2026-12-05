@@ -304,3 +304,11 @@ Same lesson as B118 (BTC): buy the close after the signal, not a resting limit. 
 
 ## B142 (Dec 5 19:55 UTC): gold/silver ratio reversion, single long leg (buy silver when the ratio is 2 sd high, buy gold when 2 sd low): FAIL
 Silver leg 2012-23 -$42/yr rnd 14% drop $603; gold leg 2012-23 $21/yr rnd 90%, 2024+ rnd 69%. Like crypto ratios (B130), the metal ratio does not snap back reliably. Nothing on paper.
+
+## Dec 5 20:20-20:55 UTC: 1-min histdata rebuilt (container reset had wiped /tmp/claude-0/w)
+SPXUSD / NSXUSD / XAUUSD 2012-Nov 13 2026 re-downloaded (75 files), prep.py -> dstfix/fix.py (2019+ mismatch-week +60 min) -> audit_v2.py:
+ALL PASSED (SPX/NDX 122 checks, gold 77: official close, 9:30 spike, gold 17:00 break, summer/winter, US/EU mismatch weeks, Yahoo daily 2nd source).
+Ref files for the 2nd-source check built from the Yahoo daily JSONs in the lab (^GSPC, ^NDX, GC=F).
+
+## B143 (Dec 5 20:55 UTC): intraday momentum (overnight-to-10:00 move >= 0.5% -> trade the same direction 15:30-16:00 NY): FAIL
+US500 2012-23 n958 win 51% -$8/yr gross -0.2 bp; 2024+ -$33/yr (t-2.6, reversal). USTEC -$17/-$35 per yr. No last-half-hour momentum on index CFDs after costs. Nothing on paper.
