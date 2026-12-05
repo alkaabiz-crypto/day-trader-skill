@@ -328,3 +328,6 @@ The US 1.5% result does not carry to other markets -> treat it as luck. Nothing 
 
 ## B147 (Dec 5 22:45 UTC): gold 3-down on clean 1-min sessions (17:00 NY closes, buy 18:05 after rollover, exit first up close): FAIL
 2012-23 n139 win 51% -$54/yr rnd 23%, drop $1,471 (1 oz at today's price); 2024+ $252/yr rnd 84% (bull market drift). Confirms B89 on clean data: 3-down is an equity-index effect only. Nothing on paper.
+
+## B148 (Dec 5 23:15 UTC): JP225 lunch-break reversal (morning <= -1% -> buy 12:30 Tokyo, sell cash close), 1-min v2 audited: FAIL
+JP225 2012-23 n124 win 47% -2.2 bp rnd 59%; 2024+ +12.8 bp rnd 99% (only recent). Short mirror ~0. UK100 lunch analog negative. Nothing on paper.
