@@ -187,3 +187,8 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 - The edge is real across coins, but stacking many alt trades in the same selloff breaks the $400 limit.
 ## B113 (pre-registered follow-up): same basket, max ONE open alt trade at a time: FAIL
 - 2017-23 -2 bp, 2024+ +12 bp (t0.8); unseen coins ~0. The first signal of a selloff is the weak one; the profit sits in the deeper, later dips. Not added. BTC_WKND_BAND (Active) + ETH_WKND_BAND (Shadow) stay as they are.
+
+## B114 (Dec 5 06:30 UTC): alt weekend band basket, max 3 open trades, $400 each: NEAR MISS, not added (alt basket closed)
+- ALT7 at 15 bp: 2017-23 n540 win 53% +29 bp t2.04 $99/yr drop -$256; 2024+ n243 win 56% +45 bp t3.07 $148/yr drop -$121. At 30 bp: 2017-23 t1.00.
+- 16 unseen coins at 15 bp: 2017-23 +27 bp t2.31; 2024+ +10 bp t0.71 (weak); at 30 bp 2024+ negative.
+- Fails the unseen-market check since 2024 and doubles-cost check; alt CFD costs at Exness are only assumed; win rate ~53% (not the many-small-wins style). FRED liquidity data was blocked by the network proxy (not retried).
