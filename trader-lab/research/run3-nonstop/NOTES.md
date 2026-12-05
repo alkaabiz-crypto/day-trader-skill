@@ -154,3 +154,8 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 - 1 h late:     2017-23 win 58% +30 bp t1.89 | 2024+ +35 bp;  2 h late: 2017-23 +17 bp t1.12 | 2024+ +40 bp
 - +5 / +10 bp extra slippage: +43 / +38 bp (2017-23), still t>2.4.
 - Read: the bot must buy right at the signal hour's close (EA/paper do: they act at the new bar). A late fill loses about 40% of the edge. Extra spread hurts much less. No change.
+
+## B105 (Dec 5 02:55 UTC): MONTHEND_FIX (Set C leg 3) window check, Yahoo 1h FX Mar 2024 - Nov 2026 (London clock via zoneinfo, so UK summer/winter time handled)
+- 14 signal month-ends (S&P month move > +/-3%). 7-pair basket, mean per event, before costs:
+  13-14 +3.1 bp (t1.3) | 14-15 -0.9 bp | 15-16 (the paper window) +13.0 bp t3.63, 13 of 14 won | 16-17 -2.5 bp | 14-16 +12.1 bp
+- The move sits exactly in the hour before the 16:00 London fix and is gone after it. Paper timing (enter 15:00, exit 16:00 London) is right. No change.
