@@ -166,3 +166,6 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 
 ## B107 (Dec 5 03:45 UTC): taker-sell imbalance filter on BTC_WKND_BAND (Binance 1h taker-buy share): FAIL
 - Seller flush (taker-buy share < 0.45): BTC 2017-23 +49 bp (same as all trades), 2024+ +39 bp, random-subset check 55%/40%. Buy-back (>= 0.5) weaker. ETH no help. Order flow adds nothing, as in earlier runs. Keep the bot unfiltered.
+
+## B108 (Dec 5 04:15 UTC): BTC_WKND_BAND split by the prior US500 week (down week vs up week): FAIL
+- BTC after a down stock week +60/+42 bp, after an up week +42/+43 bp (2017-23 / 2024+); random-subset 30-71%. ETH flips sides. Stock-market mood does not help. Keep unfiltered.
