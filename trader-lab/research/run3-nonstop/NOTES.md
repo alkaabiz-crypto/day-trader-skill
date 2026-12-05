@@ -137,3 +137,7 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 ## B101 (Dec 4 23:10 UTC): lunar cycle (days around new moon vs other days): FAIL
 - US500 new-moon days: 1990-2011 +5.4 bp/day vs other days (t 1.41); 2012-23 t 0.36; 2024+ t -0.38. DJI/RUT/NDX same fade-out. BTC/ETH: new moon worse since 2024 (t -2.2/-1.7). No effect.
 - Also checked: CBOE put/call history (2006-2019 only) cannot meet the 2024+ gate; AAII sentiment download blocked by the site (not retried).
+
+## B102 (Dec 4 23:30 UTC): earnings-season index drift: FAIL
+- US500 daily return in peak earnings weeks (trading days 8-30 after quarter-end) vs other days: +4 to +5 bp/day better in every era but t 0.67-1.26; DJI/RUT/NDX same (t 0.3-1.6). Too weak to trade.
+- US500_DN3_UP split by season: better in season on US500 (52/42 bp vs 26/26) but the other way on NDX and DJI since 2012. No filter added; keep DN3 as is.
