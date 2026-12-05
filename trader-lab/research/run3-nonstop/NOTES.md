@@ -205,3 +205,6 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 ## B118 (Dec 5 08:15 UTC): BTC_WKND_BAND with a resting limit buy at the band (fills intra-hour) instead of buying the hourly close: FAIL (keep close entry)
 - BTC limit: 2017-23 n263 win 65% +27 bp t1.95 rnd 93% $66/yr drop -$111; 2024+ n100 +32 bp t2.33 rnd 97% $65/yr drop -$49.
 - Base close entry: +48 bp t3.04 $52/yr drop -$45 / +43 bp $43/yr. Limit gives twice the trades at half the edge, more drop, misses the random check before 2024. Alts: mixed, same pattern.
+
+## B119 (Dec 5 08:45 UTC): US500_DN3_UP with one add (second 0.14 lot after a 1-ATR further drop): FAIL (keep single order)
+- US500: win 74->79% and more $/yr in every era (+$23/+$9/+$16), but worst drop grows faster: -$232 -> -$379, -$153 -> -$237; profit-per-drop worse in all 3 eras. DJI/RUT same. Not added.
