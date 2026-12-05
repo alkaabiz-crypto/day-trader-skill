@@ -214,3 +214,10 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 - 2nd source QQQ (Yahoo): 1999-2011 +87 bp t4.16, 2012-23 +44 bp t3.10, 2024+ +65 bp t3.14. QQQ 5-min (2016+, DST open-spike check as B103): 16:10 fill +56/+63 bp vs 16:00 close +56/+69 bp.
 - Together with US500_DN3_UP on one $1k account: drop -$432 in 1990-2011 (over $400) -> run it as its own shadow book, not added to Set C.
 - Paper: mix_paper.py XB/B book "USTEC_DN3_UP" (rob="DN3_UP" on the NQ/^NDX feed, same engine as US500_DN3_UP) + run_all.py indices group, SHADOW. Engine check on Sep-Dec bars: 2 trades (Nov 2 +$5.44, Nov 16 -$4.85). Ledger start 2026-11-30, 0 trades yet.
+
+## Dec 5 09:20 UTC: Hazza's new rule "Dont test from 1990 just from 2000" -> eras now 2000-2011 / 2012-2023 / 2024+ (B121 restatement)
+- US500_DN3_UP: 2000-11 n164 win 74% $60/yr drop -$232 (Oct 2008) | 2012-23 $35/yr drop -$153 | 2024+ $87/yr drop -$69.
+- USTEC_DN3_UP: 2000-11 n172 win 73% $167/yr drop -$307 (Feb 2001) | 2012-23 $65/yr drop -$300 | 2024+ $100/yr drop -$48.
+- Both on one $1k: 2000-11 $228/yr drop -$432 (Oct 2008) | 2012-23 $100/yr drop -$365 | 2024+ $187/yr drop -$73 -> still over $400, USTEC_DN3_UP stays its own shadow bot.
+- Set C (US500 DN3 + BTC_WKND_RSI2 + MONTHEND_FIX): only the US500 leg existed before 2012 -> 2000-11 $60/yr drop $232; 2012-23 and 2024+ unchanged ($146 / $201 per yr).
+- $1k mix (mix1k.py): its 2000-11 numbers were already from 2000 (US slot +$87/yr drop $176; QuantConnect check said that drop is closer to ~$284); 2012+ unchanged.
