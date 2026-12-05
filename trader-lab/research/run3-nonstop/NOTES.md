@@ -331,3 +331,6 @@ The US 1.5% result does not carry to other markets -> treat it as luck. Nothing 
 
 ## B148 (Dec 5 23:15 UTC): JP225 lunch-break reversal (morning <= -1% -> buy 12:30 Tokyo, sell cash close), 1-min v2 audited: FAIL
 JP225 2012-23 n124 win 47% -2.2 bp rnd 59%; 2024+ +12.8 bp rnd 99% (only recent). Short mirror ~0. UK100 lunch analog negative. Nothing on paper.
+
+## B149 (Dec 5 23:45 UTC): 3-down on HOURLY bars in the US cash session (exit first up hour or 16:00): FAIL
+US500 2012-23 n804 win 56% -$36/yr (t-3.5, worse than random), USTEC -$43/yr; 2024+ ~0. Intraday down-runs keep going; the 3-down edge exists only on daily closes. Nothing on paper.
