@@ -176,3 +176,7 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 ## B110 (Dec 5 05:10 UTC): weekend band mirrors (short spikes in a downtrend, short any spike, buy dips in a downtrend): FAIL
 - Short spike below SMA200: 2017-23 positive on all 9 coins (BTC +36 bp, rnd 100%) but 2024+ negative on 6 of 9 (BTC -21 bp). Short any spike and downtrend dip-buys: ~0 or negative.
 - Only the original (long dip in an uptrend) works in both eras. No change.
+
+## B111 (Dec 5 05:35 UTC): mechanism test, weekend band dip on US market holidays (weekdays, no S&P session), 9 coins pooled: inconclusive, nothing to trade
+- Holidays: 2017-23 n93 -68 bp; 2024+ n45 +102 bp (too few, flips sign). Normal weekdays: +3 / -14 bp. Weekends: +40 bp t3.8 / +53 bp t4.5.
+- The weekend effect is real and strong on the pooled coins in both eras; holidays do not copy it, so it is not simply "US stocks closed". Nothing new to trade.
