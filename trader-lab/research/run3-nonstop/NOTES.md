@@ -277,3 +277,9 @@ Candle reversal days add nothing to index or crypto dip-buying. Nothing on paper
 ## B135 (Dec 5 16:10 UTC): relative-weakness shock (USTEC down and >= 1% worse than US500 on the day -> buy, exit first up close): FAIL
 USTEC 2012-23 $38/yr t2.03 rnd 92%, 2024+ $76/yr rnd 89% (both under 95%); 2000-11 crash drop $692 (over $400). Frozen RUT rnd 38-75%, DJI too few.
 Close to DN3 in spirit but weaker and fails the crash check. Nothing on paper.
+
+## B136 (Dec 5 16:45 UTC): sector-breadth washout (all 9 SPDR sectors down today + US500 down 2 of last 3 -> buy at close, exit first up close): NEAR MISS, not on paper
+- USTEC 0.05: 2012-23 n196 win 70% $86/yr t3.13 rnd 97.2% drop $203; 2024+ n23 win 91% $141/yr rnd 100%; 2000-11 crash drop $307. Non-DN3 days alone still +$73/$66 per yr. All own gates met.
+- US500 0.14: 2012-23 $42/yr t2.43 rnd 93.7% (under 95%), 2024+ $63/yr rnd 99.5%.
+- B136b frozen follow-up (pre-registered): DJI 2012-23 rnd 94% ok; RUT 2012-23 rnd 74% FAIL. Neighbours on USTEC: all-9-down without the US500 condition rnd 96% ok;
+  8-of-9 down rnd 84% FAIL (and 2000-11 drop $459). 2 of 4 robustness checks fail -> the exact setting looks partly lucky. Not put on paper.
