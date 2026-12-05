@@ -38956,33 +38956,131 @@
    "status": "open",
    "setup": "oversold (RSI under 30), 20-hour closing-low breakdown",
    "id": "F-btctrend-2026-12-05 10:34Z-BCH-USD"
+  },
+  {
+   "symbol": "ETH-USD",
+   "side": "sell",
+   "entry_est": 1280.260009765625,
+   "stop": 1342.595742361886,
+   "target": 1155.5885445731028,
+   "risk_usd": 10.0,
+   "notional_usd": 205.38,
+   "cost_bps": 6.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-05",
+   "opened_at": "2026-12-05 13:34Z",
+   "start_ts": 1796475600,
+   "status": "open",
+   "setup": "oversold (RSI under 30), 20-hour closing-low breakdown",
+   "id": "F-live-2026-12-05 13:34Z-ETH-USD"
+  },
+  {
+   "symbol": "LINK-USD",
+   "side": "sell",
+   "entry_est": 6.986999988555908,
+   "stop": 7.338964309011187,
+   "target": 6.28307134764535,
+   "risk_usd": 10.0,
+   "notional_usd": 198.51,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-05",
+   "opened_at": "2026-12-05 13:34Z",
+   "start_ts": 1796475600,
+   "status": "open",
+   "setup": "oversold (RSI under 30), 20-hour closing-low breakdown",
+   "id": "F-live-2026-12-05 13:34Z-LINK-USD"
+  },
+  {
+   "symbol": "ETH-USD",
+   "side": "sell",
+   "entry_est": 1280.260009765625,
+   "stop": 1342.595742361886,
+   "target": 1155.5885445731028,
+   "risk_usd": 10.0,
+   "notional_usd": 205.38,
+   "cost_bps": 6.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-05",
+   "opened_at": "2026-12-05 13:34Z",
+   "start_ts": 1796475600,
+   "status": "open",
+   "setup": "oversold (RSI under 30), 20-hour closing-low breakdown",
+   "id": "F-btctrend-2026-12-05 13:34Z-ETH-USD"
+  },
+  {
+   "symbol": "LINK-USD",
+   "side": "sell",
+   "entry_est": 6.986999988555908,
+   "stop": 7.338964309011187,
+   "target": 6.28307134764535,
+   "risk_usd": 10.0,
+   "notional_usd": 198.51,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-05",
+   "opened_at": "2026-12-05 13:34Z",
+   "start_ts": 1796475600,
+   "status": "open",
+   "setup": "oversold (RSI under 30), 20-hour closing-low breakdown",
+   "id": "F-btctrend-2026-12-05 13:34Z-LINK-USD"
   }
  ],
  "last_fx": {
   "BTC-USD": [
-   "oversold"
+   "oversold",
+   "breakdown_20h"
   ],
   "ETH-USD": [
-   "oversold"
+   "oversold",
+   "breakdown_20h"
   ],
   "SOL-USD": [
+   "oversold",
+   "breakdown_20h"
+  ],
+  "XRP-USD": [
    "oversold"
   ],
-  "XRP-USD": [],
   "BNB-USD": [
-   "oversold"
+   "oversold",
+   "breakdown_20h"
   ],
   "DOGE-USD": [
-   "oversold"
+   "oversold",
+   "breakdown_20h"
   ],
-  "ADA-USD": [],
-  "AVAX-USD": [],
-  "LINK-USD": [],
+  "ADA-USD": [
+   "oversold",
+   "breakdown_20h"
+  ],
+  "AVAX-USD": [
+   "oversold",
+   "breakdown_20h"
+  ],
+  "LINK-USD": [
+   "oversold",
+   "breakdown_20h"
+  ],
   "LTC-USD": [
-   "oversold"
+   "oversold",
+   "breakdown_20h"
   ],
   "DOT-USD": [
-   "oversold"
+   "oversold",
+   "breakdown_20h"
   ],
   "BCH-USD": [
    "oversold",
