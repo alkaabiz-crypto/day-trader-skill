@@ -239,3 +239,6 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 ## B125 (Dec 5 10:55 UTC): crash check (2000-2011 drop < $400, new period rule) of the robust index paper bots, using their own robust_rules.plan() on daily cash closes: ALL PASS
 - 2000-11 drops: US500_R_QMD4 -$247, US500_R_BAND -$259, US500_R_3DN -$350, USTEC_R_RSI2 -$272, US500_DN3_UP -$232, USTEC_DN3_UP -$279 (all < $400; all profitable in every period).
 - Known exception (B84): ACTIVE USTEC IBS (ibs_paper) had -$706 in 2000-02 at 0.05 lot -> fails the crash check; fine for paper, not for real money as a single $1k bot.
+
+## B126 (Dec 5 11:20 UTC): wider one-slot book (US500 DN3 > USTEC DN3 > US500 R_QMD4 > USTEC R_RSI2): FAIL (keep the 2-leg slot)
+- 4-leg: 2012-23 $50/yr drop -$326 | 2024+ $103/yr drop -$123. 2-leg (same plan() code): $55/yr drop -$210 | $106/yr drop -$69. More legs crowd out the better 3-down trades and raise the drop.
