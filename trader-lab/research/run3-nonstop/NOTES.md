@@ -195,3 +195,6 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 
 ## B115 (Dec 5 06:55 UTC): weekend cross-section reversal in crypto (Saturday 00 UTC buy Friday's worst coin above SMA200): FAIL
 - 9 main coins, 12 h hold: 2017-23 +46 bp but random-coin check 53% (same as picking any coin); 2024+ +4 bp. 48 h hold: same. Unseen 16 coins mixed. Picking the loser adds nothing beyond the weekend drift.
+
+## B116 (Dec 5 07:25 UTC): index shock-day reversal (US500 falls > 2 ATR, closes near the low -> buy close, sell first up close): FAIL
+- 1990-2011 win 85% t2.21 rnd 98%; 2012-23 win 72% t1.12 rnd 86%; 2024+ 9 of 9 won. Only ~4 trades a year, $10-25/yr; 2012-23 misses the random check; frozen RUT negative before 2012. Not added (rare and weak in the middle era).
