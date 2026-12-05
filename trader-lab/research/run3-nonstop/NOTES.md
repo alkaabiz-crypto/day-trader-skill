@@ -269,3 +269,7 @@ shallow dips near highs bounce less than ordinary days. Dip-buys need a real dip
 ## B133 (Dec 5 15:05 UTC): BTC weekend move -> Monday US500/USTEC (lead-lag): FAIL
 Monday open->close on BTC Fri->Sun return: 2018-23 t+0.9 (US500) / -0.1 (USTEC), 2024+ t-2.4 / -2.7 (reversal, only 135 Mondays, 4 big weekends). Sign not stable; Mon->Tue t -0.3 to -0.8.
 No trade rule run (pre-registered gate: same sign |t|>2 in both eras). Nothing on paper.
+
+## B134 (Dec 5 15:35 UTC): bullish key-reversal day (lower low, close above prior high, after a decline), exit first up close: FAIL
+US500 2012-23 -$2/yr rnd 19%, 2024+ n6; USTEC $14/yr rnd 76%; DJI/RUT rnd 5-76%; BTC/ETH rnd 33-61%. Rare (2-4 a year) and no better than random entries.
+Candle reversal days add nothing to index or crypto dip-buying. Nothing on paper.
