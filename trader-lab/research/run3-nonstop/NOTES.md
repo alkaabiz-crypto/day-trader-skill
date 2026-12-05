@@ -221,3 +221,4 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 - Both on one $1k: 2000-11 $228/yr drop -$432 (Oct 2008) | 2012-23 $100/yr drop -$365 | 2024+ $187/yr drop -$73 -> still over $400, USTEC_DN3_UP stays its own shadow bot.
 - Set C (US500 DN3 + BTC_WKND_RSI2 + MONTHEND_FIX): only the US500 leg existed before 2012 -> 2000-11 $60/yr drop $232; 2012-23 and 2024+ unchanged ($146 / $201 per yr).
 - $1k mix (mix1k.py): its 2000-11 numbers were already from 2000 (US slot +$87/yr drop $176; QuantConnect check said that drop is closer to ~$284); 2012+ unchanged.
+- Dec 5 09:16 UTC update (Hazza left it to us): judge on 2012-2023 + 2024+; 2000-2011 only as a crash check (2008 drop < $400). USTEC_DN3_UP + US500_DN3_UP together fail that crash check (-$432), so nothing changes.
