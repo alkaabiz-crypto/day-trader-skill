@@ -172,3 +172,7 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 
 ## B109 (Dec 5 04:40 UTC): "Sell in May" season split of US500_DN3_UP: FAIL (no season filter)
 - US500 Nov-Apr vs May-Oct: 1990-2011 36 vs 35 bp; 2012-23 55 vs 8 bp (t 2.3); 2024+ 68 vs 62 bp. Only one era differs; DJI/NDX no difference; RUT flips in 2024+. Summer trades still pay. Keep trading all year.
+
+## B110 (Dec 5 05:10 UTC): weekend band mirrors (short spikes in a downtrend, short any spike, buy dips in a downtrend): FAIL
+- Short spike below SMA200: 2017-23 positive on all 9 coins (BTC +36 bp, rnd 100%) but 2024+ negative on 6 of 9 (BTC -21 bp). Short any spike and downtrend dip-buys: ~0 or negative.
+- Only the original (long dip in an uptrend) works in both eras. No change.
