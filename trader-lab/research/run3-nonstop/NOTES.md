@@ -273,3 +273,7 @@ No trade rule run (pre-registered gate: same sign |t|>2 in both eras). Nothing o
 ## B134 (Dec 5 15:35 UTC): bullish key-reversal day (lower low, close above prior high, after a decline), exit first up close: FAIL
 US500 2012-23 -$2/yr rnd 19%, 2024+ n6; USTEC $14/yr rnd 76%; DJI/RUT rnd 5-76%; BTC/ETH rnd 33-61%. Rare (2-4 a year) and no better than random entries.
 Candle reversal days add nothing to index or crypto dip-buying. Nothing on paper.
+
+## B135 (Dec 5 16:10 UTC): relative-weakness shock (USTEC down and >= 1% worse than US500 on the day -> buy, exit first up close): FAIL
+USTEC 2012-23 $38/yr t2.03 rnd 92%, 2024+ $76/yr rnd 89% (both under 95%); 2000-11 crash drop $692 (over $400). Frozen RUT rnd 38-75%, DJI too few.
+Close to DN3 in spirit but weaker and fails the crash check. Nothing on paper.
