@@ -38892,16 +38892,14 @@
    "oversold_bounce"
   ],
   "XRP-USD": [
-   "oversold",
-   "oversold_bounce"
+   "oversold"
   ],
   "BNB-USD": [
    "oversold",
    "oversold_bounce"
   ],
   "DOGE-USD": [
-   "oversold",
-   "oversold_bounce"
+   "oversold"
   ],
   "ADA-USD": [
    "oversold",
@@ -38943,9 +38941,7 @@
   "EURCHF=X": [],
   "EURAUD=X": [],
   "GBPCHF=X": [],
-  "GC=F": [
-   "overbought"
-  ],
+  "GC=F": [],
   "SI=F": []
  }
 }
