@@ -320,3 +320,8 @@ US500 exit 16:00 2012-23 -$8/yr (t-1.9: the last 10 minutes keep falling), exit 
 US500 1%: 2012-23 n89 win 48% $5/yr t0.7 (rnd 97%), 2024+ rnd 85%. USTEC 1%: $17/$22 per yr t1.45, rnd 99.9/93%.
 Reported neighbour 1.5% looks cleaner (US500 win 65%/88%, USTEC 65%/72%, rnd 100%, t ~2) but only $11-29/yr at min lot, ~4-6 trades/yr, and it was not the pre-registered setting.
 Idea noted for a frozen re-test if more index 1-min data is added; not on paper.
+
+## B146 (Dec 5 22:30 UTC): FROZEN test of B145's 1.5% overnight-panic reversal on UK100 / JP225 (histdata 1-min, new download): FAIL
+Data: UKXGBP and JPXJPY 2012-Nov 2026 pass audit_v2 (93 / 89 checks incl. mismatch weeks + Yahoo 2nd source); GRXEUR fails audit (known: different instrument 2020-23) -> skipped as pre-registered. Feb-Jul 2023 skipped (histdata holes).
+Pre-open (open - 90 min) <= prior cash close -1.5% -> buy, sell open + 30 min, 2 bp cost: UK100 2012-23 n22 -3.9 bp; JP225 n72 +5.7 bp t0.8, 2024+ n42 -12.9 bp. Pooled 2012-23 rnd 92.5%, 2024+ mean -15.8 bp rnd 5%.
+The US 1.5% result does not carry to other markets -> treat it as luck. Nothing on paper.
