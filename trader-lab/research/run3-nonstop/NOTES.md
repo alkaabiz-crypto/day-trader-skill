@@ -163,3 +163,6 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 ## B106 (Dec 5 03:30 UTC): volume filter on BTC_WKND_BAND (signal-hour volume vs prior 7-day hourly mean; Binance 1h klines from data.binance.vision): FAIL
 - BTC high volume (>2x): 2017-23 n28 +33 bp t0.65 (worse than all trades, +48 bp t3.04); 2024+ n7 only. Low volume (<1x): 2017-23 +1 bp. ETH: no help either.
 - The middle volume bucket holds most of the profit, but that was not pre-registered, so it is not used. Keep the bot unfiltered.
+
+## B107 (Dec 5 03:45 UTC): taker-sell imbalance filter on BTC_WKND_BAND (Binance 1h taker-buy share): FAIL
+- Seller flush (taker-buy share < 0.45): BTC 2017-23 +49 bp (same as all trades), 2024+ +39 bp, random-subset check 55%/40%. Buy-back (>= 0.5) weaker. ETH no help. Order flow adds nothing, as in earlier runs. Keep the bot unfiltered.
