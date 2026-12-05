@@ -39036,37 +39036,59 @@
    "status": "open",
    "setup": "oversold (RSI under 30), 20-hour closing-low breakdown",
    "id": "F-btctrend-2026-12-05 13:34Z-LINK-USD"
+  },
+  {
+   "symbol": "ADA-USD",
+   "side": "buy",
+   "entry_est": 0.12026000022888184,
+   "stop": 0.11515035932617528,
+   "target": 0.13047928203429496,
+   "risk_usd": 10.0,
+   "notional_usd": 235.36,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-05",
+   "opened_at": "2026-12-05 17:34Z",
+   "start_ts": 1796490000,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-05 17:34Z-ADA-USD"
   }
  ],
  "last_fx": {
-  "BTC-USD": [
-   "oversold_bounce"
-  ],
+  "BTC-USD": [],
   "ETH-USD": [
-   "oversold",
    "oversold_bounce"
   ],
-  "SOL-USD": [],
+  "SOL-USD": [
+   "oversold_bounce"
+  ],
   "XRP-USD": [],
   "BNB-USD": [
-   "oversold",
    "oversold_bounce"
   ],
   "DOGE-USD": [
-   "oversold"
+   "oversold_bounce"
   ],
-  "ADA-USD": [],
+  "ADA-USD": [
+   "reclaim_ma20"
+  ],
   "AVAX-USD": [],
-  "LINK-USD": [],
+  "LINK-USD": [
+   "oversold_bounce"
+  ],
   "LTC-USD": [
-   "oversold"
+   "oversold_bounce"
   ],
   "DOT-USD": [
    "oversold_bounce"
   ],
   "BCH-USD": [
    "oversold",
-   "breakdown_20h"
+   "oversold_bounce"
   ],
   "EURUSD=X": [],
   "GBPUSD=X": [],
