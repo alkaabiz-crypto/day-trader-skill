@@ -39040,47 +39040,33 @@
  ],
  "last_fx": {
   "BTC-USD": [
-   "oversold",
    "oversold_bounce"
   ],
   "ETH-USD": [
    "oversold",
    "oversold_bounce"
   ],
-  "SOL-USD": [
-   "oversold_bounce"
-  ],
-  "XRP-USD": [
-   "oversold_bounce"
-  ],
+  "SOL-USD": [],
+  "XRP-USD": [],
   "BNB-USD": [
    "oversold",
    "oversold_bounce"
   ],
   "DOGE-USD": [
-   "oversold",
-   "oversold_bounce"
+   "oversold"
   ],
-  "ADA-USD": [
-   "oversold_bounce"
-  ],
-  "AVAX-USD": [
-   "oversold_bounce"
-  ],
-  "LINK-USD": [
-   "oversold_bounce"
-  ],
+  "ADA-USD": [],
+  "AVAX-USD": [],
+  "LINK-USD": [],
   "LTC-USD": [
-   "oversold",
-   "oversold_bounce"
+   "oversold"
   ],
   "DOT-USD": [
-   "oversold",
    "oversold_bounce"
   ],
   "BCH-USD": [
    "oversold",
-   "oversold_bounce"
+   "breakdown_20h"
   ],
   "EURUSD=X": [],
   "GBPUSD=X": [],
