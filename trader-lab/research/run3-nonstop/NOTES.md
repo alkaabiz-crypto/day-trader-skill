@@ -198,3 +198,6 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 
 ## B116 (Dec 5 07:25 UTC): index shock-day reversal (US500 falls > 2 ATR, closes near the low -> buy close, sell first up close): FAIL
 - 1990-2011 win 85% t2.21 rnd 98%; 2012-23 win 72% t1.12 rnd 86%; 2024+ 9 of 9 won. Only ~4 trades a year, $10-25/yr; 2012-23 misses the random check; frozen RUT negative before 2012. Not added (rare and weak in the middle era).
+
+## B117 (Dec 5 07:50 UTC): short US500 after 3 / 5 up closes (mirror of DN3): FAIL
+- UP3: 1990-2011 $13/yr t1.37; 2012-23 -$4/yr; 2024+ -$29/yr. UP5 similar. Up-streaks do not reverse; only down-streaks do (the long-only DN3 stays).
