@@ -148,3 +148,9 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 - Data/DST check passed: 09:30 open-bar spike (9-12 bp vs 4-6 bp before) in summer, winter and the US/EU mismatch weeks.
 - 16:00 close: 2016-23 n94 win 78% +34.7 bp t2.47; 2024+ n41 win 80% +60.5 bp t2.76.
 - 16:10 fill:  2016-23 win 73% +30.7 bp t2.17; 2024+ win 76% +57.3 bp t2.68. Costs ~4 bp/trade (~$0.35 at 0.14 lot). Rule still holds at the real fill time. No change.
+
+## B104 (Dec 5 02:25 UTC): ACTIVE BTC_WKND_BAND fill-timing stress (hourly Binance, base 12 h exit)
+- On time:      2017-23 win 65% +48 bp t3.04 $52/yr drop -$45 | 2024+ win 71% +43 bp t1.90 $43/yr
+- 1 h late:     2017-23 win 58% +30 bp t1.89 | 2024+ +35 bp;  2 h late: 2017-23 +17 bp t1.12 | 2024+ +40 bp
+- +5 / +10 bp extra slippage: +43 / +38 bp (2017-23), still t>2.4.
+- Read: the bot must buy right at the signal hour's close (EA/paper do: they act at the new bar). A late fill loses about 40% of the edge. Extra spread hurts much less. No change.
