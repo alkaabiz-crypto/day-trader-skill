@@ -242,3 +242,6 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 
 ## B126 (Dec 5 11:20 UTC): wider one-slot book (US500 DN3 > USTEC DN3 > US500 R_QMD4 > USTEC R_RSI2): FAIL (keep the 2-leg slot)
 - 4-leg: 2012-23 $50/yr drop -$326 | 2024+ $103/yr drop -$123. 2-leg (same plan() code): $55/yr drop -$210 | $106/yr drop -$69. More legs crowd out the better 3-down trades and raise the drop.
+
+## B127 (Dec 5 11:50 UTC): 3-down split by day-3 close location (IBS < 0.3 vs >= 0.3): FAIL as a filter (keep all signals)
+- Weak-close signals carry most of the profit in 2012-23 (US500 $28 of $35/yr, NDX $52 of $65), but in 2024+ the strong-close side earned more per trade on both. Dropping either side cuts $/yr; drops barely change. No filter.
