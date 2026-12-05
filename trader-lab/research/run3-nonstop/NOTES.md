@@ -180,3 +180,10 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 ## B111 (Dec 5 05:35 UTC): mechanism test, weekend band dip on US market holidays (weekdays, no S&P session), 9 coins pooled: inconclusive, nothing to trade
 - Holidays: 2017-23 n93 -68 bp; 2024+ n45 +102 bp (too few, flips sign). Normal weekdays: +3 / -14 bp. Weekends: +40 bp t3.8 / +53 bp t4.5.
 - The weekend effect is real and strong on the pooled coins in both eras; holidays do not copy it, so it is not simply "US stocks closed". Nothing new to trade.
+
+## B112 (Dec 5 06:05 UTC): ALT weekend band basket (rule frozen from BTC_WKND_BAND; 7 alts, $600 per trade, assumed 15 bp alt-CFD cost): FAIL on drop
+- ALT7 all signals: 2017-23 n619 win 53% +31 bp t2.38 $180/yr rnd 96%, drop -$418; 2024+ n295 win 57% +50 bp t3.60 $304/yr rnd 100%, drop -$242.
+- 16 unseen coins: 2017-23 +40 bp t4.1 (13/16 coins positive), 2024+ +20 bp t2.0 (8/16) but drop -$871/-$618 (many coins dip together on the same weekend).
+- The edge is real across coins, but stacking many alt trades in the same selloff breaks the $400 limit.
+## B113 (pre-registered follow-up): same basket, max ONE open alt trade at a time: FAIL
+- 2017-23 -2 bp, 2024+ +12 bp (t0.8); unseen coins ~0. The first signal of a selloff is the weak one; the profit sits in the deeper, later dips. Not added. BTC_WKND_BAND (Active) + ETH_WKND_BAND (Shadow) stay as they are.
