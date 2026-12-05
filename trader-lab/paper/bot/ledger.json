@@ -38925,8 +38925,7 @@
   "XRP-USD": [],
   "BNB-USD": [],
   "DOGE-USD": [
-   "oversold",
-   "oversold_bounce"
+   "oversold"
   ],
   "ADA-USD": [],
   "AVAX-USD": [],
@@ -38936,12 +38935,10 @@
    "oversold_bounce"
   ],
   "DOT-USD": [
-   "oversold",
-   "oversold_bounce"
+   "oversold"
   ],
   "BCH-USD": [
-   "oversold",
-   "oversold_bounce"
+   "oversold"
   ],
   "EURUSD=X": [],
   "GBPUSD=X": [],
@@ -38959,12 +38956,7 @@
   "EURCHF=X": [],
   "EURAUD=X": [],
   "GBPCHF=X": [],
-  "GC=F": [
-   "breakout_20d",
-   "overbought"
-  ],
-  "SI=F": [
-   "breakout_20d"
-  ]
+  "GC=F": [],
+  "SI=F": []
  }
 }
