@@ -230,3 +230,8 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 - 2000-11 (crash check) n214 win 71% $124/yr drop -$232 | 2012-23 n191 win 76% $57/yr drop -$210 | 2024+ n48 win 79% $103/yr drop -$69.
 - vs US500 3-down alone: $35 -> $57/yr (2012-23), $87 -> $103 (2024+), profit/drop better in both judged eras; 2008 drop unchanged ($232). Both legs already beat random on their own (B80, B120).
 - Paper: paper_bots/mix1k.py "DTS_DN3_SLOT" combines the US500_DN3_UP and USTEC_DN3_UP ledgers with one slot (no new trade logic), start 2026-12-04, kill $400.
+
+## B124 (Dec 5 10:25 UTC): DTS_DN3_SLOT + BTC_WKND_BAND on one $1k (MONTHEND_FIX left out: no FX hourly before 2024 here)
+- SLOT+BTC: 2017-23 n226 win 72% $135/yr drop -$110 | 2024+ n97 win 75% $146/yr drop -$69.
+- US500 3-down + BTC: 2017-23 $96/yr drop -$110 | 2024+ $130/yr drop -$69.
+- The slot adds ~$16-39/yr with the same worst drop. Supports using DTS_DN3_SLOT as the index leg of a $1k mix once it proves itself on paper. (Mix ledgers already combine; no new bot.)
