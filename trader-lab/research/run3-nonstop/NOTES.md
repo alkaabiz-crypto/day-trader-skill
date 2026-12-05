@@ -286,3 +286,6 @@ Close to DN3 in spirit but weaker and fails the crash check. Nothing on paper.
 
 ## B137 (Dec 5 17:10 UTC): crypto breadth washout (>= 90% of 35 coins down on the UTC day + BTC down 2 of 3 -> buy BTC/ETH, exit first up close, max 5): FAIL
 BTC 2018-23 $259/yr t2.16 rnd 94.6% but drop $431 at $1k; 2024+ $93/yr rnd 46%. ETH 2018-23 rnd 81%, 2024+ -$44/yr. Faded since 2024. Nothing on paper.
+
+## B138 (Dec 5 17:45 UTC): Bollinger re-entry (close back above the lower band after closing below it), exit first up close: FAIL
+US500 2012-23 $3/yr rnd 29%; USTEC $14/yr rnd 43%; DJI/RUT rnd 1-53%. Waiting for the re-entry loses the bounce: buying while still below the band (R_BAND) is the version that works. Nothing on paper.
