@@ -38965,9 +38965,13 @@
   "ETH-USD": [
    "oversold"
   ],
-  "SOL-USD": [],
+  "SOL-USD": [
+   "oversold"
+  ],
   "XRP-USD": [],
-  "BNB-USD": [],
+  "BNB-USD": [
+   "oversold"
+  ],
   "DOGE-USD": [
    "oversold"
   ],
@@ -39000,12 +39004,7 @@
   "EURCHF=X": [],
   "EURAUD=X": [],
   "GBPCHF=X": [],
-  "GC=F": [
-   "breakout_20d",
-   "overbought"
-  ],
-  "SI=F": [
-   "breakout_20d"
-  ]
+  "GC=F": [],
+  "SI=F": []
  }
 }
