@@ -315,3 +315,8 @@ US500 2012-23 n958 win 51% -$8/yr gross -0.2 bp; 2024+ -$33/yr (t-2.6, reversal)
 
 ## B144 (Dec 5 21:05 UTC): end-of-day reversal on big down days (day <= -1% by 15:50 NY -> buy 15:50; exit 16:00 or next 10:00), 1-min v2 data: FAIL
 US500 exit 16:00 2012-23 -$8/yr (t-1.9: the last 10 minutes keep falling), exit next 10:00 -$5/yr; USTEC -$16 / +$12 per yr rnd 0-31%; gold negative. No MOC reversal edge. Nothing on paper.
+
+## B145 (Dec 5 21:35 UTC): overnight-panic reversal (index <= prior close -1% at 08:00 NY -> buy 08:00, sell 10:00), 1-min v2, cost x2 for overnight spread: FAIL (pre-registered 1%)
+US500 1%: 2012-23 n89 win 48% $5/yr t0.7 (rnd 97%), 2024+ rnd 85%. USTEC 1%: $17/$22 per yr t1.45, rnd 99.9/93%.
+Reported neighbour 1.5% looks cleaner (US500 win 65%/88%, USTEC 65%/72%, rnd 100%, t ~2) but only $11-29/yr at min lot, ~4-6 trades/yr, and it was not the pre-registered setting.
+Idea noted for a frozen re-test if more index 1-min data is added; not on paper.
