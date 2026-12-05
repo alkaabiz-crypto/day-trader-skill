@@ -289,3 +289,7 @@ BTC 2018-23 $259/yr t2.16 rnd 94.6% but drop $431 at $1k; 2024+ $93/yr rnd 46%. 
 
 ## B138 (Dec 5 17:45 UTC): Bollinger re-entry (close back above the lower band after closing below it), exit first up close: FAIL
 US500 2012-23 $3/yr rnd 29%; USTEC $14/yr rnd 43%; DJI/RUT rnd 1-53%. Waiting for the re-entry loses the bounce: buying while still below the band (R_BAND) is the version that works. Nothing on paper.
+
+## B139 (Dec 5 18:20 UTC): credit dip (HYG high-yield bond ETF down 3 closes -> buy the index, exit first up close): FAIL
+US500 2012-23 $28/yr rnd 64%, 2024+ rnd 80%; USTEC $57/$64 per yr rnd 70-73%; DJI/RUT rnd 33-78%. Non-DN3 days add ~nothing on US500. Credit dips don't beat random index entries. Nothing on paper.
+(Paper ledgers checked same time: all 78 DTS ledgers readable; a handful of trades since Nov 30, no errors.)
