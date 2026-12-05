@@ -249,3 +249,7 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 ## B128 (Dec 5 12:20 UTC): crypto "down into the weekend" (Sat+Sun down [WKD2] or Fri+Sat+Sun down [WKD3] -> buy Sunday UTC close, sell first up day, max 5): FAIL
 - BTC WKD2: 2017-23 n56 win 64% +121 bp t1.67 rnd 90%; 2024+ n36 win 89% +151 bp t3.83 rnd 98%. ETH weaker (t1.2/1.3). Alts: strong since 2024 on SOL/XRP/ADA, weak or negative before.
 - Strong only since 2024 (one regime); misses the random check in 2017-23. Not added; worth a re-look after more 2025-26 data.
+
+## B129 (Dec 5 12:55 UTC): turn-of-month index long (buy close 2nd-to-last trading day, sell close 3rd trading day): FAIL
+US500 2012-23 $25/yr t1.38 rnd 62%, 2024+ $33/yr rnd 56%; USTEC 2012-23 $55/yr rnd 64%, 2024+ rnd 65%; USTEC 2000-11 drop $464.
+Frozen DJI/RUT: rnd 39-63% since 2012. The TOM effect was real before 2012 (rnd ~90%) but is no better than random holds now. Nothing on paper.
