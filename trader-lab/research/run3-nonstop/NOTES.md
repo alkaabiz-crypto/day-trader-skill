@@ -297,3 +297,7 @@ US500 2012-23 $28/yr rnd 64%, 2024+ rnd 80%; USTEC $57/$64 per yr rnd 70-73%; DJ
 ## B140 (Dec 5 18:50 UTC): global washout (>= 90% of 23 country ETFs down + US500 down 2 of 3 -> buy index, exit first up close): FAIL
 US500 2012-23 rnd 52%, USTEC rnd 63%, DJI/RUT rnd 51-52% (2000-11 was ~95%: an old effect). The breadth idea does not carry to a second universe,
 which also weakens the B136 sector-breadth near miss (keep it off paper). Nothing on paper.
+
+## B141 (Dec 5 19:25 UTC): index limit dip-buy (after a down close, limit 0.5 ATR below it next day, must trade through; exit first up close): FAIL
+US500 2012-23 $5/yr rnd 1%; USTEC $70/yr rnd 29%; DJI/RUT negative 2012-23. Intraday limit fills catch falling knives: worse than buying a random price on random days.
+Same lesson as B118 (BTC): buy the close after the signal, not a resting limit. Nothing on paper.
