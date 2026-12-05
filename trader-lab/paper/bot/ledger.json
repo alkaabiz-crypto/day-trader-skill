@@ -39164,23 +39164,13 @@
   "SOL-USD": [],
   "XRP-USD": [],
   "BNB-USD": [],
-  "DOGE-USD": [
-   "reclaim_ma20"
-  ],
+  "DOGE-USD": [],
   "ADA-USD": [],
-  "AVAX-USD": [
-   "reclaim_ma20"
-  ],
-  "LINK-USD": [
-   "reclaim_ma20"
-  ],
+  "AVAX-USD": [],
+  "LINK-USD": [],
   "LTC-USD": [],
-  "DOT-USD": [
-   "breakout_20d"
-  ],
-  "BCH-USD": [
-   "oversold_bounce"
-  ],
+  "DOT-USD": [],
+  "BCH-USD": [],
   "EURUSD=X": [],
   "GBPUSD=X": [],
   "USDJPY=X": [],
