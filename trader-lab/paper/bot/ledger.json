@@ -39116,6 +39116,46 @@
    "status": "open",
    "setup": "reclaimed the 20-hour average",
    "id": "F-live-2026-12-05 18:34Z-DOT-USD"
+  },
+  {
+   "symbol": "DOGE-USD",
+   "side": "buy",
+   "entry_est": 0.044860001653432846,
+   "stop": 0.04272892951433148,
+   "target": 0.04912214593163558,
+   "risk_usd": 10.0,
+   "notional_usd": 210.5,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-05",
+   "opened_at": "2026-12-05 22:34Z",
+   "start_ts": 1796508000,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-05 22:34Z-DOGE-USD"
+  },
+  {
+   "symbol": "AVAX-USD",
+   "side": "buy",
+   "entry_est": 5.367000102996826,
+   "stop": 5.135785869189671,
+   "target": 5.829428570611136,
+   "risk_usd": 10.0,
+   "notional_usd": 232.12,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-05",
+   "opened_at": "2026-12-05 22:34Z",
+   "start_ts": 1796508000,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-05 22:34Z-AVAX-USD"
   }
  ],
  "last_fx": {
@@ -39124,14 +39164,21 @@
   "SOL-USD": [],
   "XRP-USD": [],
   "BNB-USD": [],
-  "DOGE-USD": [],
+  "DOGE-USD": [
+   "reclaim_ma20"
+  ],
   "ADA-USD": [],
-  "AVAX-USD": [],
-  "LINK-USD": [],
+  "AVAX-USD": [
+   "reclaim_ma20"
+  ],
+  "LINK-USD": [
+   "reclaim_ma20"
+  ],
   "LTC-USD": [],
-  "DOT-USD": [],
+  "DOT-USD": [
+   "breakout_20d"
+  ],
   "BCH-USD": [
-   "oversold",
    "oversold_bounce"
   ],
   "EURUSD=X": [],
