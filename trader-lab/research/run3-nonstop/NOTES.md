@@ -222,3 +222,6 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 - Set C (US500 DN3 + BTC_WKND_RSI2 + MONTHEND_FIX): only the US500 leg existed before 2012 -> 2000-11 $60/yr drop $232; 2012-23 and 2024+ unchanged ($146 / $201 per yr).
 - $1k mix (mix1k.py): its 2000-11 numbers were already from 2000 (US slot +$87/yr drop $176; QuantConnect check said that drop is closer to ~$284); 2012+ unchanged.
 - Dec 5 09:16 UTC update (Hazza left it to us): judge on 2012-2023 + 2024+; 2000-2011 only as a crash check (2008 drop < $400). USTEC_DN3_UP + US500_DN3_UP together fail that crash check (-$432), so nothing changes.
+
+## B122 (Dec 5 09:35 UTC, new periods): DN3_UP on US30 (^DJI) and US2000 (^RUT), $1,000 per trade: FAIL
+- DJI 2012-23 t1.95 rnd 83%, 2024+ t1.20 rnd 86%. RUT 2012-23 t2.10 rnd 84%, 2024+ t2.09 rnd 90%. Positive but do not beat random entries. 3-down works best on US500 and USTEC only.
