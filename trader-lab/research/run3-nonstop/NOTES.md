@@ -245,3 +245,7 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 
 ## B127 (Dec 5 11:50 UTC): 3-down split by day-3 close location (IBS < 0.3 vs >= 0.3): FAIL as a filter (keep all signals)
 - Weak-close signals carry most of the profit in 2012-23 (US500 $28 of $35/yr, NDX $52 of $65), but in 2024+ the strong-close side earned more per trade on both. Dropping either side cuts $/yr; drops barely change. No filter.
+
+## B128 (Dec 5 12:20 UTC): crypto "down into the weekend" (Sat+Sun down [WKD2] or Fri+Sat+Sun down [WKD3] -> buy Sunday UTC close, sell first up day, max 5): FAIL
+- BTC WKD2: 2017-23 n56 win 64% +121 bp t1.67 rnd 90%; 2024+ n36 win 89% +151 bp t3.83 rnd 98%. ETH weaker (t1.2/1.3). Alts: strong since 2024 on SOL/XRP/ADA, weak or negative before.
+- Strong only since 2024 (one regime); misses the random check in 2017-23. Not added; worth a re-look after more 2025-26 data.
