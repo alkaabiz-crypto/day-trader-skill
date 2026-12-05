@@ -39131,7 +39131,8 @@
   "LTC-USD": [],
   "DOT-USD": [],
   "BCH-USD": [
-   "oversold"
+   "oversold",
+   "oversold_bounce"
   ],
   "EURUSD=X": [],
   "GBPUSD=X": [],
