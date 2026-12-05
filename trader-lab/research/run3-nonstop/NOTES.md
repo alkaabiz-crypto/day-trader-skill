@@ -159,3 +159,7 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 - 14 signal month-ends (S&P month move > +/-3%). 7-pair basket, mean per event, before costs:
   13-14 +3.1 bp (t1.3) | 14-15 -0.9 bp | 15-16 (the paper window) +13.0 bp t3.63, 13 of 14 won | 16-17 -2.5 bp | 14-16 +12.1 bp
 - The move sits exactly in the hour before the 16:00 London fix and is gone after it. Paper timing (enter 15:00, exit 16:00 London) is right. No change.
+
+## B106 (Dec 5 03:30 UTC): volume filter on BTC_WKND_BAND (signal-hour volume vs prior 7-day hourly mean; Binance 1h klines from data.binance.vision): FAIL
+- BTC high volume (>2x): 2017-23 n28 +33 bp t0.65 (worse than all trades, +48 bp t3.04); 2024+ n7 only. Low volume (<1x): 2017-23 +1 bp. ETH: no help either.
+- The middle volume bucket holds most of the profit, but that was not pre-registered, so it is not used. Keep the bot unfiltered.
