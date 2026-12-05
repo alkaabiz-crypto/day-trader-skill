@@ -208,3 +208,9 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 
 ## B119 (Dec 5 08:45 UTC): US500_DN3_UP with one add (second 0.14 lot after a 1-ATR further drop): FAIL (keep single order)
 - US500: win 74->79% and more $/yr in every era (+$23/+$9/+$16), but worst drop grows faster: -$232 -> -$379, -$153 -> -$237; profit-per-drop worse in all 3 eras. DJI/RUT same. Not added.
+
+## B120 (Dec 5 09:10 UTC): USTEC_DN3_UP (Set C's 3-down rule on USTEC, 0.05 lot, cost 2.12 pt): PASS -> SHADOW paper
+- ^NDX: 1990-2011 n310 win 71% $117/yr drop -$340 t4.23 rnd 100%; 2012-23 n144 win 74% $65/yr drop -$300 t3.00 rnd 95%; 2024+ n33 win 76% $100/yr drop -$48 t3.11 rnd 95%.
+- 2nd source QQQ (Yahoo): 1999-2011 +87 bp t4.16, 2012-23 +44 bp t3.10, 2024+ +65 bp t3.14. QQQ 5-min (2016+, DST open-spike check as B103): 16:10 fill +56/+63 bp vs 16:00 close +56/+69 bp.
+- Together with US500_DN3_UP on one $1k account: drop -$432 in 1990-2011 (over $400) -> run it as its own shadow book, not added to Set C.
+- Paper: mix_paper.py XB/B book "USTEC_DN3_UP" (rob="DN3_UP" on the NQ/^NDX feed, same engine as US500_DN3_UP) + run_all.py indices group, SHADOW. Engine check on Sep-Dec bars: 2 trades (Nov 2 +$5.44, Nov 16 -$4.85). Ledger start 2026-11-30, 0 trades yet.

@@ -8,7 +8,7 @@ ROOT = os.environ.get("BOTS_ROOT", HERE); GOUT = os.environ.get("GROUPS_OUT", os
 spec = importlib.util.spec_from_file_location("mp", os.path.join(RES, "mix_paper", "mix_paper.py")); mp = importlib.util.module_from_spec(spec); spec.loader.exec_module(mp)
 GROUPS = {"indices": ("Indices", ["US500_TRDN3", "USTEC_BO20", "US500_QMD", "USTEC_L10", "USTEC_OOPS", "US500_PLH3", "AUS200_HI5S_CALM", "HK50_CRSI", "USTEC_PLH3", "US500_RSI2", "JP225_TRDN3", "UK100_TRDN3", "UK100_VIX_RSI", "JP225_VIX_BB",
                                   "US500_MF_IBS", "JP225_MT_LOW5", "HK50_MF_LOW5", "FRA40_ME_S", "USTEC_WRD_FADE", "USTEC_WRD_BUY", "US500_ICT_OB",
-                                  "US500_R_QMD4", "US500_R_BAND", "US500_R_3DN", "USTEC_R_RSI2", "US500_DN3_UP"]),
+                                  "US500_R_QMD4", "US500_R_BAND", "US500_R_3DN", "USTEC_R_RSI2", "US500_DN3_UP", "US500_DN3_UP_OX", "US500_R_3DN_OX", "USTEC_DN3_UP"]),
           "forex": ("Forex", ["EURUSD_IBS", "USDJPY_DN3", "USDCAD_RSI2", "MONTHEND_FIX", "EURJPY_RSI2S_CALM", "USDJPY_SESS_DIP", "EURJPY_QMD", "AUDNZD_L10", "EURAUD_TRDN3", "EURJPY_PLH3", "USDCHF_VIX_RSI", "USDCHF_VIX_SPIKE",
                               "EURUSD_JPHOL_S", "EURCHF_JPHOL_S", "USDCAD_USHOL_L", "EURGBP_USHOL_S", "USDCAD_RANK5_L", "AUDUSD_RANK1_S", "GBPAUD_BOE_S", "USDCAD_2LOW_L", "FX_STRONG_CLOSE"]),
           "gold": ("Gold", ["XAU_L10"]),
@@ -26,7 +26,7 @@ MARKET = {"USTEC_L10": "USTEC", "US500_QMD": "US500", "USTEC_OOPS": "USTEC", "US
           "EURUSD_JPHOL_S": "EURUSD", "EURCHF_JPHOL_S": "EURCHF", "USDCAD_USHOL_L": "USDCAD", "EURGBP_USHOL_S": "EURGBP",
           "USDCAD_RANK5_L": "USDCAD", "AUDUSD_RANK1_S": "AUDUSD", "GBPAUD_BOE_S": "GBPAUD", "USTEC_WRD_FADE": "USTEC", "USTEC_WRD_BUY": "USTEC", "USDCAD_2LOW_L": "USDCAD",
           "FX_STRONG_CLOSE": "13 FX pairs", "CRYPTO_STRONG_DAY": "BTCUSD + ETHUSD", "OIL_STRONG_CLOSE": "USOIL + UKOIL",
-          "US500_ICT_OB": "US500", "US500_R_QMD4": "US500", "US500_R_BAND": "US500", "US500_R_3DN": "US500", "USTEC_R_RSI2": "USTEC", "US500_DN3_UP": "US500", "BTC_WKND_BAND": "BTCUSD", "BTC_WKND_BAND_MEAN": "BTCUSD", "ETH_WKND_BAND": "ETHUSD", "STK_EARN_GAPDN_S": "10 US stocks (AAPL MSFT NVDA AMZN META GOOGL TSLA AMD NFLX JPM)"}
+          "US500_ICT_OB": "US500", "US500_R_QMD4": "US500", "US500_R_BAND": "US500", "US500_R_3DN": "US500", "USTEC_R_RSI2": "USTEC", "US500_DN3_UP": "US500", "USTEC_DN3_UP": "USTEC", "US500_DN3_UP_OX": "US500", "US500_R_3DN_OX": "US500", "BTC_WKND_BAND": "BTCUSD", "BTC_WKND_BAND_MEAN": "BTCUSD", "ETH_WKND_BAND": "ETHUSD", "STK_EARN_GAPDN_S": "10 US stocks (AAPL MSFT NVDA AMZN META GOOGL TSLA AMD NFLX JPM)"}
 SIZE = {"MONTHEND_FIX": "0.01 lot x 7 pairs", "MSFT_QMD": "2 shares first order", "NVDA_TRDN3": "3 shares first order", "NVDA_DN3": "1 share first order",
         "SPY_RSI2": "1 share first order", "QQQ_QMD": "1 share first order",
         "JP225_TRDN3": "1 lot first order", "EURJPY_QMD": "0.01 lot first order (adds 0.02, 0.02, 0.03)", "EURJPY_PLH3": "0.01 lot first order (adds 0.02, 0.02)", "JP225_VIX_BB": "1 lot first order", "JP225_MT_LOW5": "1 lot first order",
@@ -36,7 +36,7 @@ SIZE = {"MONTHEND_FIX": "0.01 lot x 7 pairs", "MSFT_QMD": "2 shares first order"
         "FX_STRONG_CLOSE": "0.01 lot per signal (each pair), no adds", "CRYPTO_STRONG_DAY": "0.01 BTC / 0.1 ETH per signal, no adds",
         "OIL_STRONG_CLOSE": "0.01 lot per signal (each oil), no adds",
         "US500_R_QMD4": "0.14 lot, one order, no adds", "US500_R_BAND": "0.14 lot, one order, no adds", "US500_R_3DN": "0.14 lot, one order, no adds",
-        "USTEC_R_RSI2": "0.05 lot, one order, no adds", "US500_DN3_UP": "0.14 lot, one order, no adds",
+        "USTEC_R_RSI2": "0.05 lot, one order, no adds", "US500_DN3_UP": "0.14 lot, one order, no adds", "USTEC_DN3_UP": "0.05 lot, one order, no adds", "US500_DN3_UP_OX": "0.14 lot, one order, no adds (sells at a 09:30 open in profit)", "US500_R_3DN_OX": "0.14 lot, one order, no adds (sells at a 09:30 open in profit)",
         "BTC_WKND_BAND": "0.01 BTC (0.01 lot), one order, no adds", "BTC_WKND_BAND_MEAN": "0.01 BTC (0.01 lot), one order, no adds", "ETH_WKND_BAND": "0.1 ETH (0.10 lot), one order, no adds"}
 START0, KILL, CAP = 1000.0, 300.0, 1000.0
 SHADOW = {"USTEC_OOPS"}  # passes all its own checks, but the same rule LOSES on US500/UK100/JP225/AUS200/HK50 -> may be luck; tracked as shadow
@@ -86,6 +86,10 @@ SHADOW |= {"FX_STRONG_CLOSE", "CRYPTO_STRONG_DAY", "OIL_STRONG_CLOSE"}
 SHADOW |= {"ETH_WKND_BAND"}
 # Dec 4 research run3 B93: BTC_WKND_BAND with the exit at the first hourly close back at/above SMA20 (max 12 h) -> SHADOW (higher win 68-79%, ~25% less $ than the 12 h exit)
 SHADOW |= {"BTC_WKND_BAND_MEAN"}
+# Dec 4 2026 exit study: US500_DN3_UP + 09:30 open-in-profit exit (research/exit_study_dec4/README.md) -> SHADOW next to the original
+SHADOW |= {"US500_DN3_UP_OX", "US500_R_3DN_OX"}
+# Dec 5 2026 run3 B120: USTEC_DN3_UP (3 down closes on USTEC -> buy 16:10 NY 0.05 lot, sell first up close, max 10 days) -> SHADOW
+SHADOW |= {"USTEC_DN3_UP"}
 # Dec 1 later: FX_STRONG_CLOSE FAILED out-of-sample (2003-2011 and unseen pairs, BIGRR_fxstrong2.md); watch only, never for real money; one position per day
 spec2 = importlib.util.spec_from_file_location("cw", os.path.join(HERE, "crypto_weekend.py")); cw = importlib.util.module_from_spec(spec2); spec2.loader.exec_module(cw)
 def path(g, n): p = os.path.join(ROOT, g, n); os.makedirs(p, exist_ok=True); return os.path.join(p, "ledger.json")
@@ -128,6 +132,9 @@ def update():
     for g, (label, names) in GROUPS.items():
         rows = [row(run_fix(g, n) if n == "MONTHEND_FIX" else run_dca(g, n)) for n in names]
         json.dump(dict(group=label, updated_utc=now, bots=rows), open(os.path.join(GOUT, g + ".json"), "w"), indent=1)
+    try:  # Dec 4 2026: combined $1k mix ledger (sums US500_DN3_UP_OX + BTC_WKND_BAND ledgers), see mix1k.py
+        import importlib.util as _iu; _sp = _iu.spec_from_file_location("mix1k", os.path.join(HERE, "mix1k.py")); _m = _iu.module_from_spec(_sp); _sp.loader.exec_module(_m); _m.main()
+    except Exception as e: print("DTS_MIX_1K error", e)
     report()
 def report():
     print("day-trader-skill paper bots (each its own $1,000 paper account, paper only)")
