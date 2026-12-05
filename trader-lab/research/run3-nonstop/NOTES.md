@@ -312,3 +312,6 @@ Ref files for the 2nd-source check built from the Yahoo daily JSONs in the lab (
 
 ## B143 (Dec 5 20:55 UTC): intraday momentum (overnight-to-10:00 move >= 0.5% -> trade the same direction 15:30-16:00 NY): FAIL
 US500 2012-23 n958 win 51% -$8/yr gross -0.2 bp; 2024+ -$33/yr (t-2.6, reversal). USTEC -$17/-$35 per yr. No last-half-hour momentum on index CFDs after costs. Nothing on paper.
+
+## B144 (Dec 5 21:05 UTC): end-of-day reversal on big down days (day <= -1% by 15:50 NY -> buy 15:50; exit 16:00 or next 10:00), 1-min v2 data: FAIL
+US500 exit 16:00 2012-23 -$8/yr (t-1.9: the last 10 minutes keep falling), exit next 10:00 -$5/yr; USTEC -$16 / +$12 per yr rnd 0-31%; gold negative. No MOC reversal edge. Nothing on paper.
