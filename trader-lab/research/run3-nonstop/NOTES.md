@@ -257,3 +257,7 @@ Frozen DJI/RUT: rnd 39-63% since 2012. The TOM effect was real before 2012 (rnd 
 ## B130 (Dec 5 13:30 UTC): ETH/BTC (and alt/BTC) ratio mean reversion, z20 <= -2 / >= +2, exit z back to 0 or 10 days: FAIL
 ETH long-ratio 2018-23 n47 win 34% -$1,411 (rnd 0.4%: worse than random), drop $1,504; short-ratio -$1,355. Frozen 8 alt/BTC pairs mostly negative 2018-23.
 Crypto ratios trend after 2-sd moves instead of reverting. (Also two-legged with a short, not halal.) Nothing on paper.
+
+## B131 (Dec 5 14:05 UTC): crypto hour-of-day long (best BTC hour picked on 2018-21 = 21:00 UTC, held 1 hour): FAIL
+In-sample 2018-21 +4.4 bp/trade after cost (t1.9). Frozen: BTC 2022-23 -5.3 bp (t-2.2, drop $436 at $1k), 2024+ +0.6 bp (t0.4); ETH 2022-23 -8.9 bp; 16 other coins pooled negative after cost.
+Hour-of-day effects in crypto do not hold out of sample. Nothing on paper.
