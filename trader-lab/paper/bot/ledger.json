@@ -38876,6 +38876,46 @@
    "how": "target",
    "pnl_usd": 19.5,
    "closed_at": "2026-12-05 02:34Z"
+  },
+  {
+   "symbol": "GC=F",
+   "side": "buy",
+   "entry_est": 3820.10009765625,
+   "stop": 3784.485822405134,
+   "target": 3891.3286481584823,
+   "risk_usd": 10.0,
+   "notional_usd": 1072.63,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-05",
+   "opened_at": "2026-12-05 05:34Z",
+   "start_ts": 1796421600,
+   "status": "open",
+   "setup": "20-hour closing-high breakout, overbought (RSI over 70)",
+   "id": "F-live-2026-12-05 05:34Z-GC=F"
+  },
+  {
+   "symbol": "GC=F",
+   "side": "buy",
+   "entry_est": 3820.10009765625,
+   "stop": 3784.485822405134,
+   "target": 3891.3286481584823,
+   "risk_usd": 10.0,
+   "notional_usd": 1072.63,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-05",
+   "opened_at": "2026-12-05 05:34Z",
+   "start_ts": 1796421600,
+   "status": "open",
+   "setup": "20-hour closing-high breakout, overbought (RSI over 70)",
+   "id": "F-btctrend-2026-12-05 05:34Z-GC=F"
   }
  ],
  "last_fx": {
@@ -38892,25 +38932,23 @@
    "oversold_bounce"
   ],
   "XRP-USD": [
-   "oversold"
+   "oversold_bounce"
   ],
   "BNB-USD": [
    "oversold",
    "oversold_bounce"
   ],
   "DOGE-USD": [
-   "oversold"
+   "oversold",
+   "oversold_bounce"
   ],
   "ADA-USD": [
-   "oversold",
    "oversold_bounce"
   ],
   "AVAX-USD": [
-   "oversold",
    "oversold_bounce"
   ],
   "LINK-USD": [
-   "oversold",
    "oversold_bounce"
   ],
   "LTC-USD": [
@@ -38941,7 +38979,12 @@
   "EURCHF=X": [],
   "EURAUD=X": [],
   "GBPCHF=X": [],
-  "GC=F": [],
-  "SI=F": []
+  "GC=F": [
+   "breakout_20d",
+   "overbought"
+  ],
+  "SI=F": [
+   "breakout_20d"
+  ]
  }
 }
