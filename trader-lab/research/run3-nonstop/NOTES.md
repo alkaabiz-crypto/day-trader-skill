@@ -225,3 +225,8 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 
 ## B122 (Dec 5 09:35 UTC, new periods): DN3_UP on US30 (^DJI) and US2000 (^RUT), $1,000 per trade: FAIL
 - DJI 2012-23 t1.95 rnd 83%, 2024+ t1.20 rnd 86%. RUT 2012-23 t2.10 rnd 84%, 2024+ t2.09 rnd 90%. Positive but do not beat random entries. 3-down works best on US500 and USTEC only.
+
+## B123 (Dec 5 10:00 UTC, new periods): ONE-SLOT 3-down (US500 0.14 lot or USTEC 0.05 lot, one trade at a time, US500 first): PASS -> SHADOW mix DTS_DN3_SLOT
+- 2000-11 (crash check) n214 win 71% $124/yr drop -$232 | 2012-23 n191 win 76% $57/yr drop -$210 | 2024+ n48 win 79% $103/yr drop -$69.
+- vs US500 3-down alone: $35 -> $57/yr (2012-23), $87 -> $103 (2024+), profit/drop better in both judged eras; 2008 drop unchanged ($232). Both legs already beat random on their own (B80, B120).
+- Paper: paper_bots/mix1k.py "DTS_DN3_SLOT" combines the US500_DN3_UP and USTEC_DN3_UP ledgers with one slot (no new trade logic), start 2026-12-04, kill $400.
