@@ -235,3 +235,7 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 - SLOT+BTC: 2017-23 n226 win 72% $135/yr drop -$110 | 2024+ n97 win 75% $146/yr drop -$69.
 - US500 3-down + BTC: 2017-23 $96/yr drop -$110 | 2024+ $130/yr drop -$69.
 - The slot adds ~$16-39/yr with the same worst drop. Supports using DTS_DN3_SLOT as the index leg of a $1k mix once it proves itself on paper. (Mix ledgers already combine; no new bot.)
+
+## B125 (Dec 5 10:55 UTC): crash check (2000-2011 drop < $400, new period rule) of the robust index paper bots, using their own robust_rules.plan() on daily cash closes: ALL PASS
+- 2000-11 drops: US500_R_QMD4 -$247, US500_R_BAND -$259, US500_R_3DN -$350, USTEC_R_RSI2 -$272, US500_DN3_UP -$232, USTEC_DN3_UP -$279 (all < $400; all profitable in every period).
+- Known exception (B84): ACTIVE USTEC IBS (ibs_paper) had -$706 in 2000-02 at 0.05 lot -> fails the crash check; fine for paper, not for real money as a single $1k bot.
