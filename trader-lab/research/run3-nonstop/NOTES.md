@@ -283,3 +283,6 @@ Close to DN3 in spirit but weaker and fails the crash check. Nothing on paper.
 - US500 0.14: 2012-23 $42/yr t2.43 rnd 93.7% (under 95%), 2024+ $63/yr rnd 99.5%.
 - B136b frozen follow-up (pre-registered): DJI 2012-23 rnd 94% ok; RUT 2012-23 rnd 74% FAIL. Neighbours on USTEC: all-9-down without the US500 condition rnd 96% ok;
   8-of-9 down rnd 84% FAIL (and 2000-11 drop $459). 2 of 4 robustness checks fail -> the exact setting looks partly lucky. Not put on paper.
+
+## B137 (Dec 5 17:10 UTC): crypto breadth washout (>= 90% of 35 coins down on the UTC day + BTC down 2 of 3 -> buy BTC/ETH, exit first up close, max 5): FAIL
+BTC 2018-23 $259/yr t2.16 rnd 94.6% but drop $431 at $1k; 2024+ $93/yr rnd 46%. ETH 2018-23 rnd 81%, 2024+ -$44/yr. Faded since 2024. Nothing on paper.
