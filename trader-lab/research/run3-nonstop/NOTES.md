@@ -201,3 +201,7 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 
 ## B117 (Dec 5 07:50 UTC): short US500 after 3 / 5 up closes (mirror of DN3): FAIL
 - UP3: 1990-2011 $13/yr t1.37; 2012-23 -$4/yr; 2024+ -$29/yr. UP5 similar. Up-streaks do not reverse; only down-streaks do (the long-only DN3 stays).
+
+## B118 (Dec 5 08:15 UTC): BTC_WKND_BAND with a resting limit buy at the band (fills intra-hour) instead of buying the hourly close: FAIL (keep close entry)
+- BTC limit: 2017-23 n263 win 65% +27 bp t1.95 rnd 93% $66/yr drop -$111; 2024+ n100 +32 bp t2.33 rnd 97% $65/yr drop -$49.
+- Base close entry: +48 bp t3.04 $52/yr drop -$45 / +43 bp $43/yr. Limit gives twice the trades at half the edge, more drop, misses the random check before 2024. Alts: mixed, same pattern.
