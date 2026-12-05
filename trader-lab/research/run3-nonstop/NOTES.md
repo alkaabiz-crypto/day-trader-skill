@@ -169,3 +169,6 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 
 ## B108 (Dec 5 04:15 UTC): BTC_WKND_BAND split by the prior US500 week (down week vs up week): FAIL
 - BTC after a down stock week +60/+42 bp, after an up week +42/+43 bp (2017-23 / 2024+); random-subset 30-71%. ETH flips sides. Stock-market mood does not help. Keep unfiltered.
+
+## B109 (Dec 5 04:40 UTC): "Sell in May" season split of US500_DN3_UP: FAIL (no season filter)
+- US500 Nov-Apr vs May-Oct: 1990-2011 36 vs 35 bp; 2012-23 55 vs 8 bp (t 2.3); 2024+ 68 vs 62 bp. Only one era differs; DJI/NDX no difference; RUT flips in 2024+. Summer trades still pay. Keep trading all year.
