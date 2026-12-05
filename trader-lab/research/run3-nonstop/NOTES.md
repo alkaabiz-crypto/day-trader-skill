@@ -261,3 +261,7 @@ Crypto ratios trend after 2-sd moves instead of reverting. (Also two-legged with
 ## B131 (Dec 5 14:05 UTC): crypto hour-of-day long (best BTC hour picked on 2018-21 = 21:00 UTC, held 1 hour): FAIL
 In-sample 2018-21 +4.4 bp/trade after cost (t1.9). Frozen: BTC 2022-23 -5.3 bp (t-2.2, drop $436 at $1k), 2024+ +0.6 bp (t0.4); ETH 2022-23 -8.9 bp; 16 other coins pooled negative after cost.
 Hour-of-day effects in crypto do not hold out of sample. Nothing on paper.
+
+## B132 (Dec 5 14:35 UTC): "first dip after a new 52-week high" (down close within 5 sessions of a 52-week closing high, exit first up close): FAIL
+US500 2012-23 -$1/yr (rnd 2%), 2024+ $21/yr rnd 10%; USTEC $37/$30 per yr rnd 25-28%; DJI/RUT rnd 13-69%. Win rates ~70% but WORSE than random entries with the same exit:
+shallow dips near highs bounce less than ordinary days. Dip-buys need a real dip (3 down closes etc.). Nothing on paper.
