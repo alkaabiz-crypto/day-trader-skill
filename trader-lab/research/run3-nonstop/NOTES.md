@@ -141,3 +141,10 @@ Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/yea
 ## B102 (Dec 4 23:30 UTC): earnings-season index drift: FAIL
 - US500 daily return in peak earnings weeks (trading days 8-30 after quarter-end) vs other days: +4 to +5 bp/day better in every era but t 0.67-1.26; DJI/RUT/NDX same (t 0.3-1.6). Too weak to trade.
 - US500_DN3_UP split by season: better in season on US500 (52/42 bp vs 26/26) but the other way on NDX and DJI since 2012. No filter added; keep DN3 as is.
+
+## Dec 5 01:50 UTC: paper-bot checks
+- BTC_WKND_RSI2 (Active, Set C) took 2 paper trades Sat Dec 5 00:00/01:00 UTC, both take profit +$3.93 (worst -$3.54). Fills come from 5-min Binance bars, so same-hour entry/exit is handled in order. OK.
+## B103 (Dec 5 01:55 UTC): US500_DN3_UP filled at 16:10 NY (paper/EA time) instead of the 16:00 close, SPY 5-min 2016-2026
+- Data/DST check passed: 09:30 open-bar spike (9-12 bp vs 4-6 bp before) in summer, winter and the US/EU mismatch weeks.
+- 16:00 close: 2016-23 n94 win 78% +34.7 bp t2.47; 2024+ n41 win 80% +60.5 bp t2.76.
+- 16:10 fill:  2016-23 win 73% +30.7 bp t2.17; 2024+ win 76% +57.3 bp t2.68. Costs ~4 bp/trade (~$0.35 at 0.14 lot). Rule still holds at the real fill time. No change.
