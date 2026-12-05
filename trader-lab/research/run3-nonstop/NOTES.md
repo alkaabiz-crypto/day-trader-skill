@@ -301,3 +301,6 @@ which also weakens the B136 sector-breadth near miss (keep it off paper). Nothin
 ## B141 (Dec 5 19:25 UTC): index limit dip-buy (after a down close, limit 0.5 ATR below it next day, must trade through; exit first up close): FAIL
 US500 2012-23 $5/yr rnd 1%; USTEC $70/yr rnd 29%; DJI/RUT negative 2012-23. Intraday limit fills catch falling knives: worse than buying a random price on random days.
 Same lesson as B118 (BTC): buy the close after the signal, not a resting limit. Nothing on paper.
+
+## B142 (Dec 5 19:55 UTC): gold/silver ratio reversion, single long leg (buy silver when the ratio is 2 sd high, buy gold when 2 sd low): FAIL
+Silver leg 2012-23 -$42/yr rnd 14% drop $603; gold leg 2012-23 $21/yr rnd 90%, 2024+ rnd 69%. Like crypto ratios (B130), the metal ratio does not snap back reliably. Nothing on paper.
