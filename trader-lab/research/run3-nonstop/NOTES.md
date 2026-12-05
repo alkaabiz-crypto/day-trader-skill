@@ -1,0 +1,182 @@
+# Run 3: nonstop research (Hazza Dec 3 22:44 UTC "keep running recommended things to do never stop")
+Gates: pre-2024 t>=2, 2024+ t>=1 net>0, random >= 95%, frozen unseen markets/years, Exness costs/min lots, worst drop < $300 (coordinator allows < $400 on $1k), no overfitting.
+
+## Data check (Dec 3 22:50 UTC): PASS
+- BTC Binance vs Yahoo closes median diff 0.087% (3,363 days). NDX vs QQQ same-day corr 0.980, lag corr -0.06 (dates aligned); in US/EU DST mismatch weeks corr 0.990 (748 days) -> no date shift.
+
+## B77: crypto daily cross-sectional reversal (buy yesterday's worst of 11 Exness coins, hold 1 day): FAIL
+- Worse than a random coin (2024+ rnd 4%); unseen 25 coins also fail. Losers keep losing.
+## B78 (mirror, disclosed): buy yesterday's best coin: FAIL
+- 2017-23 t1.58, unseen t1.69-2.23 but win 45%, $1k drops -$1,200 to -$3,600. Not his style either.
+## B79: big gap-up continuation in large US stocks (2 ATR gap, close in top half, hold 1 day): FAIL
+- Frozen 27 stocks 2012-23 t-0.89, 2024+ t-1.80.
+
+## B80 (Dec 4 00:30 UTC): improve Set C leg 1 US500_DN3_UP (pre-listed variants), ^GSPC daily, US500 0.14 lot at 6,850, Exness cost
+| variant | 1990-2011 | 2012-23 | 2024+ |
+| BASE (buy close, first up close, max 10) | 74% win $48/yr drop -$232 rnd 99% | 75% $35/yr -$153 rnd 93% | 78% $87/yr -$69 rnd 100% |
+| ENTRY_OPEN (buy next open) | 75% $48 -$231 | 70% $27 -$163 rnd 84% | 73% $63 -$68 |
+| EXIT_PROFIT (first close above entry) | 90% $40 -$297 rnd 88% | 92% $44 -$181 rnd 86% | 95% $95 -$83 |
+| EXIT_UP_OR_5 | same as base | | |
+| DN2 | 68% $47 -$246 rnd 83% | 74% $56 rnd 80% | 73% $92 rnd 88% |
+| DN4 | 78% $26 -$197 | 85% $23 -$107 | 88% $63 -$60 (frozen weaker: NDX 2024+ t-0.1, ETFs 2012-23 t0.5) |
+- Verdict: keep BASE unchanged. Entry timing matters: buying at the next open instead of the close costs ~25% of profit since 2012 and fails random -> Vembit/any bot must buy near the 16:00 NY close.
+- EXIT_PROFIT gives 90-95% wins at similar $/yr but fails random (86-88%) - same story as B69. Not adopted.
+- Markets: DN3_UP on NDX holds (t 4.1/2.9/3.0) but USTEC 0.05 lot drop -$339 (1990-2011) / -$300 (2012-23): over $300, inside the $400 allowance; $65-117/yr. DJI weaker (2024+ t1.2), RUT fails pre-2012. Candidate only, not added (would stack on the US500 leg's drops).
+
+## B81 (Dec 4 01:00 UTC): Set C leg 2 BTC_WKND_RSI2 as ONE order (simple-bot version), hourly Binance, pre-listed variants
+- One order at the signal close (E0): 2017-23 win 79% t1.73 rnd 90%, 2024+ win 75% t1.20, $30-54/yr, drop -$85/-$102 -> weaker than the paper DCA version ($79-159/yr); fails t>=2.
+- One bar late (E1, next hourly close): profit falls ~30-40%, rnd 80/92%. NOTP (no take-profit): slightly better $ (t1.58/1.47) but win 71%.
+- Weekdays: no edge (t -1.3 to 0.25) -> weekend effect confirmed again. Other coins 2024+: all negative (ETH, SOL, XRP, BNB, ADA, LTC) -> BTC only.
+- Verdict: no improvement. For Vembit: keep the full paper rules (up to 3 orders, TP 0.1 ATR, stop 1 ATR) and enter right at the hourly close; a late or one-order copy loses most of the edge.
+
+## B82 (Dec 4 02:00 UTC): DN3_UP (Set C leg 1 rule) on 16 non-US indices: 0/16 pass
+- Works 1990-2011 on some European indices (FTSE t3.5, CAC t2.6, IBEX t2.4, AEX t2.3) but dead 2012-23 everywhere (t -1.8 to 1.8). GER40 drops -$820 to -$878 at 0.1 lot.
+- Like IBS, the 3-down effect is US-only. Don't run it on GER40/UK100/JP225.
+
+## B83 (Dec 4 04:10 UTC): portfolio check of the live set + Set C leg 1 (closed P&L, min lots, today's prices; intra-trade dips not counted)
+- Singles 2017+: USTEC IBS $297/yr drop -$148; US500 DN3 $62/yr -$84; BTC Williams $307 -$280; NR4 $208 -$131; weekly Williams $184 -$210.
+- Best low-risk mix: IBS + DN3 + NR4: $566/yr 2017+ (2024+ $404/yr), drop -$150, worst year +$299. All five together: $1,057/yr, drop -$282.
+- BUT crash eras (no BTC data): USTEC IBS 1990s drop -$737, 2000-02 -$598 at today's prices; US500 DN3 only -$48 / -$43 (closed P&L; -$232 with intra-trade lows, B80).
+- So US500 DN3 is the safest leg; USTEC IBS carries Nasdaq-crash risk beyond the $300-400 limit. No new rule; information for the real-money choice.
+
+## B84 (Dec 4 06:00 UTC): crash-risk swap, worst point inside trades counted, today's prices
+| era | USTEC IBS 0.05 | US500 IBS 0.14 | US500 DN3 0.14 |
+| 1990-99 | $30/yr drop -$767 | $32 -$130 | $33 -$88 |
+| 2000-02 | $5 -$706 | -$11 -$216 | $89 -$92 |
+| 2003-06 | $164 -$127 | $103 -$52 | $41 -$32 |
+| 2007-09 | $328 -$230 | $230 -$236 | $74 -$232 |
+| 2010-19 | $141 -$297 | $45 -$145 | $20 -$103 |
+| 2020-23 | $380 -$180 | $214 -$102 | $73 -$110 |
+| 2024+ | $232 -$177 | $92 -$117 | $87 -$69 |
+- US500 IBS (already on paper, us500_ibs_paper.py) keeps every era's drop under $240 at 0.14 lot; USTEC IBS breaks $700 in 1990s/2000-02. For real money prefer US500 IBS / US500 DN3 over USTEC IBS. Not a new rule.
+
+## B85 (Dec 4 08:05 UTC): one US500 bot taking IBS<0.2 OR 3-down, first up close exit: FAIL
+- More trades and $88-142/yr 2003-2026 (drop -$117 to -$236), but 1990-99 rnd 56%, 2000-02 rnd 50% ($-2/yr), 2024+ rnd 93%.
+- ETFs pooled 2012-23 t0.4. Worse than DN3 alone on unseen years -> keep the two rules separate (DN3 alone beats random in every era).
+
+## B86 (Dec 4 10:10 UTC): US500 DN3 + take-profit limit at entry + 0.25 ATR: FAIL
+- Win rises to 83-89% but $/yr halves (1990s $2/yr t0.5, 2000-11 $17 t1.8, 2012-23 $22, 2024+ $44 vs base $33/$60/$35/$87). Frozen weaker (ETFs 2012-23 t-0.3).
+- The small TP cuts the winners that pay for the losers. Keep the base exit (first up close).
+
+## B87 (Dec 4 12:10 UTC): calm-market guard (20-day vol < 25%) on USTEC/US500 IBS: FAIL
+- NDX 1990s still -$646 drop with the guard (-$767 without), profits cut ~40% since 2003. US500 guard: drops similar, profit lower.
+- Side finding: IBS (no guard) loses to random entries in 1990-99 (NDX rnd 7%, SPX 45%) and 2000-02 (50%/38%): IBS is a post-2003 effect; DN3 beat random in every era (B80/B86). Another reason to prefer US500 DN3 as the core index leg.
+
+## Improvement (Dec 4 13:40 UTC, Hazza "keep doing smart ideas and improve everything")
+- ibs_paper/trend_paper.py: the CALM book decided "NY session finished" with a fixed 21:00 UTC (winter only). Now uses the New York clock (16:00 NY), right in summer and winter. Checked on 5 sample times (summer/winter, before/after close, after UTC midnight). Backup of the old file in the scratchpad.
+
+## B88 (Dec 4 13:45 UTC): weekly 3-down on US500: FAIL
+- 1990-2002 t0.6 rnd 47%, 2024+ win 40% (n5); frozen ETFs t -0.1 to 1.7. Only 2012-23 works. The 3-down effect is a daily one.
+
+## Check (Dec 4 17:15 UTC): mix_paper index books (incl. Set C US500_DN3_UP) convert Yahoo timestamps with America/New_York zoneinfo -> DST-correct; no change needed.
+## B89 (Dec 4 17:15 UTC): DN3_UP on gold, silver, oil, FX and bond ETFs: 0/12 pass
+- Gold (GC=F) t0.2/0.3/1.1, XAU 1 oz drops -$423 to -$879. Bonds TLT works pre-2024 (t2.6/2.3) but 2024+ t-0.2. Equity-only effect.
+
+## Dec 4 17:30 UTC: Hazza away, full permission to find ideas/skills on GitHub. Read (not run) tradermonty/claude-trading-skills (public) for ideas; all tests are my own code.
+## B90: Stockbee momentum burst (4% up day on rising volume, close near high, no prior run-up; hold 3 days, stop = signal-day low), 54 stocks: FAIL
+- Discovery stocks t0.5/1.1/0.6; frozen 2012-23 t2.25 but 1990-2011 t0.4 and 2024+ t1.1 rnd 93%; win ~49%, $1k/trade drops -$500 to -$2,300.
+## B91: exhaustion / undercut-reclaim hammer (undercut 5-day low, reclaim, long lower wick, after a 3% pullback; first up close exit): FAIL
+- SPX 2012-23 90% win t4.7 but only 20 trades, 1990-2011 t0.3 rnd 44%, 0 trades 2024+. ETFs t-0.4/0.3/1.0. Stocks 2012+ t2.0/2.9 but 1990-2011 rnd 6%.
+
+## B92 (Dec 4 17:50 UTC): COT contrarian (leveraged funds crowded short = 10th pct of 3 years -> buy), CFTC TFF data (publicreporting.cftc.gov, saved in data_cot/): FAIL
+- Timing check: COT is as of Tuesday, released Friday 15:30 ET; I act at the close of the first session >= report date + 6 days (Monday) -> no look-ahead even on holiday-delayed releases.
+- US500 2009-15 win 83% t3.0 rnd 90%; 2016-23 t1.6 rnd 63%; 2024+ t0.0. NDX/DJI/BTC similar: no era-stable edge, 2024+ dead everywhere. Crowded-long side: nothing.
+
+## Check (Dec 4 19:40 UTC): paper_bots ledgers looked missing in `ls` on the network mount but exist (test -f + read): US500_DN3_UP updated 13:34 NY, 0 trades, ACTIVE. Mount listings can lag; read files directly.
+## B93 (Dec 4 19:45 UTC): BTC_WKND_BAND exit variants (pre-registered): MEAN exit = SHADOW paper
+| exit | 2017-23 | 2024+ |
+| BASE 12 h (paper) | win 65% t3.04 rnd 100% $52/yr drop -$45 | win 71% t1.90 rnd 97% $43/yr drop -$43 |
+| MEAN (first close >= SMA20, max 12 h) | win 68% t2.93 rnd 100% $39/yr drop -$37 | win 79% t1.83 rnd 100% $33/yr drop -$31 |
+| MID (first close in profit) | win 89% t2.33 | win 86% t0.66 rnd 77% -> fail |
+- MEAN frozen on 8 other coins: 2024+ all positive (t0.6-2.5), rnd 92-100%; pre-2024 XRP/DOGE ~0. Passes the gates, but it is a variant of the active bot, not a new edge (same entries), and makes ~25% less.
+- -> SHADOW paper BTC_WKND_BAND_MEAN (paper_bots/crypto_wkband.py exit="mean", run_all.py crypto group). Checked on Sep 2026: same entries, mean exit after 4 h on one trade (+$3.98 vs +$3.17).
+
+## B94 (Dec 4 20:20 UTC): weekday mirror of the band dip (placebo for B93): FAIL as expected
+- BTC weekdays 12 h exit: 2017-23 t0.05 rnd 13%, 2024+ t-1.10; MEAN exit t0.97 / -0.72. ETH and 8 coins mostly ~0. The weekend effect is real (weekdays have none).
+
+## Dec 4 21:15 UTC: repo's own daily lab (trader-lab/daily.py fetch + backtest, 177 variants, 40 symbols, IS to 2014, OOS to 2021, HOLDOUT after): log daily_lab_dec4.log
+- Data: daily.py maps Yahoo timestamps with the symbol's gmtoffset; daily bars are stamped at the session open, so the date never crosses midnight in summer or winter -> dates OK (DST cannot shift a daily date).
+- Only s_r3 (Connors R3) passes (holdout t2.65, placebo p 0.000); still passes at 10 bp. On SPY/QQQ/DIA/IWM alone it fails (OOS t0.46, holdout t0.44).
+## B95: frozen re-test of R3 on names the lab never used: FAIL
+- 38 unseen large stocks: 1996-2011 t10.2, 2012-23 t2.77 rnd 100%, 2024+ t1.64 rnd 90%; $1k/day pooled drop -$406/-$672/-$518 (> $400). Survivor bias (today's big names).
+- 33 unseen ETFs: 2012-23 t0.08 rnd 8% -> fails. Not added.
+
+## Dec 4 21:30 UTC: repo's hourly lab (trader-lab/hourly.py, 732 sessions 2023-12 to 2026-12, 49 symbols, 54 variants): 0 passers
+- Best: gap/first-hour extend (holdout t1.99 but OOS t-1.74), first-hour momentum (post t0.14). Time-of-day, lunch, ORB60, 80-20, stretch: all negative. Log hourly_lab_dec4.log.
+
+## Dec 4 21:45 UTC: repo's 5-minute lab (trader-lab/lab.py, 68 sessions Aug-Dec 2026, 40 symbols, 5 bp): 0 survivors
+- ORB5, noise band, gap, intraday momentum, lunch, EOD reversal: none positive in-sample and out-of-sample. Only 68 sessions -> weak evidence either way. Log lab5min_dec4.log.
+
+## B96 (Dec 4 21:55 UTC): DN3 overnight only (buy close, sell next open): FAIL
+- US500 2012-23 t1.57 rnd 86%, $9/yr; NDX 2012-23 t0.99; ETFs 2012-23 t-1.9. 2024+ strong (t~3) but one era. Keep the first-up-close exit.
+
+## Fix (Dec 4 21:55 UTC): signals.py USTEC IBS now follows the paper ledger
+- Dec 4: Yahoo daily-chart QQQ IBS 0.20 (< 0.2 -> signal said HOLD/buy) vs ledger (5-min bars at 16:10 NY) 0.21 (no buy). signals.py now reads ibs_paper/ledger.csv for the same session and uses its IBS and position. Re-run: "none today", matching the ledger. Backup in scratchpad (signals.bak).
+
+## Dec 4 22:10 UTC: repo's trend lab (trader-lab/trend.py, 17 ETFs 1998+): 0 passers (no strategy beats equal-weight in every period). daily.py freeze: added s_d7 and s_donch (fill=open) as near misses for the lab's forward test (results/frozen.json).
+
+## B97 (Dec 4 22:20 UTC): robustness of ACTIVE BTC_WKND_BAND on 2h / 4h bars (same 12 h hold)
+- All 12 cells have positive mean return (BTC 2h/4h +24 to +105bp), but few trades: BTC 2h 2017-23 t0.75 rnd 70%, 4h t0.48. ETH 2h strong (t2.18/4.27).
+- Read: the effect is not a 1-hour-bar fluke (same sign everywhere), but the 1h version is the one with enough trades to trust. No change.
+
+## B98 (Dec 4 22:40 UTC): month-end pension rebalancing on US500 (new to this repo): FAIL (near miss, consistent but too weak)
+- Rule: at the close of the 4th-last trading day, US500 MTD return minus long-bond fund MTD return; trade against the winner (long if bonds won, short if stocks won) to month-end close.
+- SIGN version (VUSTX bonds): 1990-2011 t1.02 rnd 87% $13/yr; 2012-23 t1.93 rnd 98% $27/yr; 2024+ t1.67 rnd 93% $35/yr; drop -$266. 2nd source TLT: same picture (2024+ rnd 86%).
+- Frozen ^DJI/^RUT mostly positive (DJI t1.2-3.1), ^NDX weaker. z>1 versions too few trades (t<1 in 2012-23).
+- Positive in every era but random-check misses 95% in 2024+ and money is tiny ($13-35/yr at min lot). Not added.
+
+## B99 (Dec 4 22:50 UTC): big bond-rally day -> buy US500 (rates lead-lag): FAIL (dead since 2024)
+- Signal: long-bond fund (VUSTX to 2002, TLT after) daily return > 1.5 sd of prior 60 days; buy US500 at close.
+- BU_UP (exit first up close, max 5): 1990-2011 win 71% t2.56 rnd 99% $33/yr; 2012-23 win 73% t2.53 rnd 98% $35/yr; 2024+ win 67% t0.26 rnd 36% $4/yr. Frozen NDX/DJI positive to 2023.
+- Worked for 34 years, then stopped when stocks and bonds started moving together (2022+). Fails the 2024+ gate. Bond-selloff shorts/longs: nothing.
+
+## B100 (Dec 4 23:00 UTC): weekly short-term reversal across 54 large US stocks (buy the 3/5 worst weekly losers above their 200-day average): FAIL (decayed)
+- K5: 1996-2011 t3.98 rnd 100% $239/yr; 2012-23 t2.07 rnd 78% $121/yr drop -$415; 2024+ t0.37 rnd 17%. K3 and "only in down weeks" same story.
+- Classic reversal effect was strong before 2012 and no longer beats random picks of the same stocks. Not added.
+
+## B101 (Dec 4 23:10 UTC): lunar cycle (days around new moon vs other days): FAIL
+- US500 new-moon days: 1990-2011 +5.4 bp/day vs other days (t 1.41); 2012-23 t 0.36; 2024+ t -0.38. DJI/RUT/NDX same fade-out. BTC/ETH: new moon worse since 2024 (t -2.2/-1.7). No effect.
+- Also checked: CBOE put/call history (2006-2019 only) cannot meet the 2024+ gate; AAII sentiment download blocked by the site (not retried).
+
+## B102 (Dec 4 23:30 UTC): earnings-season index drift: FAIL
+- US500 daily return in peak earnings weeks (trading days 8-30 after quarter-end) vs other days: +4 to +5 bp/day better in every era but t 0.67-1.26; DJI/RUT/NDX same (t 0.3-1.6). Too weak to trade.
+- US500_DN3_UP split by season: better in season on US500 (52/42 bp vs 26/26) but the other way on NDX and DJI since 2012. No filter added; keep DN3 as is.
+
+## Dec 5 01:50 UTC: paper-bot checks
+- BTC_WKND_RSI2 (Active, Set C) took 2 paper trades Sat Dec 5 00:00/01:00 UTC, both take profit +$3.93 (worst -$3.54). Fills come from 5-min Binance bars, so same-hour entry/exit is handled in order. OK.
+## B103 (Dec 5 01:55 UTC): US500_DN3_UP filled at 16:10 NY (paper/EA time) instead of the 16:00 close, SPY 5-min 2016-2026
+- Data/DST check passed: 09:30 open-bar spike (9-12 bp vs 4-6 bp before) in summer, winter and the US/EU mismatch weeks.
+- 16:00 close: 2016-23 n94 win 78% +34.7 bp t2.47; 2024+ n41 win 80% +60.5 bp t2.76.
+- 16:10 fill:  2016-23 win 73% +30.7 bp t2.17; 2024+ win 76% +57.3 bp t2.68. Costs ~4 bp/trade (~$0.35 at 0.14 lot). Rule still holds at the real fill time. No change.
+
+## B104 (Dec 5 02:25 UTC): ACTIVE BTC_WKND_BAND fill-timing stress (hourly Binance, base 12 h exit)
+- On time:      2017-23 win 65% +48 bp t3.04 $52/yr drop -$45 | 2024+ win 71% +43 bp t1.90 $43/yr
+- 1 h late:     2017-23 win 58% +30 bp t1.89 | 2024+ +35 bp;  2 h late: 2017-23 +17 bp t1.12 | 2024+ +40 bp
+- +5 / +10 bp extra slippage: +43 / +38 bp (2017-23), still t>2.4.
+- Read: the bot must buy right at the signal hour's close (EA/paper do: they act at the new bar). A late fill loses about 40% of the edge. Extra spread hurts much less. No change.
+
+## B105 (Dec 5 02:55 UTC): MONTHEND_FIX (Set C leg 3) window check, Yahoo 1h FX Mar 2024 - Nov 2026 (London clock via zoneinfo, so UK summer/winter time handled)
+- 14 signal month-ends (S&P month move > +/-3%). 7-pair basket, mean per event, before costs:
+  13-14 +3.1 bp (t1.3) | 14-15 -0.9 bp | 15-16 (the paper window) +13.0 bp t3.63, 13 of 14 won | 16-17 -2.5 bp | 14-16 +12.1 bp
+- The move sits exactly in the hour before the 16:00 London fix and is gone after it. Paper timing (enter 15:00, exit 16:00 London) is right. No change.
+
+## B106 (Dec 5 03:30 UTC): volume filter on BTC_WKND_BAND (signal-hour volume vs prior 7-day hourly mean; Binance 1h klines from data.binance.vision): FAIL
+- BTC high volume (>2x): 2017-23 n28 +33 bp t0.65 (worse than all trades, +48 bp t3.04); 2024+ n7 only. Low volume (<1x): 2017-23 +1 bp. ETH: no help either.
+- The middle volume bucket holds most of the profit, but that was not pre-registered, so it is not used. Keep the bot unfiltered.
+
+## B107 (Dec 5 03:45 UTC): taker-sell imbalance filter on BTC_WKND_BAND (Binance 1h taker-buy share): FAIL
+- Seller flush (taker-buy share < 0.45): BTC 2017-23 +49 bp (same as all trades), 2024+ +39 bp, random-subset check 55%/40%. Buy-back (>= 0.5) weaker. ETH no help. Order flow adds nothing, as in earlier runs. Keep the bot unfiltered.
+
+## B108 (Dec 5 04:15 UTC): BTC_WKND_BAND split by the prior US500 week (down week vs up week): FAIL
+- BTC after a down stock week +60/+42 bp, after an up week +42/+43 bp (2017-23 / 2024+); random-subset 30-71%. ETH flips sides. Stock-market mood does not help. Keep unfiltered.
+
+## B109 (Dec 5 04:40 UTC): "Sell in May" season split of US500_DN3_UP: FAIL (no season filter)
+- US500 Nov-Apr vs May-Oct: 1990-2011 36 vs 35 bp; 2012-23 55 vs 8 bp (t 2.3); 2024+ 68 vs 62 bp. Only one era differs; DJI/NDX no difference; RUT flips in 2024+. Summer trades still pay. Keep trading all year.
+
+## B110 (Dec 5 05:10 UTC): weekend band mirrors (short spikes in a downtrend, short any spike, buy dips in a downtrend): FAIL
+- Short spike below SMA200: 2017-23 positive on all 9 coins (BTC +36 bp, rnd 100%) but 2024+ negative on 6 of 9 (BTC -21 bp). Short any spike and downtrend dip-buys: ~0 or negative.
+- Only the original (long dip in an uptrend) works in both eras. No change.
+
+## B111 (Dec 5 05:35 UTC): mechanism test, weekend band dip on US market holidays (weekdays, no S&P session), 9 coins pooled: inconclusive, nothing to trade
+- Holidays: 2017-23 n93 -68 bp; 2024+ n45 +102 bp (too few, flips sign). Normal weekdays: +3 / -14 bp. Weekends: +40 bp t3.8 / +53 bp t4.5.
+- The weekend effect is real and strong on the pooled coins in both eras; holidays do not copy it, so it is not simply "US stocks closed". Nothing new to trade.

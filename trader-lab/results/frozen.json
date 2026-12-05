@@ -108,5 +108,29 @@
   "passed": true,
   "post_t_at_freeze": 4.02,
   "rule": "s_r3"
+ },
+ {
+  "frozen": "2026-12-04",
+  "params": {
+   "exit": "high7",
+   "fill": "open",
+   "max_days": 30
+  },
+  "passed": false,
+  "post_t_at_freeze": 3.09,
+  "rule": "s_d7"
+ },
+ {
+  "frozen": "2026-12-04",
+  "params": {
+   "exit": "donch",
+   "fill": "open",
+   "max_days": 60,
+   "n": 55,
+   "x": 20
+  },
+  "passed": false,
+  "post_t_at_freeze": 2.79,
+  "rule": "s_donch"
  }
 ]
