@@ -409,3 +409,6 @@ Frozen US500 leg 2012-23 +$7/yr rnd 99.5% but 2024+ -$8 rnd 10%. The 2012-23 "co
 
 ## B167 (Dec 6 14:25 UTC) Lunch-break reversal (morning move >= 0.8% -> fade it in the afternoon session): FAIL
 v2 1-min, dataguard pass, 2 bp, $1,000 notional. JP225 2012-23 n415 -$6/yr t-0.51 rnd 55%; 2024+ n177 $24/yr rnd 94%. Frozen HK50 2012-23 n561 -$3/yr; 2024+ -$27/yr. No lunch-break edge in Asian indices. Nothing on paper.
+
+## B168 (Dec 6 15:25 UTC) European open vs US500 overnight mispricing (|gap - SPX move| >= 0.4% -> fade 08:05-10:30 London): FAIL
+v2 1-min, dataguard pass. UK100 2012-23 n719 -$17/yr rnd 32%; 2024+ -$58/yr rnd 0.3%. Frozen CAC40 2012-23 -$27/yr; 2024+ -$34/yr. Opening mispricing does not revert in the first 2.5 h (if anything it extends). Nothing on paper.
