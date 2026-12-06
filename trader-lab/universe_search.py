@@ -613,8 +613,53 @@ def g_goldoil(A):
         yield "goldoil", {"z": zz}, np.where(z >= zz, 1.0, np.where(z <= -zz, -1.0, 0.0))
 
 
+# ---------------------------------------------------------------- families added 2026-12-06 (pre-registered)
+# utilities  Bilello & Gayed (2014), "An Intermarket Approach to Beta Rotation: The Strategy, Signal and Power
+#            of Utilities" (SSRN 2417974, 2014 Dow Award): utilities beating the market warns of volatility.
+#            Long the asset when XLU/SPY is BELOW its 20-200 day average; plus their own form, XLU/SPY below
+#            its value k = 5 / 20 / 60 days ago (k = 20 is the paper's 4-week relative strength).
+# copper     copper/gold ratio (HG=F / GC=F) as a growth signal (Fang, Su & Yin 2021 on gold price ratios;
+#            NAJEF 2024, "Copper-to-gold ratio as a leading indicator for the 10-Year Treasury yield"):
+#            long when it is above its 20-200 day average.
+# crack      (oil target) gasoline crack, RB=F / CL=F (Verleger hypothesis; Murat & Tokat 2009, Energy
+#            Economics; Baumeister, Kilian & Zhou 2018 found it weak out of sample): long when above average.
+# ovx        (oil target) CBOE crude oil volatility ^OVX (Chevallier & Sevi 2014, "A fear index to predict
+#            oil futures returns"): long when OVX is below its 20-200 day average.
+# Grids fixed here, before any run; judged after 2014 with the same Reality Check / SPA as every rule.
+
+def ratio_momentum(name, x, sign, ks=(5, 20, 60)):
+    """Long (sign +1) when x is above its value k days ago, short when below (sign -1 flips it)."""
+    x = np.asarray(x, float)
+    for k in ks:
+        prev = np.roll(x, k)
+        prev[:k] = np.nan
+        ok = ~np.isnan(x) & ~np.isnan(prev)
+        up = ok & (x > prev)
+        dn = ok & (x < prev)
+        lng, sht = (up, dn) if sign > 0 else (dn, up)
+        yield name, {"k": k}, np.where(lng, 1.0, np.where(sht, -1.0, 0.0))
+
+
+def g_utilities(A):
+    r = ext_close("XLU", A["d"]) / ext_close("SPY", A["d"])
+    yield from ratio_signals("utilities", r, -1)
+    yield from ratio_momentum("utilities_rs", r, -1)
+
+
+def g_copper(A):
+    yield from ratio_signals("copper", ext_close("HG=F", A["d"]) / ext_close("GC=F", A["d"]), +1)
+
+
+def g_crack(A):
+    yield from ratio_signals("crack", ext_close("RB=F", A["d"]) / ext_close("CL=F", A["d"]), +1)
+
+
+def g_ovx(A):
+    yield from ratio_signals("ovx", ext_close("^OVX", A["d"]), -1)
+
+
 GENERATORS = [g_ma, g_sr, g_cb, g_filter, g_obv, g_osc, g_entry_exit, g_kama, g_credit, g_dollar,
-              g_lunar, g_xle, g_goldoil]
+              g_lunar, g_xle, g_goldoil, g_utilities, g_copper, g_crack, g_ovx]
 
 
 # ---------------------------------------------------------------- execution

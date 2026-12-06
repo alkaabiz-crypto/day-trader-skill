@@ -46,5 +46,20 @@ class Lunar(unittest.TestCase):
         self.assertTrue({"g_lunar", "g_xle", "g_goldoil"} <= names)
 
 
+class Dec06(unittest.TestCase):
+    def test_ratio_momentum(self):
+        x = np.array([1.0, 2.0, 3.0, 2.0, 1.0, np.nan, 5.0])
+        _, p, sig = next(us.ratio_momentum("t", x, +1, ks=(2,)))
+        self.assertEqual(p, {"k": 2})
+        self.assertEqual(sig.tolist(), [0.0, 0.0, 1.0, 0.0, -1.0, 0.0, 1.0])
+        _, _, inv = next(us.ratio_momentum("t", x, -1, ks=(2,)))
+        self.assertEqual(inv[2], -1.0)
+        self.assertEqual(inv[4], 1.0)
+
+    def test_families_registered(self):
+        names = {g.__name__ for g in us.GENERATORS}
+        self.assertTrue({"g_utilities", "g_copper", "g_crack", "g_ovx"} <= names)
+
+
 if __name__ == "__main__":
     unittest.main()
