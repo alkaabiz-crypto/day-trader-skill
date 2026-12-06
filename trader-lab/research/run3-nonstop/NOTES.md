@@ -406,3 +406,6 @@ v2 1-min, dataguard pass. Silver leg 2012-23 n30 $23/yr t1.32 rnd 95.2% but 2024
 ## B166 (Dec 6 13:25 UTC) US500 vs USTEC late-day spread reversion (|NDX-SPX 09:35-15:30| >= 0.6%, trade 15:30-15:58): FAIL
 v2 1-min, dataguard pass, half days removed. USTEC leg 2012-23 n270 -$17/yr t-1.82 rnd 0.5% (spread keeps widening into the close, not reverting); 2024+ +$6 rnd 80%.
 Frozen US500 leg 2012-23 +$7/yr rnd 99.5% but 2024+ -$8 rnd 10%. The 2012-23 "continuation" flips in 2024+, and $ are tiny at min lots. Nothing on paper.
+
+## B167 (Dec 6 14:25 UTC) Lunch-break reversal (morning move >= 0.8% -> fade it in the afternoon session): FAIL
+v2 1-min, dataguard pass, 2 bp, $1,000 notional. JP225 2012-23 n415 -$6/yr t-0.51 rnd 55%; 2024+ n177 $24/yr rnd 94%. Frozen HK50 2012-23 n561 -$3/yr; 2024+ -$27/yr. No lunch-break edge in Asian indices. Nothing on paper.
