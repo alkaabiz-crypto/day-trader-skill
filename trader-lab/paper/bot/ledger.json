@@ -39093,9 +39093,14 @@
    "date": "2026-12-05",
    "opened_at": "2026-12-05 17:34Z",
    "start_ts": 1796490000,
-   "status": "open",
+   "status": "closed",
    "setup": "reclaimed the 20-hour average",
-   "id": "F-live-2026-12-05 17:34Z-ADA-USD"
+   "id": "F-live-2026-12-05 17:34Z-ADA-USD",
+   "entry": 0.12004,
+   "exit": 0.130479,
+   "how": "target",
+   "pnl_usd": 20.04,
+   "closed_at": "2026-12-06 16:43Z"
   },
   {
    "symbol": "LINK-USD",
@@ -39153,9 +39158,14 @@
    "date": "2026-12-05",
    "opened_at": "2026-12-05 22:34Z",
    "start_ts": 1796508000,
-   "status": "open",
+   "status": "closed",
    "setup": "reclaimed the 20-hour average",
-   "id": "F-live-2026-12-05 22:34Z-DOGE-USD"
+   "id": "F-live-2026-12-05 22:34Z-DOGE-USD",
+   "entry": 0.04487,
+   "exit": 0.049122,
+   "how": "target",
+   "pnl_usd": 19.57,
+   "closed_at": "2026-12-06 16:43Z"
   },
   {
    "symbol": "AVAX-USD",
@@ -39386,21 +39396,82 @@
    "status": "open",
    "setup": "20-hour closing-high breakout",
    "id": "F-live-2026-12-06 13:34Z-ETH-USD"
+  },
+  {
+   "symbol": "BCH-USD",
+   "side": "buy",
+   "entry_est": 178.24000549316406,
+   "stop": 172.6889294215611,
+   "target": 189.34215763637,
+   "risk_usd": 10.0,
+   "notional_usd": 321.09,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-06",
+   "opened_at": "2026-12-06 16:44Z",
+   "start_ts": 1796572800,
+   "status": "open",
+   "setup": "20-hour closing-high breakout, overbought (RSI over 70)",
+   "id": "F-live-2026-12-06 16:44Z-BCH-USD"
+  },
+  {
+   "symbol": "ADA-USD",
+   "side": "buy",
+   "entry_est": 0.1291700005531311,
+   "stop": 0.1260135697999171,
+   "target": 0.13548286205955914,
+   "risk_usd": 10.0,
+   "notional_usd": 409.23,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-06",
+   "opened_at": "2026-12-06 16:44Z",
+   "start_ts": 1796572800,
+   "status": "open",
+   "setup": "20-hour closing-high breakout",
+   "id": "F-live-2026-12-06 16:44Z-ADA-USD"
   }
  ],
  "last_fx": {
   "BTC-USD": [],
-  "ETH-USD": [],
-  "SOL-USD": [],
-  "XRP-USD": [],
+  "ETH-USD": [
+   "breakout_20d"
+  ],
+  "SOL-USD": [
+   "breakout_20d"
+  ],
+  "XRP-USD": [
+   "breakout_20d"
+  ],
   "BNB-USD": [],
-  "DOGE-USD": [],
-  "ADA-USD": [],
-  "AVAX-USD": [],
-  "LINK-USD": [],
-  "LTC-USD": [],
-  "DOT-USD": [],
-  "BCH-USD": [],
+  "DOGE-USD": [
+   "breakout_20d"
+  ],
+  "ADA-USD": [
+   "breakout_20d"
+  ],
+  "AVAX-USD": [
+   "breakout_20d"
+  ],
+  "LINK-USD": [
+   "breakout_20d"
+  ],
+  "LTC-USD": [
+   "breakout_20d"
+  ],
+  "DOT-USD": [
+   "breakout_20d"
+  ],
+  "BCH-USD": [
+   "breakout_20d",
+   "overbought"
+  ],
   "EURUSD=X": [],
   "GBPUSD=X": [],
   "USDJPY=X": [],
