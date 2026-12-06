@@ -39294,13 +39294,17 @@
   "SOL-USD": [],
   "XRP-USD": [],
   "BNB-USD": [],
-  "DOGE-USD": [],
+  "DOGE-USD": [
+   "breakout_20d"
+  ],
   "ADA-USD": [],
   "AVAX-USD": [],
   "LINK-USD": [],
   "LTC-USD": [],
   "DOT-USD": [],
-  "BCH-USD": [],
+  "BCH-USD": [
+   "breakout_20d"
+  ],
   "EURUSD=X": [],
   "GBPUSD=X": [],
   "USDJPY=X": [],
