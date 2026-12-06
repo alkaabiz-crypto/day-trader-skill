@@ -39439,7 +39439,9 @@
   }
  ],
  "last_fx": {
-  "BTC-USD": [],
+  "BTC-USD": [
+   "breakout_20d"
+  ],
   "ETH-USD": [
    "breakout_20d"
   ],
@@ -39449,7 +39451,9 @@
   "XRP-USD": [
    "breakout_20d"
   ],
-  "BNB-USD": [],
+  "BNB-USD": [
+   "breakout_20d"
+  ],
   "DOGE-USD": [
    "breakout_20d"
   ],
@@ -39468,10 +39472,7 @@
   "DOT-USD": [
    "breakout_20d"
   ],
-  "BCH-USD": [
-   "breakout_20d",
-   "overbought"
-  ],
+  "BCH-USD": [],
   "EURUSD=X": [],
   "GBPUSD=X": [],
   "USDJPY=X": [],
