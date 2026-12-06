@@ -439,3 +439,6 @@ Verdict: a real but thin post-2024 effect, eaten by alt-coin costs. Not on paper
 
 ## B175 (Dec 6 22:45 UTC) Month-end last-hour index buy (last trading day, final hour): FAIL
 v2 1-min, dataguard pass. US500 2012-23 n138 -$0.06/trade rnd 62% ($-1/yr); 2024+ n34 +$1.25 rnd 99.7% ($15/yr). Frozen UK+CAC 2012-23 -$0.30 rnd 11%; 2024+ -$0.42. No month-end last-hour flow edge before 2024. Nothing on paper.
+
+## B176 (Dec 6 23:45 UTC) Gold Asia-session reversion of the NY move (|08:20->16:50 NY| >= 1% -> fade 19:00 -> 02:00 NY): FAIL
+v2 1-min, dataguard pass. Gold 2012-23 n269 -$19/yr rnd 66%; 2024+ +$51 rnd 83%. Frozen silver 2012-23 -$119/yr rnd 3% (NY moves continue in Asia); 2024+ -$43. Nothing on paper.
