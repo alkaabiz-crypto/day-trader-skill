@@ -39118,9 +39118,14 @@
    "date": "2026-12-05",
    "opened_at": "2026-12-05 18:34Z",
    "start_ts": 1796493600,
-   "status": "open",
+   "status": "closed",
    "setup": "reclaimed the 20-hour average",
-   "id": "F-live-2026-12-05 18:34Z-LINK-USD"
+   "id": "F-live-2026-12-05 18:34Z-LINK-USD",
+   "entry": 7.367,
+   "exit": 7.556,
+   "how": "time",
+   "pnl_usd": 5.52,
+   "closed_at": "2026-12-06 18:34Z"
   },
   {
    "symbol": "DOT-USD",
@@ -39138,9 +39143,14 @@
    "date": "2026-12-05",
    "opened_at": "2026-12-05 18:34Z",
    "start_ts": 1796493600,
-   "status": "open",
+   "status": "closed",
    "setup": "reclaimed the 20-hour average",
-   "id": "F-live-2026-12-05 18:34Z-DOT-USD"
+   "id": "F-live-2026-12-05 18:34Z-DOT-USD",
+   "entry": 0.5047,
+   "exit": 0.5239,
+   "how": "time",
+   "pnl_usd": 7.98,
+   "closed_at": "2026-12-06 18:34Z"
   },
   {
    "symbol": "DOGE-USD",
@@ -39439,40 +39449,20 @@
   }
  ],
  "last_fx": {
-  "BTC-USD": [
-   "breakout_20d"
+  "BTC-USD": [],
+  "ETH-USD": [],
+  "SOL-USD": [],
+  "XRP-USD": [],
+  "BNB-USD": [],
+  "DOGE-USD": [],
+  "ADA-USD": [],
+  "AVAX-USD": [],
+  "LINK-USD": [],
+  "LTC-USD": [],
+  "DOT-USD": [],
+  "BCH-USD": [
+   "overbought"
   ],
-  "ETH-USD": [
-   "breakout_20d"
-  ],
-  "SOL-USD": [
-   "breakout_20d"
-  ],
-  "XRP-USD": [
-   "breakout_20d"
-  ],
-  "BNB-USD": [
-   "breakout_20d"
-  ],
-  "DOGE-USD": [
-   "breakout_20d"
-  ],
-  "ADA-USD": [
-   "breakout_20d"
-  ],
-  "AVAX-USD": [
-   "breakout_20d"
-  ],
-  "LINK-USD": [
-   "breakout_20d"
-  ],
-  "LTC-USD": [
-   "breakout_20d"
-  ],
-  "DOT-USD": [
-   "breakout_20d"
-  ],
-  "BCH-USD": [],
   "EURUSD=X": [],
   "GBPUSD=X": [],
   "USDJPY=X": [],
@@ -39482,10 +39472,7 @@
   "USDCAD=X": [],
   "USDCHF=X": [],
   "NZDUSD=X": [],
-  "EURJPY=X": [
-   "oversold",
-   "breakdown_20h"
-  ],
+  "EURJPY=X": [],
   "GBPJPY=X": [],
   "EURGBP=X": [],
   "AUDJPY=X": [],
