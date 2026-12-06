@@ -39193,9 +39193,14 @@
    "date": "2026-12-05",
    "opened_at": "2026-12-05 22:34Z",
    "start_ts": 1796508000,
-   "status": "open",
+   "status": "closed",
    "setup": "reclaimed the 20-hour average",
-   "id": "F-live-2026-12-05 22:34Z-AVAX-USD"
+   "id": "F-live-2026-12-05 22:34Z-AVAX-USD",
+   "entry": 5.37,
+   "exit": 5.67,
+   "how": "time",
+   "pnl_usd": 12.55,
+   "closed_at": "2026-12-06 22:34Z"
   },
   {
    "symbol": "EURJPY=X",
@@ -39489,29 +39494,18 @@
   }
  ],
  "last_fx": {
-  "BTC-USD": [
-   "breakout_20d"
-  ],
+  "BTC-USD": [],
   "ETH-USD": [],
   "SOL-USD": [],
   "XRP-USD": [],
-  "BNB-USD": [
-   "breakout_20d"
-  ],
-  "DOGE-USD": [
-   "breakout_20d"
-  ],
+  "BNB-USD": [],
+  "DOGE-USD": [],
   "ADA-USD": [],
   "AVAX-USD": [],
   "LINK-USD": [],
-  "LTC-USD": [
-   "breakout_20d"
-  ],
+  "LTC-USD": [],
   "DOT-USD": [],
-  "BCH-USD": [
-   "breakout_20d",
-   "overbought"
-  ],
+  "BCH-USD": [],
   "EURUSD=X": [],
   "GBPUSD=X": [],
   "USDJPY=X": [],
