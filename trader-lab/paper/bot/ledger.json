@@ -39313,9 +39313,14 @@
    "date": "2026-12-06",
    "opened_at": "2026-12-06 08:34Z",
    "start_ts": 1796544000,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-high breakout",
-   "id": "F-live-2026-12-06 08:34Z-XRP-USD"
+   "id": "F-live-2026-12-06 08:34Z-XRP-USD",
+   "entry": 0.7481,
+   "exit": 0.778007,
+   "how": "target",
+   "pnl_usd": 19.12,
+   "closed_at": "2026-12-06 13:34Z"
   },
   {
    "symbol": "BTC-USD",
@@ -39333,30 +39338,87 @@
    "date": "2026-12-06",
    "opened_at": "2026-12-06 10:34Z",
    "start_ts": 1796551200,
+   "status": "closed",
+   "setup": "20-hour closing-high breakout",
+   "id": "F-live-2026-12-06 10:34Z-BTC-USD",
+   "entry": 44562.378906,
+   "exit": 46481.117467,
+   "how": "target",
+   "pnl_usd": 19.73,
+   "closed_at": "2026-12-06 13:34Z"
+  },
+  {
+   "symbol": "XRP-USD",
+   "side": "buy",
+   "entry_est": 0.7757999897003174,
+   "stop": 0.7594714228596006,
+   "target": 0.8084571233817509,
+   "risk_usd": 10.0,
+   "notional_usd": 475.12,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-06",
+   "opened_at": "2026-12-06 13:34Z",
+   "start_ts": 1796562000,
    "status": "open",
    "setup": "20-hour closing-high breakout",
-   "id": "F-live-2026-12-06 10:34Z-BTC-USD"
+   "id": "F-live-2026-12-06 13:34Z-XRP-USD"
+  },
+  {
+   "symbol": "ETH-USD",
+   "side": "buy",
+   "entry_est": 1433.780029296875,
+   "stop": 1401.6285923549108,
+   "target": 1498.0829031808037,
+   "risk_usd": 10.0,
+   "notional_usd": 445.95,
+   "cost_bps": 6.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-06",
+   "opened_at": "2026-12-06 13:34Z",
+   "start_ts": 1796562000,
+   "status": "open",
+   "setup": "20-hour closing-high breakout",
+   "id": "F-live-2026-12-06 13:34Z-ETH-USD"
   }
  ],
  "last_fx": {
   "BTC-USD": [
    "breakout_20d"
   ],
-  "ETH-USD": [],
+  "ETH-USD": [
+   "breakout_20d"
+  ],
   "SOL-USD": [
    "breakout_20d"
   ],
-  "XRP-USD": [],
-  "BNB-USD": [],
+  "XRP-USD": [
+   "breakout_20d"
+  ],
+  "BNB-USD": [
+   "breakout_20d"
+  ],
   "DOGE-USD": [
    "breakout_20d"
   ],
-  "ADA-USD": [],
+  "ADA-USD": [
+   "breakout_20d"
+  ],
   "AVAX-USD": [
    "breakout_20d"
   ],
-  "LINK-USD": [],
-  "LTC-USD": [],
+  "LINK-USD": [
+   "breakout_20d"
+  ],
+  "LTC-USD": [
+   "breakout_20d"
+  ],
   "DOT-USD": [
    "breakout_20d"
   ],
