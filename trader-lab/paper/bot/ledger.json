@@ -39226,22 +39226,72 @@
    "status": "open",
    "setup": "20-hour closing-high breakout",
    "id": "F-btctrend-2026-12-06 00:34Z-EURCHF=X"
+  },
+  {
+   "symbol": "SOL-USD",
+   "side": "buy",
+   "entry_est": 58.84000015258789,
+   "stop": 56.56214196341379,
+   "target": 63.395716530936106,
+   "risk_usd": 10.0,
+   "notional_usd": 258.31,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-06",
+   "opened_at": "2026-12-06 02:34Z",
+   "start_ts": 1796522400,
+   "status": "open",
+   "setup": "20-hour closing-high breakout",
+   "id": "F-live-2026-12-06 02:34Z-SOL-USD"
+  },
+  {
+   "symbol": "BNB-USD",
+   "side": "buy",
+   "entry_est": 434.6700134277344,
+   "stop": 419.12893349783764,
+   "target": 465.7521732875279,
+   "risk_usd": 10.0,
+   "notional_usd": 279.69,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-06",
+   "opened_at": "2026-12-06 02:34Z",
+   "start_ts": 1796522400,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-06 02:34Z-BNB-USD"
   }
  ],
  "last_fx": {
-  "BTC-USD": [],
-  "ETH-USD": [],
-  "SOL-USD": [],
+  "BTC-USD": [
+   "reclaim_ma20"
+  ],
+  "ETH-USD": [
+   "reclaim_ma20"
+  ],
+  "SOL-USD": [
+   "breakout_20d"
+  ],
   "XRP-USD": [],
-  "BNB-USD": [],
+  "BNB-USD": [
+   "reclaim_ma20"
+  ],
   "DOGE-USD": [],
   "ADA-USD": [],
   "AVAX-USD": [],
-  "LINK-USD": [],
+  "LINK-USD": [
+   "reclaim_ma20"
+  ],
   "LTC-USD": [],
   "DOT-USD": [],
   "BCH-USD": [
-   "oversold"
+   "reclaim_ma20"
   ],
   "EURUSD=X": [],
   "GBPUSD=X": [],
