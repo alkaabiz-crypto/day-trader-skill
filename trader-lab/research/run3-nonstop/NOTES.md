@@ -356,3 +356,6 @@ US500 2012-23 n96 win 46% -$1/yr rnd 44%, 2024+ rnd 4%; USTEC rnd 27-69%; CAC fr
 
 ## B154 (Dec 6 02:25 UTC): gold NY-morning flush reversal (08:00 -> 11:00 NY <= -1% -> buy 11:00, sell 16:30): FAIL
 2012-23 n102 win 50% -$38/yr (t-1.6, rnd 1%: drops keep going), drop $481; 2024+ +$38/yr rnd 77%. Nothing on paper.
+
+## B155 (Dec 6 03:00 UTC): Asia-close shock -> US day (JP225 or HSI cash close <= -1.5% -> buy US500/USTEC 09:31-16:00 NY): FAIL
+JP signal: 2012-23 rnd 35-58% (US500 -$1/yr), only 2024+ strong. HSI signal: 2012-23 rnd ~99% t1.8-1.9 but 2024+ rnd 36-61%. Eras flip; no stable index-to-index lead-lag. Nothing on paper.
