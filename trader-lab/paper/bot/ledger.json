@@ -39342,16 +39342,12 @@
   "BTC-USD": [
    "breakout_20d"
   ],
-  "ETH-USD": [
-   "breakout_20d"
-  ],
+  "ETH-USD": [],
   "SOL-USD": [
    "breakout_20d"
   ],
   "XRP-USD": [],
-  "BNB-USD": [
-   "breakout_20d"
-  ],
+  "BNB-USD": [],
   "DOGE-USD": [
    "breakout_20d"
   ],
