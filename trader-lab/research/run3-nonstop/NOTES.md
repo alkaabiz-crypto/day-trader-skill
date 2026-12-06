@@ -344,3 +344,9 @@ US500 2012-23 n26 win 73% $8/yr t1.1 (rnd 99.5%), 2024+ n8 $16/yr; USTEC n28 $16
 - Beats random in every era but fails the pre-registered t > 2 in 2012-23 on both, and the money is small ($14-25/yr at min lot).
 - B151b frozen (informative): JP225 (14:30-15:00 flush, buy 15:10, sell next 09:30) 2012-23 n72 +36 bp t2.2 rnd 100%, 2024+ n15 rnd 97%; UK100 2012-23 n34 +2 bp rnd 52%.
 - Mixed transfer (JP yes, UK no) -> keep as an idea; a pooled pre-registered test would be needed before paper.
+
+## B152 (Dec 6 01:40 UTC): FROZEN test of B151 late-day flush on 3 unseen indices (CAC40, ASX200, HSI; new histdata download): FAIL
+- Data: all three pass audit_v2 mismatch-week checks, but the original close-match audit has no rules for them, so a 2nd-source check was added: our price at the official close minute vs Yahoo close.
+  CAC40 and HSI match best at shift 0 (corr 0.986 / 0.990) = OK. ASX200 matches better at +60 min (corr 0.999 vs 0.967) = clock problem in histdata AUXAUD -> its result is NOT trusted (do not use AUXAUD until fixed).
+- Rule unchanged (last 30 min <= -0.5% -> buy close+10 min, sell next open+30, 2 bp): CAC 2012-23 n67 -0.3 bp; HSI n30 +19 bp t0.7; pooled 2012-23 rnd 86.6% (under 95%). 2024+ only 10 trades.
+- With B151's t1.5 and B151b's UK100 miss, the late-day flush is not robust enough for paper. Closed.
