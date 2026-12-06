@@ -412,3 +412,6 @@ v2 1-min, dataguard pass, 2 bp, $1,000 notional. JP225 2012-23 n415 -$6/yr t-0.5
 
 ## B168 (Dec 6 15:25 UTC) European open vs US500 overnight mispricing (|gap - SPX move| >= 0.4% -> fade 08:05-10:30 London): FAIL
 v2 1-min, dataguard pass. UK100 2012-23 n719 -$17/yr rnd 32%; 2024+ -$58/yr rnd 0.3%. Frozen CAC40 2012-23 -$27/yr; 2024+ -$34/yr. Opening mispricing does not revert in the first 2.5 h (if anything it extends). Nothing on paper.
+
+## B169 (Dec 6 16:30 UTC) Gold 08:30 NY data-spike follow-through (|08:29->08:35| >= 0.3%, trade with it 08:36-10:00): FAIL
+v2 1-min, dataguard pass. Gold 2012-23 n220 -$23/yr rnd 52% (gross ~$0/trade); 2024+ -$43/yr. Frozen silver 2012-23 -$50/yr; 2024+ +$60 rnd 82%. Post-release gold drift is ~zero both ways (no fade either). Nothing on paper.
