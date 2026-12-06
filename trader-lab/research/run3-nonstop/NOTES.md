@@ -371,3 +371,8 @@ Plan: keep one new pre-registered family per wake but at a slower pace (hourly),
 
 ## B158 (Dec 6 05:05 UTC): one-slot mega-cap pullback (worst 2-day loser among M7 above SMA200 after 2 down closes, $1k, exit first up close): FAIL
 M7 2012-23 n678 win 67% $274/yr t4.1 rnd 98%, but 2024+ -$17/yr rnd 27% (dead since 2024), drop $391. Frozen 40 other large stocks: rnd 48-58%. Nothing on paper.
+
+## B159 (Dec 6 06:05 UTC): verification of the 3-down bots on real CFD 1-min prices (histdata v2, audited), entry 16:10 NY CFD price, exit 16:00 CFD: HOLDS
+US500_DN3_UP 2012-23 n139 win 70% $31/yr t2.50 (daily-close test $31 t2.53); 2024+ n40 win 80% $91/yr t3.63 ($99).
+USTEC_DN3_UP 2012-23 n132 win 69% $48/yr t2.19 ($51 t2.31); 2024+ n32 win 75% $100/yr t3.02 ($111).
+Real CFD fills cost only ~0-10% of the profit. No change to the bots (both stay as they are; DTS_DN3_SLOT inherits this).
