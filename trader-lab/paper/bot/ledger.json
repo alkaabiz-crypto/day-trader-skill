@@ -39458,11 +39458,11 @@
   "ADA-USD": [],
   "AVAX-USD": [],
   "LINK-USD": [],
-  "LTC-USD": [],
-  "DOT-USD": [],
-  "BCH-USD": [
-   "overbought"
+  "LTC-USD": [
+   "breakout_20d"
   ],
+  "DOT-USD": [],
+  "BCH-USD": [],
   "EURUSD=X": [],
   "GBPUSD=X": [],
   "USDJPY=X": [],
