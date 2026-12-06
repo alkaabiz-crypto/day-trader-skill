@@ -402,3 +402,7 @@ Audit: dataguard_v2 pass all 4. $1,000 notional, 2 bp. 2012-23: CAC n159 $15/yr 
 
 ## B165 (Dec 6 12:20 UTC) Gold-silver intraday lead-lag (08:20-11:00 NY lead >= 0.5%, laggard flat -> trade laggard 11:00-16:55): FAIL
 v2 1-min, dataguard pass. Silver leg 2012-23 n30 $23/yr t1.32 rnd 95.2% but 2024+ n19 -$7/yr rnd 54%; frozen gold-lag leg 2012-23 -$8/yr rnd 23%. Too few trades and no catch-up out of sample. Nothing on paper.
+
+## B166 (Dec 6 13:25 UTC) US500 vs USTEC late-day spread reversion (|NDX-SPX 09:35-15:30| >= 0.6%, trade 15:30-15:58): FAIL
+v2 1-min, dataguard pass, half days removed. USTEC leg 2012-23 n270 -$17/yr t-1.82 rnd 0.5% (spread keeps widening into the close, not reverting); 2024+ +$6 rnd 80%.
+Frozen US500 leg 2012-23 +$7/yr rnd 99.5% but 2024+ -$8 rnd 10%. The 2012-23 "continuation" flips in 2024+, and $ are tiny at min lots. Nothing on paper.
