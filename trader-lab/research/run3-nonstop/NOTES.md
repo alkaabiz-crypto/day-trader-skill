@@ -415,3 +415,8 @@ v2 1-min, dataguard pass. UK100 2012-23 n719 -$17/yr rnd 32%; 2024+ -$58/yr rnd 
 
 ## B169 (Dec 6 16:30 UTC) Gold 08:30 NY data-spike follow-through (|08:29->08:35| >= 0.3%, trade with it 08:36-10:00): FAIL
 v2 1-min, dataguard pass. Gold 2012-23 n220 -$23/yr rnd 52% (gross ~$0/trade); 2024+ -$43/yr. Frozen silver 2012-23 -$50/yr; 2024+ +$60 rnd 82%. Post-release gold drift is ~zero both ways (no fade either). Nothing on paper.
+
+## B170 (Dec 6 17:30 UTC) Crypto US-open continuation (|09:00->11:00 NY| >= 1% -> trade with it 11:00-16:00 NY, weekdays): FAIL (2018-23)
+Binance 1h, UTC stamps (us stamps 2025+ handled). BTC+ETH pooled 2018-23 n1030 -$0.58/trade rnd 51%; 2024+ n540 +$2.55/trade rnd 100% (ETH t3.13, BTC t1.42).
+Frozen 16 coins 2018-23 -$0.96/trade rnd 51%; 2024+ n5223 +$1.07/trade rnd 100%.
+Fails the pre-registered 2018-23 gate. WATCH ITEM: US-hours continuation appears on all coins only since 2024 (spot-ETF era). Not on paper; recheck after 6+ more months of data before any new test.
