@@ -2083,3 +2083,57 @@ Reading: the January effect on funds is gone after 2014 (it was weak even before
 March and best in November over these years, which is noise at 12 observations a month. Running total: passed
 every gate 0 (oil 0). Queue: credit timing on the forward ledger; CPI-day test (blocked, bls.gov 403); oil term
 structure from individual contract months. Research, not financial advice.
+
+### 2026-12-06 (weekend deep-dive): utilities rotation, copper/gold, the gasoline crack and OVX (`universe_search.py`). No pass
+
+Four families, pre-registered and committed before the run (38 rules per asset, long/short and long/flat):
+
+- **utilities**: Bilello & Gayed (2014), "An Intermarket Approach to Beta Rotation: The Strategy, Signal and
+  Power of Utilities" (SSRN 2417974, 2014 Dow Award; summaries at
+  [CFA Institute](https://blogs.cfainstitute.org/investor/2014/05/05/the-predictive-power-of-utility-stocks/) and
+  [Alpha Architect](https://alphaarchitect.com/2014/08/using-utilities-to-time-the-market/)): utilities beating the
+  market warn of volatility. Long when XLU/SPY is below its 20-200 day average, and the paper's own form, XLU/SPY
+  below its value 5/20/60 days ago (20 days = its 4-week relative strength). The paper itself notes costs would
+  have been prohibitive over much of its 1926-2013 sample.
+- **copper**: the copper/gold ratio (HG=F / GC=F) as a growth signal (Fang, Su & Yin 2021 on gold price ratios;
+  "Copper-to-gold ratio as a leading indicator for the 10-Year Treasury yield", NAJEF 2024,
+  [RePEc](https://ideas.repec.org/a/eee/ecofin/v69y2024ipas1062940823001390.html)): long when above its average.
+- **crack** (oil): the gasoline crack, RB=F / CL=F (Murat & Tokat 2009, Energy Economics,
+  [RePEc](https://ideas.repec.org/a/eee/eneeco/v31y2009i1p85-90.html); Baumeister, Kilian & Zhou found the 3:2:1
+  crack has no out-of-sample forecasting power, [CEPR](https://cepr.org/voxeu/columns/forecasting-oil-prices-using-product-spreads)):
+  long oil when the crack is above its average.
+- **ovx** (oil): CBOE crude oil volatility ^OVX (Chevallier & Sevi 2014, "A fear index to predict oil futures
+  returns"; later work finds extreme OVX levels do not predict returns well): long oil when OVX is below its average.
+
+Whole universe this run: 148,680 rule tests (24,780 per asset on SPY, QQQ, IWM, DIA, USO, BNO), judged after
+2014 only, Jensen's alpha vs buy-and-hold after costs. Nothing passes on any asset:
+
+| asset | best alpha t after 2014 | SPA p | Romano-Wolf critical t | rules above it |
+|---|---|---|---|---|
+| SPY | 3.77 | 0.330 | 5.18 | 0 |
+| QQQ | 3.86 | 0.352 | 5.06 | 0 |
+| IWM | 2.99 | 0.912 | 5.04 | 0 |
+| DIA | 4.01 | 0.284 | 5.74 | 0 |
+| USO | 3.14 | 0.872 | 5.23 | 0 |
+| BNO | 3.06 | 0.892 | 4.85 | 0 |
+
+New families, positive alpha after 2014 / t >= 3 (over the 6 assets):
+
+| family | positive | t >= 3 |
+|---|---|---|
+| utilities (XLU/SPY vs average) | 48 of 48 | 0 |
+| utilities_rs (the paper's k-day form) | 27 of 36 | 0 |
+| copper | 40 of 48 | 0 |
+| crack | 12 of 48 (0 of 16 on IWM and DIA) | 0 |
+| ovx | 19 of 48 | 0 |
+
+Reading: the utilities ratio vs its average is positive on every setting and asset after 2014, but weak (no
+rule near t 3), and it is mostly out of the market when utilities lead, so part of it is simply holding less
+risk; its own paper form (weekly relative strength) is weaker. Copper/gold is mostly positive, also weak. The
+crack spread fails, matching Baumeister, Kilian & Zhou. OVX is a coin flip. None reaches t 3, let alone the
+Romano-Wolf bar. Utilities and copper go to the queue as single pre-registered paper rules (one test each).
+
+Running totals (this run): stocks 99,120 universe tests, oil 49,560; plus about 300 hand-built stock rules
+and 295 oil. Passed every gate: 0. Queue: credit timing, XLE-on-oil, utilities (XLU/SPY below its 100-day
+average) and copper/gold as single pre-registered forward rules; CPI days once a release calendar is
+reachable; oil term structure from contract months. Research, not financial advice.
