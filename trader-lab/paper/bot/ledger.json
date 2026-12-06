@@ -39300,10 +39300,10 @@
   "ADA-USD": [],
   "AVAX-USD": [],
   "LINK-USD": [],
-  "LTC-USD": [
-   "reclaim_ma20"
+  "LTC-USD": [],
+  "DOT-USD": [
+   "breakout_20d"
   ],
-  "DOT-USD": [],
   "BCH-USD": [],
   "EURUSD=X": [],
   "GBPUSD=X": [],
