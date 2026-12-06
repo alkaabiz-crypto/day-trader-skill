@@ -39446,15 +39446,61 @@
    "status": "open",
    "setup": "20-hour closing-high breakout",
    "id": "F-live-2026-12-06 16:44Z-ADA-USD"
+  },
+  {
+   "symbol": "BTC-USD",
+   "side": "buy",
+   "entry_est": 46751.30859375,
+   "stop": 45514.9013671875,
+   "target": 49224.123046875,
+   "risk_usd": 10.0,
+   "notional_usd": 378.12,
+   "cost_bps": 6.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-06",
+   "opened_at": "2026-12-06 21:34Z",
+   "start_ts": 1796590800,
+   "status": "open",
+   "setup": "20-hour closing-high breakout",
+   "id": "F-live-2026-12-06 21:34Z-BTC-USD"
+  },
+  {
+   "symbol": "DOGE-USD",
+   "side": "buy",
+   "entry_est": 0.04941999912261963,
+   "stop": 0.048008927676294534,
+   "target": 0.052242142015269825,
+   "risk_usd": 10.0,
+   "notional_usd": 350.23,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-06",
+   "opened_at": "2026-12-06 21:34Z",
+   "start_ts": 1796590800,
+   "status": "open",
+   "setup": "20-hour closing-high breakout",
+   "id": "F-live-2026-12-06 21:34Z-DOGE-USD"
   }
  ],
  "last_fx": {
-  "BTC-USD": [],
+  "BTC-USD": [
+   "breakout_20d"
+  ],
   "ETH-USD": [],
   "SOL-USD": [],
   "XRP-USD": [],
-  "BNB-USD": [],
-  "DOGE-USD": [],
+  "BNB-USD": [
+   "breakout_20d"
+  ],
+  "DOGE-USD": [
+   "breakout_20d"
+  ],
   "ADA-USD": [],
   "AVAX-USD": [],
   "LINK-USD": [],
@@ -39462,7 +39508,10 @@
    "breakout_20d"
   ],
   "DOT-USD": [],
-  "BCH-USD": [],
+  "BCH-USD": [
+   "breakout_20d",
+   "overbought"
+  ],
   "EURUSD=X": [],
   "GBPUSD=X": [],
   "USDJPY=X": [],
