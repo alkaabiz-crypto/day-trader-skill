@@ -389,3 +389,8 @@ Data: histdata v2 XAUUSD/XAGUSD 1-min, audit_v2 PASS (XAG 61 checks, ref SLV). S
 - XAUUSD 2012-23: n73 win 51% -$24/yr t-0.46 rnd 33% drop $727 | 2024+: n24 win 71% $156/yr rnd 69% drop $653
 - XAGUSD 2012-23: n66 win 42% -$184/yr t-2.32 rnd 5% drop $2,632 | 2024+: n27 win 56% $220/yr rnd 56%
 Verdict: silver fails -> XAU_L10 flagged GOLD-ONLY. Also: base form (no adds/TP) on CFD 17:00 closes does NOT beat random on gold 2012-23; the Active bot's edge comes from its adds/TP and COMEX daily-close timing. Next (B163): replay the exact paper XAU_L10 rules on CFD 1-min fills to check the Active bot holds.
+
+## B163 (Dec 6) XAU_L10 exact paper rules on CFD fills: already verified, HOLDS (no new run)
+dstfix/results/compare.txt (exact bot: 0.01 lot, 3 adds x1.5, TP 0.05 ATR, stop 1.5 ATR, on histdata v2 XAUUSD after both DST fixes):
+$33/yr 2012-23, $67/yr 2024+, drop $111/$50, win 99/100%, n 151/51 -> PASS. So the bot holds on CFD fills; B162 shows its edge is the
+tiny-TP + adds structure (base 1-order form ~random), and it is gold-only (silver fails). XAU_L10 stays Active, flagged gold-only.
