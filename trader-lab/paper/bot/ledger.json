@@ -39266,33 +39266,45 @@
    "status": "open",
    "setup": "reclaimed the 20-hour average",
    "id": "F-live-2026-12-06 02:34Z-BNB-USD"
+  },
+  {
+   "symbol": "LTC-USD",
+   "side": "buy",
+   "entry_est": 32.84299850463867,
+   "stop": 31.620498520987375,
+   "target": 35.287998471941265,
+   "risk_usd": 10.0,
+   "notional_usd": 268.65,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-06",
+   "opened_at": "2026-12-06 03:34Z",
+   "start_ts": 1796526000,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-06 03:34Z-LTC-USD"
   }
  ],
  "last_fx": {
-  "BTC-USD": [
-   "reclaim_ma20"
-  ],
-  "ETH-USD": [
-   "reclaim_ma20"
-  ],
+  "BTC-USD": [],
+  "ETH-USD": [],
   "SOL-USD": [
    "breakout_20d"
   ],
   "XRP-USD": [],
-  "BNB-USD": [
-   "reclaim_ma20"
-  ],
+  "BNB-USD": [],
   "DOGE-USD": [],
   "ADA-USD": [],
   "AVAX-USD": [],
-  "LINK-USD": [
+  "LINK-USD": [],
+  "LTC-USD": [
    "reclaim_ma20"
   ],
-  "LTC-USD": [],
   "DOT-USD": [],
-  "BCH-USD": [
-   "reclaim_ma20"
-  ],
+  "BCH-USD": [],
   "EURUSD=X": [],
   "GBPUSD=X": [],
   "USDJPY=X": [],
