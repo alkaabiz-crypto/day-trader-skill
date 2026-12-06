@@ -337,3 +337,10 @@ US500 2012-23 n804 win 56% -$36/yr (t-3.5, worse than random), USTEC -$43/yr; 20
 
 ## B150 (Dec 6 00:15 UTC): weekend-gap reversal (Sunday reopen <= Friday close -0.75% -> buy reopen+5 min, sell Monday 10:00 NY): FAIL (too few, t<2)
 US500 2012-23 n26 win 73% $8/yr t1.1 (rnd 99.5%), 2024+ n8 $16/yr; USTEC n28 $16/yr t1.3, 2024+ rnd 41%; gold frozen n4-6 negative. Only ~2 trades/yr and t well under 2. Nothing on paper.
+
+## B151 (Dec 6 00:50 UTC): late-day flush (last 30 min of the cash session <= -0.5% -> buy 16:10 NY, sell next 10:00): NEAR MISS, not on paper
+- US500: 2012-23 n91 win 59% $14/yr t1.50 rnd 99.2% drop $87; 2024+ n17 win 71% $20/yr rnd 97.8%.
+- USTEC: 2012-23 n114 win 56% $25/yr t1.47 rnd 98.7%; 2024+ n24 win 71% $75/yr t2.77 rnd 99.9%.
+- Beats random in every era but fails the pre-registered t > 2 in 2012-23 on both, and the money is small ($14-25/yr at min lot).
+- B151b frozen (informative): JP225 (14:30-15:00 flush, buy 15:10, sell next 09:30) 2012-23 n72 +36 bp t2.2 rnd 100%, 2024+ n15 rnd 97%; UK100 2012-23 n34 +2 bp rnd 52%.
+- Mixed transfer (JP yes, UK no) -> keep as an idea; a pooled pre-registered test would be needed before paper.
