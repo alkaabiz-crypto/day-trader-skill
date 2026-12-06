@@ -394,3 +394,8 @@ Verdict: silver fails -> XAU_L10 flagged GOLD-ONLY. Also: base form (no adds/TP)
 dstfix/results/compare.txt (exact bot: 0.01 lot, 3 adds x1.5, TP 0.05 ATR, stop 1.5 ATR, on histdata v2 XAUUSD after both DST fixes):
 $33/yr 2012-23, $67/yr 2024+, drop $111/$50, win 99/100%, n 151/51 -> PASS. So the bot holds on CFD fills; B162 shows its edge is the
 tiny-TP + adds structure (base 1-order form ~random), and it is gold-only (silver fails). XAU_L10 stays Active, flagged gold-only.
+
+## B164 (Dec 6 11:30 UTC) FROZEN DN3_UP (3 down closes, buy close+10 min, exit first up close) on CAC40/UK100/JP225/HK50 CFD 1-min v2: FAIL
+Audit: dataguard_v2 pass all 4. $1,000 notional, 2 bp. 2012-23: CAC n159 $15/yr t0.73; UK n165 $5 t0.32; JP n161 $28 t1.41; HK n154 -$4 t-0.18.
+2024+: CAC $47 t2.39; UK $1; JP $130 t3.19; HK $43 t1.29. Pooled 2012-23 n639 mean $0.79 rnd 66% (needs 95%); pooled 2024+ rnd 99%.
+3-down dip is a US-index effect in 2012-23 on CFD fills; its 2024+ strength abroad is the recent bull market. Nothing on paper.
