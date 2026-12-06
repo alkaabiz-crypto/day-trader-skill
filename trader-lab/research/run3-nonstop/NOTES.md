@@ -350,3 +350,6 @@ US500 2012-23 n26 win 73% $8/yr t1.1 (rnd 99.5%), 2024+ n8 $16/yr; USTEC n28 $16
   CAC40 and HSI match best at shift 0 (corr 0.986 / 0.990) = OK. ASX200 matches better at +60 min (corr 0.999 vs 0.967) = clock problem in histdata AUXAUD -> its result is NOT trusted (do not use AUXAUD until fixed).
 - Rule unchanged (last 30 min <= -0.5% -> buy close+10 min, sell next open+30, 2 bp): CAC 2012-23 n67 -0.3 bp; HSI n30 +19 bp t0.7; pooled 2012-23 rnd 86.6% (under 95%). 2024+ only 10 trades.
 - With B151's t1.5 and B151b's UK100 miss, the late-day flush is not robust enough for paper. Closed.
+
+## B153 (Dec 6 01:55 UTC): US midday reversal (down >= 1% from the open by 12:00 NY -> buy 12:00, sell 16:00): FAIL
+US500 2012-23 n96 win 46% -$1/yr rnd 44%, 2024+ rnd 4%; USTEC rnd 27-69%; CAC frozen rnd 36-59% (HSI produced no rows: lunch-break bars missing at 12:59, not fixed since the rule already fails). Nothing on paper.
