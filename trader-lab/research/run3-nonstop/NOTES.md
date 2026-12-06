@@ -359,3 +359,6 @@ US500 2012-23 n96 win 46% -$1/yr rnd 44%, 2024+ rnd 4%; USTEC rnd 27-69%; CAC fr
 
 ## B155 (Dec 6 03:00 UTC): Asia-close shock -> US day (JP225 or HSI cash close <= -1.5% -> buy US500/USTEC 09:31-16:00 NY): FAIL
 JP signal: 2012-23 rnd 35-58% (US500 -$1/yr), only 2024+ strong. HSI signal: 2012-23 rnd ~99% t1.8-1.9 but 2024+ rnd 36-61%. Eras flip; no stable index-to-index lead-lag. Nothing on paper.
+
+## B156 (Dec 6 03:30 UTC): stock-bond correlation regime filter on DN3_UP (take signals only when 60-day S&P/TLT correlation < 0): FAIL
+US500 $/drop 2012-23 0.16 vs 0.21 unfiltered, 2024+ 1.05 vs 1.31; USTEC 0.18 vs 0.19 and 0.14 vs 2.26 (since 2024 most signals are in positive-correlation regimes). No filter; keep plain DN3. Nothing changed.
