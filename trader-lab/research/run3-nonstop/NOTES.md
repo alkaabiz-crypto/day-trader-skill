@@ -334,3 +334,6 @@ JP225 2012-23 n124 win 47% -2.2 bp rnd 59%; 2024+ +12.8 bp rnd 99% (only recent)
 
 ## B149 (Dec 5 23:45 UTC): 3-down on HOURLY bars in the US cash session (exit first up hour or 16:00): FAIL
 US500 2012-23 n804 win 56% -$36/yr (t-3.5, worse than random), USTEC -$43/yr; 2024+ ~0. Intraday down-runs keep going; the 3-down edge exists only on daily closes. Nothing on paper.
+
+## B150 (Dec 6 00:15 UTC): weekend-gap reversal (Sunday reopen <= Friday close -0.75% -> buy reopen+5 min, sell Monday 10:00 NY): FAIL (too few, t<2)
+US500 2012-23 n26 win 73% $8/yr t1.1 (rnd 99.5%), 2024+ n8 $16/yr; USTEC n28 $16/yr t1.3, 2024+ rnd 41%; gold frozen n4-6 negative. Only ~2 trades/yr and t well under 2. Nothing on paper.
