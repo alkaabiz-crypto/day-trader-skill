@@ -427,3 +427,7 @@ Same picture as WIDE_rc gap fills: big gaps do not reverse after the first 30 mi
 
 ## B172 (Dec 6 19:35 UTC) Gold weekend reversal (week move >= 2% -> fade Fri 16:50 -> Mon 10:00 NY): FAIL
 v2 1-min, dataguard pass. Gold 2012-23 n146 -$42/yr rnd 21%; 2024+ +$49 rnd 72%. Frozen silver (3%) 2012-23 -$219/yr rnd 0.6% (big weeks continue over the weekend); 2024+ -$36. Nothing on paper.
+
+## B173 (Dec 6 20:35 UTC) Watch check of B170 crypto US-open continuation by half: STABLE in both halves (still fails the 2018-23 gate)
+BTC+ETH 2024 n217 +$1.23/trade rnd 92%; 2025-26 n323 +$3.43 rnd 100% (ETH t3.29). Other 16 coins 2024 n2015 +$0.46 rnd 99.4%; 2025-26 n3208 +$1.46 rnd 100%.
+Effect starts with the US spot-ETF era (Jan 2024) and grows. Plausible mechanism: US-hours ETF/institutional flow. Next (B174): frozen test on ~15 UNSEEN coins 2024-26 (Binance hourly download) + 2x cost + drop; if it holds, put on SHADOW paper labelled "post-2024 regime only".
