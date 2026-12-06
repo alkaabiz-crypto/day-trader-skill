@@ -436,3 +436,6 @@ Effect starts with the US spot-ETF era (Jan 2024) and grows. Plausible mechanism
 Binance spot 1h (data.binance.vision). Unseen pooled n5292: 10 bp +$0.83/trade rnd 100% (12/15 coins positive); 20 bp -$0.17/trade -> fails the pre-registered 2x-cost gate. Per-coin drops $143-$982 at $1k notional.
 BTC+ETH 2024+ at 10 bp (2x their cost): n540 +$2.05/trade, drop $136-143 (but BTC/ETH are in-sample, and 2018-23 failed).
 Verdict: a real but thin post-2024 effect, eaten by alt-coin costs. Not on paper. Keep as watch item: re-test BTC/ETH-only frozen in mid-2027 on the new data only.
+
+## B175 (Dec 6 22:45 UTC) Month-end last-hour index buy (last trading day, final hour): FAIL
+v2 1-min, dataguard pass. US500 2012-23 n138 -$0.06/trade rnd 62% ($-1/yr); 2024+ n34 +$1.25 rnd 99.7% ($15/yr). Frozen UK+CAC 2012-23 -$0.30 rnd 11%; 2024+ -$0.42. No month-end last-hour flow edge before 2024. Nothing on paper.
