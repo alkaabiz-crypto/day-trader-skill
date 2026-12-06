@@ -1,0 +1,53 @@
+[
+ {
+  "symbol": "CMI",
+  "side": "buy",
+  "entry_est": 460.19,
+  "stop": 456.17,
+  "target": 464.21,
+  "shares": 2,
+  "max_loss_usd": 8.04,
+  "cost_bps": 2.3,
+  "reward_bps": 87.4,
+  "premarket_hit": true,
+  "or_low": 452.53,
+  "or_high": 459.81,
+  "pct_over": 0.08,
+  "date": "2026-12-02",
+  "decided_at": "09:50"
+ },
+ {
+  "symbol": "CCL",
+  "side": "buy",
+  "entry_est": 29.57,
+  "stop": 29.23,
+  "target": 29.91,
+  "shares": 29,
+  "max_loss_usd": 9.86,
+  "cost_bps": 2.3,
+  "reward_bps": 115.0,
+  "premarket_hit": true,
+  "or_low": 28.94,
+  "or_high": 29.52,
+  "pct_over": 0.15,
+  "date": "2026-12-02",
+  "decided_at": "09:50"
+ },
+ {
+  "symbol": "DD",
+  "side": "buy",
+  "entry_est": 158.34,
+  "stop": 157.53,
+  "target": 159.15,
+  "shares": 6,
+  "max_loss_usd": 4.86,
+  "cost_bps": 2.3,
+  "reward_bps": 51.2,
+  "premarket_hit": true,
+  "or_low": 156.96,
+  "or_high": 158.1,
+  "pct_over": 0.15,
+  "date": "2026-12-02",
+  "decided_at": "09:50"
+ }
+]

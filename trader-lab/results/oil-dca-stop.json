@@ -1,0 +1,18 @@
+{
+ "stop_pct": 15.0,
+ "campaigns": 54,
+ "stops_hit": 12,
+ "is_t": -1.15,
+ "oos_t": -0.52,
+ "ho_t": 1.04,
+ "post_t": -0.13,
+ "placebo_beats": 0.255,
+ "neighbours_post_t": {
+  "10.0": -0.36,
+  "20.0": 0.59
+ },
+ "costs_x2_post_t": -0.15,
+ "no_stop_post_t": 1.09,
+ "no_stop_is_t": -0.89,
+ "verdict": "FAIL"
+}
