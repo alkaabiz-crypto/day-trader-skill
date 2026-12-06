@@ -38943,9 +38943,14 @@
    "date": "2026-12-05",
    "opened_at": "2026-12-05 10:34Z",
    "start_ts": 1796464800,
-   "status": "open",
+   "status": "closed",
    "setup": "oversold (RSI under 30), 20-hour closing-low breakdown",
-   "id": "F-live-2026-12-05 10:34Z-BCH-USD"
+   "id": "F-live-2026-12-05 10:34Z-BCH-USD",
+   "entry": 165.520004,
+   "exit": 169.949997,
+   "how": "time",
+   "pnl_usd": -5.06,
+   "closed_at": "2026-12-06 10:34Z"
   },
   {
    "symbol": "BCH-USD",
@@ -38963,9 +38968,14 @@
    "date": "2026-12-05",
    "opened_at": "2026-12-05 10:34Z",
    "start_ts": 1796464800,
-   "status": "open",
+   "status": "closed",
    "setup": "oversold (RSI under 30), 20-hour closing-low breakdown",
-   "id": "F-btctrend-2026-12-05 10:34Z-BCH-USD"
+   "id": "F-btctrend-2026-12-05 10:34Z-BCH-USD",
+   "entry": 165.520004,
+   "exit": 169.949997,
+   "how": "time",
+   "pnl_usd": -5.06,
+   "closed_at": "2026-12-06 10:34Z"
   },
   {
    "symbol": "ETH-USD",
@@ -39306,22 +39316,54 @@
    "status": "open",
    "setup": "20-hour closing-high breakout",
    "id": "F-live-2026-12-06 08:34Z-XRP-USD"
+  },
+  {
+   "symbol": "BTC-USD",
+   "side": "buy",
+   "entry_est": 44563.5390625,
+   "stop": 43604.74986049107,
+   "target": 46481.117466517855,
+   "risk_usd": 10.0,
+   "notional_usd": 464.79,
+   "cost_bps": 6.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-06",
+   "opened_at": "2026-12-06 10:34Z",
+   "start_ts": 1796551200,
+   "status": "open",
+   "setup": "20-hour closing-high breakout",
+   "id": "F-live-2026-12-06 10:34Z-BTC-USD"
   }
  ],
  "last_fx": {
-  "BTC-USD": [],
-  "ETH-USD": [],
-  "SOL-USD": [],
+  "BTC-USD": [
+   "breakout_20d"
+  ],
+  "ETH-USD": [
+   "breakout_20d"
+  ],
+  "SOL-USD": [
+   "breakout_20d"
+  ],
   "XRP-USD": [],
   "BNB-USD": [
    "breakout_20d"
   ],
-  "DOGE-USD": [],
+  "DOGE-USD": [
+   "breakout_20d"
+  ],
   "ADA-USD": [],
-  "AVAX-USD": [],
+  "AVAX-USD": [
+   "breakout_20d"
+  ],
   "LINK-USD": [],
   "LTC-USD": [],
-  "DOT-USD": [],
+  "DOT-USD": [
+   "breakout_20d"
+  ],
   "BCH-USD": [
    "breakout_20d"
   ],
