@@ -380,3 +380,6 @@ Real CFD fills cost only ~0-10% of the profit. No change to the bots (both stay 
 ## B160 (Dec 6 07:10 UTC): calm-vol double sizing for the 3-down bots (2x min lot when 20-day vol < 1-year median): FAIL (pre-registered "both indices")
 US500: $/drop 0.23 vs 0.21 (2012-23), 1.84 vs 1.31 (2024+), crash drop $257 -> slightly better. USTEC: 0.26 vs 0.19 but 2024+ 1.86 vs 2.26 (worse), 2012-23 drop $360.
 The US500 gain in 2012-23 is marginal (0.02) and it adds lots; keep fixed min lot. No change.
+
+## B161 (Dec 6 08:10 UTC): one-slot M7 3-down (worst 3-day loser among M7 with 3 lower closes, $1k, exit first up close): FAIL
+M7 2012-23 n527 win 68% $287/yr t4.4 rnd 100%; 2024+ $115/yr but t0.8 rnd 62%. Frozen 40 large stocks: rnd 54-55%, drop $789. The M7 result is the 2012-23 mega-cap bull run, not a transferable rule. Nothing on paper.
