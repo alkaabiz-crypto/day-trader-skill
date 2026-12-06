@@ -368,3 +368,6 @@ Checked the remaining ideas against all logs (run3 NOTES + dca_ibs WIDE_*/TENHOU
 calendar, candles, ICT, volume profile, gaps, ORB, intraday momentum/reversals, crypto weekend/hour/ratio/breadth have all been tested and failed.
 Since B120/B123 (both 3-down, Dec 5) 36 more families failed; 3 near misses (B136 sector breadth, B145 1.5% overnight panic, B151 late-day flush) each failed their frozen check.
 Plan: keep one new pre-registered family per wake but at a slower pace (hourly), and favour truly new data (new markets/data sources) over more variants on the same index data.
+
+## B158 (Dec 6 05:05 UTC): one-slot mega-cap pullback (worst 2-day loser among M7 above SMA200 after 2 down closes, $1k, exit first up close): FAIL
+M7 2012-23 n678 win 67% $274/yr t4.1 rnd 98%, but 2024+ -$17/yr rnd 27% (dead since 2024), drop $391. Frozen 40 other large stocks: rnd 48-58%. Nothing on paper.
