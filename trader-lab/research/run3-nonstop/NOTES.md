@@ -424,3 +424,6 @@ Fails the pre-registered 2018-23 gate. WATCH ITEM: US-hours continuation appears
 ## B171 (Dec 6 18:35 UTC) Big-gap fade from open+30 min to close (|gap| >= 1 ATR): FAIL
 v2 1-min, dataguard pass, US half days removed. US pooled 2012-23 n1046 -$0.29/trade rnd 21%; 2024+ +$0.61 rnd 94%. Frozen UK/CAC 2012-23 -$0.58 rnd 6%; 2024+ +$0.28.
 Same picture as WIDE_rc gap fills: big gaps do not reverse after the first 30 min. Nothing on paper.
+
+## B172 (Dec 6 19:35 UTC) Gold weekend reversal (week move >= 2% -> fade Fri 16:50 -> Mon 10:00 NY): FAIL
+v2 1-min, dataguard pass. Gold 2012-23 n146 -$42/yr rnd 21%; 2024+ +$49 rnd 72%. Frozen silver (3%) 2012-23 -$219/yr rnd 0.6% (big weeks continue over the weekend); 2024+ -$36. Nothing on paper.
