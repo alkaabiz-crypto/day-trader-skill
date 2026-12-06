@@ -39286,25 +39286,51 @@
    "status": "open",
    "setup": "reclaimed the 20-hour average",
    "id": "F-live-2026-12-06 03:34Z-LTC-USD"
+  },
+  {
+   "symbol": "XRP-USD",
+   "side": "buy",
+   "entry_est": 0.7479000091552734,
+   "stop": 0.7328464559146336,
+   "target": 0.7780071156365531,
+   "risk_usd": 10.0,
+   "notional_usd": 496.83,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-06",
+   "opened_at": "2026-12-06 08:34Z",
+   "start_ts": 1796544000,
+   "status": "open",
+   "setup": "20-hour closing-high breakout",
+   "id": "F-live-2026-12-06 08:34Z-XRP-USD"
   }
  ],
  "last_fx": {
   "BTC-USD": [],
-  "ETH-USD": [],
-  "SOL-USD": [],
-  "XRP-USD": [],
+  "ETH-USD": [
+   "breakout_20d"
+  ],
+  "SOL-USD": [
+   "breakout_20d"
+  ],
+  "XRP-USD": [
+   "breakout_20d"
+  ],
   "BNB-USD": [],
   "DOGE-USD": [
    "breakout_20d"
   ],
-  "ADA-USD": [],
+  "ADA-USD": [
+   "breakout_20d"
+  ],
   "AVAX-USD": [],
   "LINK-USD": [],
   "LTC-USD": [],
   "DOT-USD": [],
-  "BCH-USD": [
-   "breakout_20d"
-  ],
+  "BCH-USD": [],
   "EURUSD=X": [],
   "GBPUSD=X": [],
   "USDJPY=X": [],
