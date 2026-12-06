@@ -420,3 +420,7 @@ v2 1-min, dataguard pass. Gold 2012-23 n220 -$23/yr rnd 52% (gross ~$0/trade); 2
 Binance 1h, UTC stamps (us stamps 2025+ handled). BTC+ETH pooled 2018-23 n1030 -$0.58/trade rnd 51%; 2024+ n540 +$2.55/trade rnd 100% (ETH t3.13, BTC t1.42).
 Frozen 16 coins 2018-23 -$0.96/trade rnd 51%; 2024+ n5223 +$1.07/trade rnd 100%.
 Fails the pre-registered 2018-23 gate. WATCH ITEM: US-hours continuation appears on all coins only since 2024 (spot-ETF era). Not on paper; recheck after 6+ more months of data before any new test.
+
+## B171 (Dec 6 18:35 UTC) Big-gap fade from open+30 min to close (|gap| >= 1 ATR): FAIL
+v2 1-min, dataguard pass, US half days removed. US pooled 2012-23 n1046 -$0.29/trade rnd 21%; 2024+ +$0.61 rnd 94%. Frozen UK/CAC 2012-23 -$0.58 rnd 6%; 2024+ +$0.28.
+Same picture as WIDE_rc gap fills: big gaps do not reverse after the first 30 min. Nothing on paper.
