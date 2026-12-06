@@ -362,3 +362,9 @@ JP signal: 2012-23 rnd 35-58% (US500 -$1/yr), only 2024+ strong. HSI signal: 201
 
 ## B156 (Dec 6 03:30 UTC): stock-bond correlation regime filter on DN3_UP (take signals only when 60-day S&P/TLT correlation < 0): FAIL
 US500 $/drop 2012-23 0.16 vs 0.21 unfiltered, 2024+ 1.05 vs 1.31; USTEC 0.18 vs 0.19 and 0.14 vs 2.26 (since 2024 most signals are in positive-correlation regimes). No filter; keep plain DN3. Nothing changed.
+
+## B157 (Dec 6 04:00 UTC): saturation check (no new test)
+Checked the remaining ideas against all logs (run3 NOTES + dca_ibs WIDE_*/TENHOUR/BIGRR_*): EIA oil events, OPEX, TOM, London reversal, lead-lag, COT, VIX, breadth, credit,
+calendar, candles, ICT, volume profile, gaps, ORB, intraday momentum/reversals, crypto weekend/hour/ratio/breadth have all been tested and failed.
+Since B120/B123 (both 3-down, Dec 5) 36 more families failed; 3 near misses (B136 sector breadth, B145 1.5% overnight panic, B151 late-day flush) each failed their frozen check.
+Plan: keep one new pre-registered family per wake but at a slower pace (hourly), and favour truly new data (new markets/data sources) over more variants on the same index data.
