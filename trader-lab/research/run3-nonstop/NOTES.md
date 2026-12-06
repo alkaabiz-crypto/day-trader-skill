@@ -383,3 +383,9 @@ The US500 gain in 2012-23 is marginal (0.02) and it adds lots; keep fixed min lo
 
 ## B161 (Dec 6 08:10 UTC): one-slot M7 3-down (worst 3-day loser among M7 with 3 lower closes, $1k, exit first up close): FAIL
 M7 2012-23 n527 win 68% $287/yr t4.4 rnd 100%; 2024+ $115/yr but t0.8 rnd 62%. Frozen 40 large stocks: rnd 54-55%, drop $789. The M7 result is the 2012-23 mega-cap bull run, not a transferable rule. Nothing on paper.
+
+## B162 (Dec 6) XAU_L10 base-form frozen transfer to silver: FAIL
+Data: histdata v2 XAUUSD/XAGUSD 1-min, audit_v2 PASS (XAG 61 checks, ref SLV). Session close 17:00 NY, entry 19:00 NY, exit first up close (max 10), 3 bp, $4,200 notional, skip Feb-Jul 2023.
+- XAUUSD 2012-23: n73 win 51% -$24/yr t-0.46 rnd 33% drop $727 | 2024+: n24 win 71% $156/yr rnd 69% drop $653
+- XAGUSD 2012-23: n66 win 42% -$184/yr t-2.32 rnd 5% drop $2,632 | 2024+: n27 win 56% $220/yr rnd 56%
+Verdict: silver fails -> XAU_L10 flagged GOLD-ONLY. Also: base form (no adds/TP) on CFD 17:00 closes does NOT beat random on gold 2012-23; the Active bot's edge comes from its adds/TP and COMEX daily-close timing. Next (B163): replay the exact paper XAU_L10 rules on CFD 1-min fills to check the Active bot holds.
