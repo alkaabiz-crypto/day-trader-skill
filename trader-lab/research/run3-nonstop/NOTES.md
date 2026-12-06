@@ -353,3 +353,6 @@ US500 2012-23 n26 win 73% $8/yr t1.1 (rnd 99.5%), 2024+ n8 $16/yr; USTEC n28 $16
 
 ## B153 (Dec 6 01:55 UTC): US midday reversal (down >= 1% from the open by 12:00 NY -> buy 12:00, sell 16:00): FAIL
 US500 2012-23 n96 win 46% -$1/yr rnd 44%, 2024+ rnd 4%; USTEC rnd 27-69%; CAC frozen rnd 36-59% (HSI produced no rows: lunch-break bars missing at 12:59, not fixed since the rule already fails). Nothing on paper.
+
+## B154 (Dec 6 02:25 UTC): gold NY-morning flush reversal (08:00 -> 11:00 NY <= -1% -> buy 11:00, sell 16:30): FAIL
+2012-23 n102 win 50% -$38/yr (t-1.6, rnd 1%: drops keep going), drop $481; 2024+ +$38/yr rnd 77%. Nothing on paper.
