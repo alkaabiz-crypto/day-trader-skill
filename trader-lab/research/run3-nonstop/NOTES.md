@@ -431,3 +431,8 @@ v2 1-min, dataguard pass. Gold 2012-23 n146 -$42/yr rnd 21%; 2024+ +$49 rnd 72%.
 ## B173 (Dec 6 20:35 UTC) Watch check of B170 crypto US-open continuation by half: STABLE in both halves (still fails the 2018-23 gate)
 BTC+ETH 2024 n217 +$1.23/trade rnd 92%; 2025-26 n323 +$3.43 rnd 100% (ETH t3.29). Other 16 coins 2024 n2015 +$0.46 rnd 99.4%; 2025-26 n3208 +$1.46 rnd 100%.
 Effect starts with the US spot-ETF era (Jan 2024) and grows. Plausible mechanism: US-hours ETF/institutional flow. Next (B174): frozen test on ~15 UNSEEN coins 2024-26 (Binance hourly download) + 2x cost + drop; if it holds, put on SHADOW paper labelled "post-2024 regime only".
+
+## B174 (Dec 6 21:45 UTC) FROZEN B170 crypto US-open continuation on 15 UNSEEN coins 2024-26: FAIL (cost)
+Binance spot 1h (data.binance.vision). Unseen pooled n5292: 10 bp +$0.83/trade rnd 100% (12/15 coins positive); 20 bp -$0.17/trade -> fails the pre-registered 2x-cost gate. Per-coin drops $143-$982 at $1k notional.
+BTC+ETH 2024+ at 10 bp (2x their cost): n540 +$2.05/trade, drop $136-143 (but BTC/ETH are in-sample, and 2018-23 failed).
+Verdict: a real but thin post-2024 effect, eaten by alt-coin costs. Not on paper. Keep as watch item: re-test BTC/ETH-only frozen in mid-2027 on the new data only.
