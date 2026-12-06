@@ -399,3 +399,6 @@ tiny-TP + adds structure (base 1-order form ~random), and it is gold-only (silve
 Audit: dataguard_v2 pass all 4. $1,000 notional, 2 bp. 2012-23: CAC n159 $15/yr t0.73; UK n165 $5 t0.32; JP n161 $28 t1.41; HK n154 -$4 t-0.18.
 2024+: CAC $47 t2.39; UK $1; JP $130 t3.19; HK $43 t1.29. Pooled 2012-23 n639 mean $0.79 rnd 66% (needs 95%); pooled 2024+ rnd 99%.
 3-down dip is a US-index effect in 2012-23 on CFD fills; its 2024+ strength abroad is the recent bull market. Nothing on paper.
+
+## B165 (Dec 6 12:20 UTC) Gold-silver intraday lead-lag (08:20-11:00 NY lead >= 0.5%, laggard flat -> trade laggard 11:00-16:55): FAIL
+v2 1-min, dataguard pass. Silver leg 2012-23 n30 $23/yr t1.32 rnd 95.2% but 2024+ n19 -$7/yr rnd 54%; frozen gold-lag leg 2012-23 -$8/yr rnd 23%. Too few trades and no catch-up out of sample. Nothing on paper.
