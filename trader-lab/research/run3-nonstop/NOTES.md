@@ -512,3 +512,6 @@ Same as B188-189: order-flow/positioning filters improve the dip mildly and cons
 New data: histdata WTIUSD + BCOUSD -> prep -> dstfix -> audit_v2 PASS (WTI 64 checks incl. daily corr vs Yahoo CL=F; Brent 70; v2/USOIL.npy = link to WTIUSD for Brent's partner check).
 DATA GAP: histdata has NO WTIUSD for 2024-01..2026-05 (empty files); Brent complete.
 WTI 2012-23 n199 -$6/yr rnd 51%; Brent 2012-23 n156 -$8/yr rnd 44%; Brent 2024+ n13. No EIA follow-through. Nothing on paper.
+
+## B192 (Dec 7 22:30 UTC) Brent-WTI spread mean reversion (20-day z >= 2, exit |z| < 0.5 or 10 days, $500 per leg): FAIL
+v2 daily 16:50 NY closes, both pass audit_v2. 2012-17 n58 win 59% -$7.5/yr; 2018-23 n50 win 64% +$0.3/yr; full rnd 65%. Spread reverts often but costs on 4 fills eat it. Nothing on paper (and no WTI 2024+ data anyway).
