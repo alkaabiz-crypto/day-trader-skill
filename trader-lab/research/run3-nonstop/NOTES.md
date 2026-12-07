@@ -467,3 +467,6 @@ EURUSD 2012-23 n342 +$1/yr rnd 81%; 2024+ n32 ~0. Frozen GBPUSD 2012-23 -$16/yr 
 New data: histdata USDJPY 2012-Nov 2026 -> prep -> dstfix (203k rows shifted) -> audit_v2 PASS (75 checks). EURJPY frozen = EURUSD x USDJPY.
 USDJPY 2012-23 n879 gross +1.9 bp/trade vs +0.1 bp other days (rnd 100%) but net only $3/yr per $1k; 2024+ n217 -$4/yr rnd 48%. EURJPY 2012-23 +$2/yr rnd 100%; 2024+ -$3.
 The gotobi effect was real but tiny before 2024 and is gone since; costs eat it. Nothing on paper.
+
+## B184 (Dec 7 08:05 UTC) Risk-off/on day -> USDJPY overnight (US500 >= 1% move by 15:00 NY -> trade USDJPY 15:00-20:00 NY): FAIL
+Short leg 2012-23 n203 -$1/yr rnd 80%; 2024+ +$1. Mirror long leg 2012-23 -$3/yr; 2024+ ~0. No overnight yen follow-through after big US days. Nothing on paper.
