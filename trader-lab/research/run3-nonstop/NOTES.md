@@ -486,3 +486,8 @@ Gold 2012-23 n789 -$56/yr (gross +1 bp vs 3 bp cost) rnd 89%; 2024+ -$49. Frozen
 - Weekly/calendar intraday: Fri afternoon / Mon morning (B178), gold weekend reversal (B172), gold Asia reversion (B176), quiet-morning breakouts (B179).
 - Watch only: crypto US-open continuation (B170/B173/B174), real since 2024 but thin after alt-coin costs; re-test BTC/ETH-only on new data mid-2027.
 Pattern: several effects pass 2012-23 at rnd 95%+ then flip in 2024+, and frozen markets rarely agree. Pace slowed to every 2 hours; next runs should prefer genuinely new data (new instruments, order-book/volume, fundamentals) over new rules on the same bars.
+
+## B187 (Dec 7 12:20 UTC) Perp funding filter (skip when last funding > 0.01%) on BTC_WKND_BAND / ETH_WKND_BAND: FAIL
+New data: Binance USD-M fundingRate monthly 2019-09..2026-11 (83 files each). Rebuilt bot from bn1h.
+BTC 2019-23: all $20/yr drop $29 -> kept $16/yr drop $9 (skipped trades weaker, +0.69 vs +1.24). 2024+: all $57/yr -> kept $28/yr; the 7 skipped high-funding trades averaged +$11.8 (best ones).
+ETH frozen: same story (2024+ $19 -> $9). Funding filter helps in 2019-23, hurts badly in 2024+. Keep bots unfiltered. Nothing changed on paper.
