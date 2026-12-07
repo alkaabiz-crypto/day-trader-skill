@@ -42776,6 +42776,46 @@
    "status": "open",
    "setup": "20-hour closing-high breakout",
    "id": "F-noweekend-2026-12-07 19:34Z-EURCHF=X"
+  },
+  {
+   "symbol": "DOT-USD",
+   "side": "buy",
+   "entry_est": 0.5224000215530396,
+   "stop": 0.5116214432886669,
+   "target": 0.5439571780817849,
+   "risk_usd": 10.0,
+   "notional_usd": 484.67,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-07",
+   "opened_at": "2026-12-07 20:34Z",
+   "start_ts": 1796673600,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-07 20:34Z-DOT-USD"
+  },
+  {
+   "symbol": "DOT-USD",
+   "side": "buy",
+   "entry_est": 0.5224000215530396,
+   "stop": 0.5116214432886669,
+   "target": 0.5439571780817849,
+   "risk_usd": 10.0,
+   "notional_usd": 484.67,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-07",
+   "opened_at": "2026-12-07 20:34Z",
+   "start_ts": 1796673600,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-noweekend-2026-12-07 20:34Z-DOT-USD"
   }
  ],
  "last_fx": {
@@ -42791,32 +42831,33 @@
   "AVAX-USD": [],
   "LINK-USD": [],
   "LTC-USD": [],
-  "DOT-USD": [],
-  "BCH-USD": [],
-  "EURUSD=X": [
-   "breakout_20d",
-   "overbought"
+  "DOT-USD": [
+   "reclaim_ma20"
   ],
+  "BCH-USD": [],
+  "EURUSD=X": [],
   "GBPUSD=X": [],
   "USDJPY=X": [],
-  "AUDUSD=X": [
-   "reclaim_ma20"
-  ],
+  "AUDUSD=X": [],
   "USDCAD=X": [],
-  "USDCHF=X": [
-   "reclaim_ma20"
-  ],
+  "USDCHF=X": [],
   "NZDUSD=X": [],
   "EURJPY=X": [],
   "GBPJPY=X": [],
-  "EURGBP=X": [],
+  "EURGBP=X": [
+   "overbought"
+  ],
   "AUDJPY=X": [],
   "EURCHF=X": [
    "breakout_20d"
   ],
-  "EURAUD=X": [],
+  "EURAUD=X": [
+   "breakout_20d"
+  ],
   "GBPCHF=X": [],
-  "GC=F": [],
+  "GC=F": [
+   "reclaim_ma20"
+  ],
   "SI=F": []
  }
 }
