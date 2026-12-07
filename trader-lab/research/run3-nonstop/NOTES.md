@@ -491,3 +491,9 @@ Pattern: several effects pass 2012-23 at rnd 95%+ then flip in 2024+, and frozen
 New data: Binance USD-M fundingRate monthly 2019-09..2026-11 (83 files each). Rebuilt bot from bn1h.
 BTC 2019-23: all $20/yr drop $29 -> kept $16/yr drop $9 (skipped trades weaker, +0.69 vs +1.24). 2024+: all $57/yr -> kept $28/yr; the 7 skipped high-funding trades averaged +$11.8 (best ones).
 ETH frozen: same story (2024+ $19 -> $9). Funding filter helps in 2019-23, hurts badly in 2024+. Keep bots unfiltered. Nothing changed on paper.
+
+## B188 (Dec 7 14:25 UTC) Open-interest flush filter (keep only if perp OI fell over prior 24 h) on BTC/ETH_WKND_BAND: FAIL (narrowly), LEAD
+CFTC COT (first choice) blocked: cftc.gov refused by the proxy (not worked around). Used Binance USD-M daily metrics (5-min OI) for the 311 trade days/prior days, 2021-12+.
+BTC 2021-12..23: all n38 $17/yr drop $7 -> kept n20 $16/yr (mean +1.63 vs skipped +0.10). 2024+: all n49 $57/yr drop $65 -> kept n28 $40/yr drop $18 (mean +4.10 vs +2.32).
+ETH frozen: kept mean > all in both eras (1.35 vs 0.89; 2.04 vs 1.61). Fails the pre-registered $/yr >= 90% rule in BTC 2024+ (40 vs 57), so no paper change.
+LEAD: OI-down dips are better per trade in all 4 cells and cut BTC 2024+ drop 65 -> 18. Next (B189): frozen test on ~10 other coins with OI data (no new tuning); if kept-mean > all on most coins, consider an OI-filtered SHADOW variant.
