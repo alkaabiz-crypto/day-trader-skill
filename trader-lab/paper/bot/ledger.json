@@ -39926,44 +39926,152 @@
    "status": "open",
    "setup": "20-hour closing-high breakout",
    "id": "F-noweekend-2026-12-07 03:34Z-DOGE-USD"
+  },
+  {
+   "symbol": "AUDUSD=X",
+   "side": "buy",
+   "entry_est": 0.6585879921913147,
+   "stop": 0.6574673461062568,
+   "target": 0.6608292843614306,
+   "risk_usd": 10.0,
+   "notional_usd": 5876.86,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-07",
+   "opened_at": "2026-12-07 04:34Z",
+   "start_ts": 1796616000,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-07 04:34Z-AUDUSD=X"
+  },
+  {
+   "symbol": "NZDUSD=X",
+   "side": "buy",
+   "entry_est": 0.5380104184150696,
+   "stop": 0.5371442820344653,
+   "target": 0.5397426911762783,
+   "risk_usd": 10.0,
+   "notional_usd": 6211.61,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-07",
+   "opened_at": "2026-12-07 04:34Z",
+   "start_ts": 1796616000,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-07 04:34Z-NZDUSD=X"
+  },
+  {
+   "symbol": "AUDUSD=X",
+   "side": "buy",
+   "entry_est": 0.6585879921913147,
+   "stop": 0.6574673461062568,
+   "target": 0.6608292843614306,
+   "risk_usd": 10.0,
+   "notional_usd": 5876.86,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-07",
+   "opened_at": "2026-12-07 04:34Z",
+   "start_ts": 1796616000,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-btctrend-2026-12-07 04:34Z-AUDUSD=X"
+  },
+  {
+   "symbol": "NZDUSD=X",
+   "side": "buy",
+   "entry_est": 0.5380104184150696,
+   "stop": 0.5371442820344653,
+   "target": 0.5397426911762783,
+   "risk_usd": 10.0,
+   "notional_usd": 6211.61,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-07",
+   "opened_at": "2026-12-07 04:34Z",
+   "start_ts": 1796616000,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-btctrend-2026-12-07 04:34Z-NZDUSD=X"
+  },
+  {
+   "symbol": "AUDUSD=X",
+   "side": "buy",
+   "entry_est": 0.6585879921913147,
+   "stop": 0.6574673461062568,
+   "target": 0.6608292843614306,
+   "risk_usd": 10.0,
+   "notional_usd": 5876.86,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-07",
+   "opened_at": "2026-12-07 04:34Z",
+   "start_ts": 1796616000,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-noweekend-2026-12-07 04:34Z-AUDUSD=X"
+  },
+  {
+   "symbol": "NZDUSD=X",
+   "side": "buy",
+   "entry_est": 0.5380104184150696,
+   "stop": 0.5371442820344653,
+   "target": 0.5397426911762783,
+   "risk_usd": 10.0,
+   "notional_usd": 6211.61,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-07",
+   "opened_at": "2026-12-07 04:34Z",
+   "start_ts": 1796616000,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-noweekend-2026-12-07 04:34Z-NZDUSD=X"
   }
  ],
  "last_fx": {
-  "BTC-USD": [
-   "breakout_20d"
-  ],
-  "ETH-USD": [
-   "breakout_20d"
-  ],
+  "BTC-USD": [],
+  "ETH-USD": [],
   "SOL-USD": [],
   "XRP-USD": [],
   "BNB-USD": [],
-  "DOGE-USD": [
-   "breakout_20d"
-  ],
-  "ADA-USD": [
-   "breakout_20d"
-  ],
-  "AVAX-USD": [
-   "breakout_20d"
-  ],
-  "LINK-USD": [
-   "breakout_20d"
-  ],
-  "LTC-USD": [
-   "breakout_20d"
-  ],
+  "DOGE-USD": [],
+  "ADA-USD": [],
+  "AVAX-USD": [],
+  "LINK-USD": [],
+  "LTC-USD": [],
   "DOT-USD": [],
-  "BCH-USD": [
-   "breakout_20d"
-  ],
+  "BCH-USD": [],
   "EURUSD=X": [],
   "GBPUSD=X": [],
   "USDJPY=X": [],
-  "AUDUSD=X": [],
+  "AUDUSD=X": [
+   "reclaim_ma20"
+  ],
   "USDCAD=X": [],
   "USDCHF=X": [],
-  "NZDUSD=X": [],
+  "NZDUSD=X": [
+   "reclaim_ma20"
+  ],
   "EURJPY=X": [
    "breakout_20d"
   ],
@@ -39971,10 +40079,14 @@
    "breakout_20d"
   ],
   "EURGBP=X": [],
-  "AUDJPY=X": [],
+  "AUDJPY=X": [
+   "breakout_20d"
+  ],
   "EURCHF=X": [],
   "EURAUD=X": [],
-  "GBPCHF=X": [],
+  "GBPCHF=X": [
+   "breakout_20d"
+  ],
   "GC=F": [],
   "SI=F": []
  }
