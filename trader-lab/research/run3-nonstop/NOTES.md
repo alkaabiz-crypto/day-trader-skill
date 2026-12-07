@@ -445,3 +445,7 @@ v2 1-min, dataguard pass. Gold 2012-23 n269 -$19/yr rnd 66%; 2024+ +$51 rnd 83%.
 
 ## B177 (Dec 7 00:45 UTC) Fade the overnight (US-hours) move in the Asian home session (JP225, frozen HK50; |overnight| >= 1%): FAIL
 v2 1-min, dataguard pass. JP225 2012-23 n655 -$19/yr rnd 33%; 2024+ -$10. Frozen HK50 2012-23 -$38/yr rnd 6%; 2024+ -$55. Overnight moves are not reversed in the home session. Nothing on paper.
+
+## B178 (Dec 7 01:50 UTC) Friday-afternoon long / Monday-morning short (US500, frozen UK100): FAIL
+v2 1-min, dataguard pass. US500 Fri 14:00-15:58 long 2012-23 n567 $18/yr t1.92 rnd 99.9% but 2024+ -$12 rnd 41%; frozen UK Fri -$17/yr rnd 4.5%.
+US500 Mon 09:35-11:30 short 2012-23 -$9/yr rnd 45%; 2024+ -$27. UK Mon short -$6/yr. Nothing on paper.
