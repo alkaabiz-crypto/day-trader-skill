@@ -462,3 +462,8 @@ EURUSD 2012-23 n2769 +$12/yr rnd 98% but 2024+ -$45/yr; GBPUSD 2012-23 -$92/yr r
 
 ## B182 (Dec 7 06:00 UTC) FX NY-morning fade of the London move (|03:00->08:00 NY| >= 0.4% -> fade 08:05-11:00): FAIL
 EURUSD 2012-23 n342 +$1/yr rnd 81%; 2024+ n32 ~0. Frozen GBPUSD 2012-23 -$16/yr rnd 8%; 2024+ -$7. Nothing on paper.
+
+## B183 (Dec 7 07:10 UTC) Gotobi Tokyo-fix (long USDJPY 08:00 -> 09:54 Tokyo on 5/10/15/20/25/month-end): FAIL
+New data: histdata USDJPY 2012-Nov 2026 -> prep -> dstfix (203k rows shifted) -> audit_v2 PASS (75 checks). EURJPY frozen = EURUSD x USDJPY.
+USDJPY 2012-23 n879 gross +1.9 bp/trade vs +0.1 bp other days (rnd 100%) but net only $3/yr per $1k; 2024+ n217 -$4/yr rnd 48%. EURJPY 2012-23 +$2/yr rnd 100%; 2024+ -$3.
+The gotobi effect was real but tiny before 2024 and is gone since; costs eat it. Nothing on paper.
