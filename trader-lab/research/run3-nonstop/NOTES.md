@@ -442,3 +442,6 @@ v2 1-min, dataguard pass. US500 2012-23 n138 -$0.06/trade rnd 62% ($-1/yr); 2024
 
 ## B176 (Dec 6 23:45 UTC) Gold Asia-session reversion of the NY move (|08:20->16:50 NY| >= 1% -> fade 19:00 -> 02:00 NY): FAIL
 v2 1-min, dataguard pass. Gold 2012-23 n269 -$19/yr rnd 66%; 2024+ +$51 rnd 83%. Frozen silver 2012-23 -$119/yr rnd 3% (NY moves continue in Asia); 2024+ -$43. Nothing on paper.
+
+## B177 (Dec 7 00:45 UTC) Fade the overnight (US-hours) move in the Asian home session (JP225, frozen HK50; |overnight| >= 1%): FAIL
+v2 1-min, dataguard pass. JP225 2012-23 n655 -$19/yr rnd 33%; 2024+ -$10. Frozen HK50 2012-23 -$38/yr rnd 6%; 2024+ -$55. Overnight moves are not reversed in the home session. Nothing on paper.
