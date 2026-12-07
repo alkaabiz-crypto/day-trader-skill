@@ -39853,9 +39853,14 @@
    "date": "2026-12-07",
    "opened_at": "2026-12-07 02:34Z",
    "start_ts": 1796608800,
-   "status": "open",
+   "status": "closed",
    "setup": "reclaimed the 20-hour average",
-   "id": "F-btctrend-2026-12-07 02:34Z-AUDJPY=X"
+   "id": "F-btctrend-2026-12-07 02:34Z-AUDJPY=X",
+   "entry": 105.792999,
+   "exit": 105.499355,
+   "how": "stop",
+   "pnl_usd": -10.93,
+   "closed_at": "2026-12-07 23:34Z"
   },
   {
    "symbol": "GBPCHF=X",
@@ -40763,9 +40768,14 @@
    "date": "2026-12-07",
    "opened_at": "2026-12-07 11:34Z",
    "start_ts": 1796641200,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-high breakout",
-   "id": "F-btctrend-2026-12-07 11:34Z-EURJPY=X"
+   "id": "F-btctrend-2026-12-07 11:34Z-EURJPY=X",
+   "entry": 174.216995,
+   "exit": 173.990968,
+   "how": "stop",
+   "pnl_usd": -12.26,
+   "closed_at": "2026-12-07 23:34Z"
   },
   {
    "symbol": "EURUSD=X",
@@ -43106,21 +43116,83 @@
    "status": "open",
    "setup": "reclaimed the 20-hour average",
    "id": "F-live-2026-12-07 21:35Z-ADA-USD"
+  },
+  {
+   "symbol": "LTC-USD",
+   "side": "buy",
+   "entry_est": 35.106998443603516,
+   "stop": 34.409070696149556,
+   "target": 36.50285393851144,
+   "risk_usd": 10.0,
+   "notional_usd": 503.02,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-07",
+   "opened_at": "2026-12-07 23:34Z",
+   "start_ts": 1796684400,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-07 23:34Z-LTC-USD"
+  },
+  {
+   "symbol": "AUDJPY=X",
+   "side": "sell",
+   "entry_est": 105.4739990234375,
+   "stop": 105.72096415928432,
+   "target": 104.98006875174386,
+   "risk_usd": 10.0,
+   "notional_usd": 4270.81,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-07",
+   "opened_at": "2026-12-07 23:34Z",
+   "start_ts": 1796684400,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-live-2026-12-07 23:34Z-AUDJPY=X"
+  },
+  {
+   "symbol": "AUDJPY=X",
+   "side": "sell",
+   "entry_est": 105.4739990234375,
+   "stop": 105.72096415928432,
+   "target": 104.98006875174386,
+   "risk_usd": 10.0,
+   "notional_usd": 4270.81,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-07",
+   "opened_at": "2026-12-07 23:34Z",
+   "start_ts": 1796684400,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-btctrend-2026-12-07 23:34Z-AUDJPY=X"
   }
  ],
  "last_fx": {
   "BTC-USD": [],
   "ETH-USD": [],
-  "SOL-USD": [],
+  "SOL-USD": [
+   "breakdown_20h"
+  ],
   "XRP-USD": [],
   "BNB-USD": [],
   "DOGE-USD": [],
-  "ADA-USD": [
-   "reclaim_ma20"
-  ],
+  "ADA-USD": [],
   "AVAX-USD": [],
   "LINK-USD": [],
-  "LTC-USD": [],
+  "LTC-USD": [
+   "reclaim_ma20"
+  ],
   "DOT-USD": [],
   "BCH-USD": [],
   "EURUSD=X": [],
@@ -43133,11 +43205,11 @@
   "EURJPY=X": [],
   "GBPJPY=X": [],
   "EURGBP=X": [],
-  "AUDJPY=X": [],
-  "EURCHF=X": [],
-  "EURAUD=X": [
-   "breakout_20d"
+  "AUDJPY=X": [
+   "breakdown_20h"
   ],
+  "EURCHF=X": [],
+  "EURAUD=X": [],
   "GBPCHF=X": [],
   "GC=F": [],
   "SI=F": []
