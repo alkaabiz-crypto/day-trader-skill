@@ -507,3 +507,8 @@ Verdict: pre-registered gate missed by one coin in 2024+, so no paper change. Ev
 ## B190 (Dec 7 18:25 UTC) Taker sell-pressure filter (taker buy/sell vol ratio < 1 in the hour before entry) on the weekend band dip: FAIL (narrowly)
 BTC kept > all both eras (0.74 vs 0.69; 6.03 vs 3.34). ETH 2021-23 kept 0.44 < all 0.59 -> fails; 2024+ 2.27 > 1.61. Frozen 10 coins: kept > all 7/10 in both eras, pooled 4.63 vs 3.68 and 4.92 vs 4.37.
 Same as B188-189: order-flow/positioning filters improve the dip mildly and consistently but miss the strict gates; they also halve trade count (fewer $ per year). No paper change. WATCH with the OI filter; re-test both frozen mid-2027.
+
+## B191 (Dec 7 20:45 UTC) Oil EIA-report follow-through (Wed |10:29->10:35 NY| >= 0.5% -> with it 10:36-14:25): FAIL
+New data: histdata WTIUSD + BCOUSD -> prep -> dstfix -> audit_v2 PASS (WTI 64 checks incl. daily corr vs Yahoo CL=F; Brent 70; v2/USOIL.npy = link to WTIUSD for Brent's partner check).
+DATA GAP: histdata has NO WTIUSD for 2024-01..2026-05 (empty files); Brent complete.
+WTI 2012-23 n199 -$6/yr rnd 51%; Brent 2012-23 n156 -$8/yr rnd 44%; Brent 2024+ n13. No EIA follow-through. Nothing on paper.
