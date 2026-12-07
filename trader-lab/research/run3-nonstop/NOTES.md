@@ -449,3 +449,6 @@ v2 1-min, dataguard pass. JP225 2012-23 n655 -$19/yr rnd 33%; 2024+ -$10. Frozen
 ## B178 (Dec 7 01:50 UTC) Friday-afternoon long / Monday-morning short (US500, frozen UK100): FAIL
 v2 1-min, dataguard pass. US500 Fri 14:00-15:58 long 2012-23 n567 $18/yr t1.92 rnd 99.9% but 2024+ -$12 rnd 41%; frozen UK Fri -$17/yr rnd 4.5%.
 US500 Mon 09:35-11:30 short 2012-23 -$9/yr rnd 45%; 2024+ -$27. UK Mon short -$6/yr. Nothing on paper.
+
+## B179 (Dec 7 02:55 UTC) Gold quiet-morning (range < 0.4 ATR) midday break, hold to 16:50 NY: FAIL
+v2 1-min, dataguard pass. Quiet mornings rare (51 of ~920 break days). Gold 2012-23 n44 win 34% -$1/yr rnd 64%; 2024+ n7. Frozen silver 2012-23 n33 $6/yr rnd 82%. Same as WIDE_rc: compression breakouts have no edge. Nothing on paper.
