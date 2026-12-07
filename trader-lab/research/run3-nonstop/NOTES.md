@@ -470,3 +470,7 @@ The gotobi effect was real but tiny before 2024 and is gone since; costs eat it.
 
 ## B184 (Dec 7 08:05 UTC) Risk-off/on day -> USDJPY overnight (US500 >= 1% move by 15:00 NY -> trade USDJPY 15:00-20:00 NY): FAIL
 Short leg 2012-23 n203 -$1/yr rnd 80%; 2024+ +$1. Mirror long leg 2012-23 -$3/yr; 2024+ ~0. No overnight yen follow-through after big US days. Nothing on paper.
+
+## B185 (Dec 7 09:05 UTC) WM 16:00 London fix pre-fix drift on non-month-end days (|08:00->15:30| >= 0.3% -> trade with it 15:30-15:59): FAIL
+EURUSD 2012-23 n979 -$3.5/yr (gross +0.6 bp, rnd 96%) ; 2024+ -$10/yr. GBPUSD 2012-23 +$1/yr (gross +1.6 bp, rnd 100%); 2024+ -$14/yr t-2.70.
+A small pre-fix drift existed before 2024 but is below costs and reversed since. Nothing on paper.
