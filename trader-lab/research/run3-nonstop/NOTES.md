@@ -456,3 +456,6 @@ v2 1-min, dataguard pass. Quiet mornings rare (51 of ~920 break days). Gold 2012
 ## B180 (Dec 7 04:05 UTC) London opening-range (08:00-09:00) breakout on FX, hold to 16:00 London: FAIL
 New data: histdata EURUSD + GBPUSD 2012-Nov 2026 (50 files) -> prep -> dstfix (+60 min in 2019+ mismatch weeks, ~204k rows) -> audit_v2 PASS (75 checks each; no Yahoo 2nd source, EURUSD=X unusable). Now in /tmp/claude-0/w/v2.
 EURUSD 2012-23 n2769 -$65/yr t-3.59 rnd 2% (breakouts fade); 2024+ -$9. Frozen GBPUSD 2012-23 +$10/yr rnd 99% but 2024+ -$26. Nothing on paper.
+
+## B181 (Dec 7 05:00 UTC) London opening-range false-break FADE on EURUSD (idea from B180 in-sample), frozen GBPUSD: FAIL
+EURUSD 2012-23 n2769 +$12/yr rnd 98% but 2024+ -$45/yr; GBPUSD 2012-23 -$92/yr rnd 0.7%, 2024+ -$56. Neither follow nor fade of the London range works across pairs and eras. Nothing on paper.
