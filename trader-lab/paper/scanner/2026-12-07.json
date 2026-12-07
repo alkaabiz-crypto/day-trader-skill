@@ -1,0 +1,53 @@
+[
+ {
+  "symbol": "CNP",
+  "side": "buy",
+  "entry_est": 42.19,
+  "stop": 42.05,
+  "target": 42.33,
+  "shares": 23,
+  "max_loss_usd": 3.22,
+  "cost_bps": 2.3,
+  "reward_bps": 33.2,
+  "premarket_hit": true,
+  "or_low": 41.95,
+  "or_high": 42.15,
+  "pct_over": 0.09,
+  "date": "2026-12-07",
+  "decided_at": "09:50"
+ },
+ {
+  "symbol": "TKO",
+  "side": "buy",
+  "entry_est": 211.09,
+  "stop": 209.11,
+  "target": 213.07,
+  "shares": 4,
+  "max_loss_usd": 7.92,
+  "cost_bps": 2.3,
+  "reward_bps": 93.8,
+  "premarket_hit": true,
+  "or_low": 207.41,
+  "or_high": 210.8,
+  "pct_over": 0.14,
+  "date": "2026-12-07",
+  "decided_at": "09:50"
+ },
+ {
+  "symbol": "BNTX",
+  "side": "buy",
+  "entry_est": 96.75,
+  "stop": 95.91,
+  "target": 97.59,
+  "shares": 10,
+  "max_loss_usd": 8.4,
+  "cost_bps": 2.3,
+  "reward_bps": 86.8,
+  "premarket_hit": true,
+  "or_low": 95.24,
+  "or_high": 96.57,
+  "pct_over": 0.2,
+  "date": "2026-12-07",
+  "decided_at": "09:50"
+ }
+]
