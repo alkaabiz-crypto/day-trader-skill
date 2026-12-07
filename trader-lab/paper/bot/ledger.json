@@ -42211,42 +42211,113 @@
    "risk_usd": 7.2,
    "setup": "opening-range breakout",
    "id": "S-fresh-2026-12-07-SBUX"
+  },
+  {
+   "symbol": "GC=F",
+   "side": "sell",
+   "entry_est": 3775.0,
+   "stop": 3804.2714233398438,
+   "target": 3716.4571533203125,
+   "risk_usd": 10.0,
+   "notional_usd": 1289.65,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-07",
+   "opened_at": "2026-12-07 18:34Z",
+   "start_ts": 1796666400,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-live-2026-12-07 18:34Z-GC=F"
+  },
+  {
+   "symbol": "GC=F",
+   "side": "sell",
+   "entry_est": 3775.0,
+   "stop": 3804.2714233398438,
+   "target": 3716.4571533203125,
+   "risk_usd": 10.0,
+   "notional_usd": 1289.65,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-07",
+   "opened_at": "2026-12-07 18:34Z",
+   "start_ts": 1796666400,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-btctrend-2026-12-07 18:34Z-GC=F"
+  },
+  {
+   "symbol": "EURUSD=X",
+   "side": "buy",
+   "entry_est": 1.087311029434204,
+   "stop": 1.0854545448507582,
+   "target": 1.0910239986010961,
+   "risk_usd": 10.0,
+   "notional_usd": 5856.83,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-07",
+   "opened_at": "2026-12-07 18:34Z",
+   "start_ts": 1796666400,
+   "status": "open",
+   "setup": "20-hour closing-high breakout",
+   "id": "F-btctrend-2026-12-07 18:34Z-EURUSD=X"
+  },
+  {
+   "symbol": "GC=F",
+   "side": "sell",
+   "entry_est": 3775.0,
+   "stop": 3804.2714233398438,
+   "target": 3716.4571533203125,
+   "risk_usd": 10.0,
+   "notional_usd": 1289.65,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-07",
+   "opened_at": "2026-12-07 18:34Z",
+   "start_ts": 1796666400,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-noweekend-2026-12-07 18:34Z-GC=F"
   }
  ],
  "last_fx": {
-  "BTC-USD": [
-   "reclaim_ma20"
-  ],
-  "ETH-USD": [
-   "reclaim_ma20"
-  ],
+  "BTC-USD": [],
+  "ETH-USD": [],
   "SOL-USD": [],
   "XRP-USD": [
    "reclaim_ma20"
   ],
   "BNB-USD": [],
-  "DOGE-USD": [
-   "reclaim_ma20"
-  ],
-  "ADA-USD": [
-   "reclaim_ma20"
-  ],
+  "DOGE-USD": [],
+  "ADA-USD": [],
   "AVAX-USD": [],
   "LINK-USD": [],
-  "LTC-USD": [
-   "reclaim_ma20"
-  ],
+  "LTC-USD": [],
   "DOT-USD": [],
-  "BCH-USD": [
+  "BCH-USD": [],
+  "EURUSD=X": [
    "breakout_20d"
   ],
-  "EURUSD=X": [],
   "GBPUSD=X": [],
-  "USDJPY=X": [],
+  "USDJPY=X": [
+   "breakdown_20h"
+  ],
   "AUDUSD=X": [],
   "USDCAD=X": [
-   "breakout_20d",
-   "reclaim_ma20"
+   "breakout_20d"
   ],
   "USDCHF=X": [],
   "NZDUSD=X": [],
@@ -42257,9 +42328,13 @@
    "breakdown_20h"
   ],
   "EURCHF=X": [],
-  "EURAUD=X": [],
+  "EURAUD=X": [
+   "breakout_20d"
+  ],
   "GBPCHF=X": [],
-  "GC=F": [],
+  "GC=F": [
+   "breakdown_20h"
+  ],
   "SI=F": [
    "breakdown_20h"
   ]
