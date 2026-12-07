@@ -2137,3 +2137,33 @@ Running totals (this run): stocks 99,120 universe tests, oil 49,560; plus about 
 and 295 oil. Passed every gate: 0. Queue: credit timing, XLE-on-oil, utilities (XLU/SPY below its 100-day
 average) and copper/gold as single pre-registered forward rules; CPI days once a release calendar is
 reachable; oil term structure from contract months. Research, not financial advice.
+
+### 2026-12-07 (daily run): bots, trial, oil, and utilities and copper/gold as single rules (`single_rules2.py`). FAIL
+
+- **Bot.** Stocks: 348 closed, net $+73.29, 48% won, daily t 0.18 over 9 days (today 40 live trades, net
+  $-92.16, 10 won, in a Nasdaq selloff led by chips after a Micron downgrade; the 15:17 run was missed). The
+  Nov 27 half-day names still wait for the owner's ok on a settle fallback. Crypto/forex: 304 closed, net
+  $+47.55, 39% won, daily t 0.15 over 14 days.
+- **Paper trial.** 9 trading days, 13 shadow trades (today two BUY tickets: QQQ -1.75%, SPY -1.14% by 15:30),
+  net $+13.92, t 1.41, IN PROGRESS. Scanner track (not part of the bar): 25 trades, net $-60.18.
+- **Oil.** DCA ladder WAIT on both (USOIL 135.47, trigger 116.86; UKOIL 58.60, trigger 50.11). MA-cross track:
+  USOIL HOLD (8 of 25), UKOIL FLAT. Oil backtest rerun: 0 pass. Oil candidates passing every gate: 0.
+- **Data.** Tiingo 5-minute store now 2022-11-22 to 2026-12-07 for SPY, QQQ, IWM. All engines rerun; no new
+  pass in lab, hourly, daily, trend or the long store.
+- **New: two single pre-registered rules** from the 2026-12-06 queue, committed before the run, judged after
+  2014 with the single_rules.py bar (alpha t >= 2, 95% of block-shuffled placebos, positive at 2x costs and a
+  one-day delay):
+
+| rule (long SPY, else T-bills) | alpha t | bp/day | placebo | costs x2 t | 1-day delay t | invested | verdict |
+|---|---|---|---|---|---|---|---|
+| utilities: XLU/SPY below its 100-day average | +1.45 | +1.36 | 96% | +1.34 | +1.19 | 59% | FAIL |
+| copper: HG/GC above its 100-day average | +1.68 | +1.52 | 95% | +1.55 | +1.09 | 42% | FAIL |
+
+Reading: both are positive and beat random timing with the same exposure, but neither reaches alpha t 2 after
+2014, so both fail as pre-registered; they stay in the record and are not retuned. Web search for oil
+(term structure): Hanstveit (2012) reports long-WTI-in-backwardation beat passive long 1985-2010; Bessembinder
+(2018, FAJ, "The Roll Yield Myth") warns roll yield is not a return source on its own. The lab already holds
+the EIA WTI curve (contracts 1 and 2, 1983-2024), so the next oil test is a single pre-registered rule: long USO
+when contract 1 > contract 2 (backwardation), else flat, judged after 2014. Running total: passed every gate 0
+(oil 0). Queue: WTI backwardation rule (above); credit timing on the forward ledger; CPI-day test (blocked,
+bls.gov 403); XLE-on-oil forward. Research, not financial advice.
