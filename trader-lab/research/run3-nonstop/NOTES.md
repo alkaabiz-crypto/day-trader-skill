@@ -503,3 +503,7 @@ Binance USD-M daily metrics for 1,492 trade/prior days. $1,000 notional, 10 bp.
 2021-12..23: kept beats all on 9/10 coins; pooled all n360 +$4.28/trade -> kept n233 +$7.31.
 2024+: kept beats all on only 6/10 coins (pre-registered need 7); pooled all n445 +$4.37 -> kept n262 +$5.16.
 Verdict: pre-registered gate missed by one coin in 2024+, so no paper change. Evidence leans positive (pooled better in both eras, 15/20 coin-eras). WATCH: re-test frozen on new data mid-2027; do not re-tune.
+
+## B190 (Dec 7 18:25 UTC) Taker sell-pressure filter (taker buy/sell vol ratio < 1 in the hour before entry) on the weekend band dip: FAIL (narrowly)
+BTC kept > all both eras (0.74 vs 0.69; 6.03 vs 3.34). ETH 2021-23 kept 0.44 < all 0.59 -> fails; 2024+ 2.27 > 1.61. Frozen 10 coins: kept > all 7/10 in both eras, pooled 4.63 vs 3.68 and 4.92 vs 4.37.
+Same as B188-189: order-flow/positioning filters improve the dip mildly and consistently but miss the strict gates; they also halve trade count (fewer $ per year). No paper change. WATCH with the OI filter; re-test both frozen mid-2027.
