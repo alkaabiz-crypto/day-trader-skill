@@ -474,3 +474,15 @@ Short leg 2012-23 n203 -$1/yr rnd 80%; 2024+ +$1. Mirror long leg 2012-23 -$3/yr
 ## B185 (Dec 7 09:05 UTC) WM 16:00 London fix pre-fix drift on non-month-end days (|08:00->15:30| >= 0.3% -> trade with it 15:30-15:59): FAIL
 EURUSD 2012-23 n979 -$3.5/yr (gross +0.6 bp, rnd 96%) ; 2024+ -$10/yr. GBPUSD 2012-23 +$1/yr (gross +1.6 bp, rnd 100%); 2024+ -$14/yr t-2.70.
 A small pre-fix drift existed before 2024 but is below costs and reversed since. Nothing on paper.
+
+## B186 (Dec 7 10:10 UTC) Gold London PM-fix pre-fix drift (|08:00->14:30 London| >= 0.5% -> with it 14:30-14:59): FAIL
+Gold 2012-23 n789 -$56/yr (gross +1 bp vs 3 bp cost) rnd 89%; 2024+ -$49. Frozen silver 2012-23 -$87/yr; 2024+ -$181. Nothing on paper.
+
+## SATURATION SUMMARY B157-B186 (Dec 7): 0 new passers in 30 tests. Closed families (skip in future runs unless new data):
+- Frozen transfers of the US 3-down dip to non-US CFD indices (B164) and of XAU_L10 to silver (B162): US/gold-only effects.
+- Intraday lead-lag / spread reversion: gold-silver (B165), US500-USTEC (B166).
+- Session effects: Asian lunch reversal (B167), Asian overnight fade (B177), European open mispricing (B168), big-gap fade after 30 min (B171), London FX opening range follow AND fade (B180-181), FX NY fade of London (B182).
+- Event/fix flows: gold 08:30 spike (B169), month-end last hour indices (B175), gotobi Tokyo fix (B183, real but < costs, gone 2024+), WM 16:00 fix drift (B185), gold PM fix (B186), risk-off yen overnight (B184).
+- Weekly/calendar intraday: Fri afternoon / Mon morning (B178), gold weekend reversal (B172), gold Asia reversion (B176), quiet-morning breakouts (B179).
+- Watch only: crypto US-open continuation (B170/B173/B174), real since 2024 but thin after alt-coin costs; re-test BTC/ETH-only on new data mid-2027.
+Pattern: several effects pass 2012-23 at rnd 95%+ then flip in 2024+, and frozen markets rarely agree. Pace slowed to every 2 hours; next runs should prefer genuinely new data (new instruments, order-book/volume, fundamentals) over new rules on the same bars.
