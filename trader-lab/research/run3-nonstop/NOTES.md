@@ -459,3 +459,6 @@ EURUSD 2012-23 n2769 -$65/yr t-3.59 rnd 2% (breakouts fade); 2024+ -$9. Frozen G
 
 ## B181 (Dec 7 05:00 UTC) London opening-range false-break FADE on EURUSD (idea from B180 in-sample), frozen GBPUSD: FAIL
 EURUSD 2012-23 n2769 +$12/yr rnd 98% but 2024+ -$45/yr; GBPUSD 2012-23 -$92/yr rnd 0.7%, 2024+ -$56. Neither follow nor fade of the London range works across pairs and eras. Nothing on paper.
+
+## B182 (Dec 7 06:00 UTC) FX NY-morning fade of the London move (|03:00->08:00 NY| >= 0.4% -> fade 08:05-11:00): FAIL
+EURUSD 2012-23 n342 +$1/yr rnd 81%; 2024+ n32 ~0. Frozen GBPUSD 2012-23 -$16/yr rnd 8%; 2024+ -$7. Nothing on paper.
