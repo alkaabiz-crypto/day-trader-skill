@@ -452,3 +452,7 @@ US500 Mon 09:35-11:30 short 2012-23 -$9/yr rnd 45%; 2024+ -$27. UK Mon short -$6
 
 ## B179 (Dec 7 02:55 UTC) Gold quiet-morning (range < 0.4 ATR) midday break, hold to 16:50 NY: FAIL
 v2 1-min, dataguard pass. Quiet mornings rare (51 of ~920 break days). Gold 2012-23 n44 win 34% -$1/yr rnd 64%; 2024+ n7. Frozen silver 2012-23 n33 $6/yr rnd 82%. Same as WIDE_rc: compression breakouts have no edge. Nothing on paper.
+
+## B180 (Dec 7 04:05 UTC) London opening-range (08:00-09:00) breakout on FX, hold to 16:00 London: FAIL
+New data: histdata EURUSD + GBPUSD 2012-Nov 2026 (50 files) -> prep -> dstfix (+60 min in 2019+ mismatch weeks, ~204k rows) -> audit_v2 PASS (75 checks each; no Yahoo 2nd source, EURUSD=X unusable). Now in /tmp/claude-0/w/v2.
+EURUSD 2012-23 n2769 -$65/yr t-3.59 rnd 2% (breakouts fade); 2024+ -$9. Frozen GBPUSD 2012-23 +$10/yr rnd 99% but 2024+ -$26. Nothing on paper.
