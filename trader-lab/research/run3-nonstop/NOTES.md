@@ -497,3 +497,9 @@ CFTC COT (first choice) blocked: cftc.gov refused by the proxy (not worked aroun
 BTC 2021-12..23: all n38 $17/yr drop $7 -> kept n20 $16/yr (mean +1.63 vs skipped +0.10). 2024+: all n49 $57/yr drop $65 -> kept n28 $40/yr drop $18 (mean +4.10 vs +2.32).
 ETH frozen: kept mean > all in both eras (1.35 vs 0.89; 2.04 vs 1.61). Fails the pre-registered $/yr >= 90% rule in BTC 2024+ (40 vs 57), so no paper change.
 LEAD: OI-down dips are better per trade in all 4 cells and cut BTC 2024+ drop 65 -> 18. Next (B189): frozen test on ~10 other coins with OI data (no new tuning); if kept-mean > all on most coins, consider an OI-filtered SHADOW variant.
+
+## B189 (Dec 7 16:25 UTC) FROZEN B188 OI-flush filter on 10 other coins (SOL DOGE AVAX DOT ATOM ETC XLM TRX FIL NEAR): FAIL (narrowly)
+Binance USD-M daily metrics for 1,492 trade/prior days. $1,000 notional, 10 bp.
+2021-12..23: kept beats all on 9/10 coins; pooled all n360 +$4.28/trade -> kept n233 +$7.31.
+2024+: kept beats all on only 6/10 coins (pre-registered need 7); pooled all n445 +$4.37 -> kept n262 +$5.16.
+Verdict: pre-registered gate missed by one coin in 2024+, so no paper change. Evidence leans positive (pooled better in both eras, 15/20 coin-eras). WATCH: re-test frozen on new data mid-2027; do not re-tune.
