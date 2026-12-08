@@ -527,3 +527,9 @@ histdata ETXEUR has data only Jan 2012-Feb 2019 (17 of 25 files empty), last pri
 New data: histdata AUDUSD + USDCAD 2012-Nov 2026 -> prep -> dstfix -> audit_v2 PASS (31/29 checks).
 2012-23: AUDUSD -$3/yr, USDCAD +$17 t3.17, EURUSD -$1, GBPUSD +$1, USDJPY +$16 t2.10 (2/5 clearly positive; need 4). Pooled n914 +$0.36/trade rnd 94.6%; 2024+ pooled +$0.39 rnd 55%.
 Note: USD-long pairs (USDCAD, USDJPY; also existing paper bots USDJPY_DN3 and USDCAD_RSI2) carry it; it is a USD-dip effect, not a general FX one. Nothing new on paper.
+
+## B196 (Dec 8 06:45 UTC) FROZEN "USD-dip 3-down" (buy USD after 3 USD-down 17:00 NY closes) on unseen USDCHF + NZDUSD-inverted: FAIL
+New data: histdata USDCHF + NZDUSD 2012-Nov 2026 -> prep -> dstfix -> audit_v2 PASS (31/30).
+USDCHF 2012-23 -$6/yr (fails "both positive"); NZDUSD-inv +$14 t1.71. Pooled 2012-23 rnd 63%; 2024+ +$0.33/trade rnd 57%.
+Extra unseen legs (inverted EUR/GBP/AUD): 2012-23 all mildly positive (t 0.5-1.5) but 2024+ mixed. B195's USDCAD/USDJPY strength does not generalise to a USD-dip rule. Nothing on paper.
+v2 FX now: EURUSD GBPUSD USDJPY AUDUSD USDCAD USDCHF NZDUSD.
