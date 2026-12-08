@@ -537,3 +537,8 @@ v2 FX now: EURUSD GBPUSD USDJPY AUDUSD USDCAD USDCHF NZDUSD.
 ## B197 (Dec 8 08:45 UTC) Cross-sectional FX 1-day reversal (7 majors vs USD; buy worst, sell best, hold 1 day): FAIL
 v2 CFD 1-min, all 7 pass audit_v2. 2012-17 -$53/yr t-2.36; 2018-23 -$76/yr t-4.29; 2024+ -$72/yr t-2.84; rnd 74% (random pairs also lose costs; gross ~0).
 Daily FX cross-sectional reversal is absent; 6 fills a day of cost bury it. Closes the FX ranking family (with RANK bots). Nothing on paper.
+
+## B198 (Dec 8 10:50 UTC) Perp-discount filter (premium index < 0 at entry) on the weekend band dip: FAIL (clearly)
+New data: Binance USD-M premiumIndexKlines 1h, 12 coins 2021-11..2026-11 (61 files each).
+Kept trades are WORSE everywhere: BTC 0.58 vs 0.91 and 1.76 vs 3.34; ETH 0.83 vs 0.89 and 0.60 vs 1.61; frozen 10 coins kept>all only 2/10 in both eras (pooled 3.17 vs 4.29, 3.19 vs 4.37).
+Most dips already trade at a perp discount; the few with a premium do better. Opposite of the forced-selling idea. Nothing on paper.
