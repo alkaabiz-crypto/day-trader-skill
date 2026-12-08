@@ -533,3 +533,7 @@ New data: histdata USDCHF + NZDUSD 2012-Nov 2026 -> prep -> dstfix -> audit_v2 P
 USDCHF 2012-23 -$6/yr (fails "both positive"); NZDUSD-inv +$14 t1.71. Pooled 2012-23 rnd 63%; 2024+ +$0.33/trade rnd 57%.
 Extra unseen legs (inverted EUR/GBP/AUD): 2012-23 all mildly positive (t 0.5-1.5) but 2024+ mixed. B195's USDCAD/USDJPY strength does not generalise to a USD-dip rule. Nothing on paper.
 v2 FX now: EURUSD GBPUSD USDJPY AUDUSD USDCAD USDCHF NZDUSD.
+
+## B197 (Dec 8 08:45 UTC) Cross-sectional FX 1-day reversal (7 majors vs USD; buy worst, sell best, hold 1 day): FAIL
+v2 CFD 1-min, all 7 pass audit_v2. 2012-17 -$53/yr t-2.36; 2018-23 -$76/yr t-4.29; 2024+ -$72/yr t-2.84; rnd 74% (random pairs also lose costs; gross ~0).
+Daily FX cross-sectional reversal is absent; 6 fills a day of cost bury it. Closes the FX ranking family (with RANK bots). Nothing on paper.
