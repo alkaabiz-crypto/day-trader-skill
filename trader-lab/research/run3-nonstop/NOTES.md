@@ -519,3 +519,6 @@ v2 daily 16:50 NY closes, both pass audit_v2. 2012-17 n58 win 59% -$7.5/yr; 2018
 ## B193 (Dec 8 00:25 UTC) UKOIL_L10 exact paper rules on histdata Brent CFD fills: already verified, HOLDS (lookup, no new run)
 dstfix/results/compare.txt (exact bot GLN10HF, after both DST fixes): $36/yr 2012-23, $102/yr 2024+, drop $126/$145, win 93/96%, n 112/26 -> PASS. UKOIL_L10 stays Shadow as set.
 A frozen WTI check is not possible for 2024+ (no histdata WTI Jan 2024-May 2026) and B162 showed the base 1-order form is not where these L10 bots' edge comes from, so it was skipped.
+
+## B194 (Dec 8 02:30 UTC) Frozen 3-down on Euro Stoxx 50 (histdata ETXEUR): NOT RUN - data unusable
+histdata ETXEUR has data only Jan 2012-Feb 2019 (17 of 25 files empty), last price ~9,009 (Euro Stoxx 50 is ~3,000-5,000: wrong instrument or scale), and audit_v2 FAILS (autumn 2013 open spike fits +60 min). Not used. ETXEUR blocked.
