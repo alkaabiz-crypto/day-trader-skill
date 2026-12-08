@@ -515,3 +515,7 @@ WTI 2012-23 n199 -$6/yr rnd 51%; Brent 2012-23 n156 -$8/yr rnd 44%; Brent 2024+ 
 
 ## B192 (Dec 7 22:30 UTC) Brent-WTI spread mean reversion (20-day z >= 2, exit |z| < 0.5 or 10 days, $500 per leg): FAIL
 v2 daily 16:50 NY closes, both pass audit_v2. 2012-17 n58 win 59% -$7.5/yr; 2018-23 n50 win 64% +$0.3/yr; full rnd 65%. Spread reverts often but costs on 4 fills eat it. Nothing on paper (and no WTI 2024+ data anyway).
+
+## B193 (Dec 8 00:25 UTC) UKOIL_L10 exact paper rules on histdata Brent CFD fills: already verified, HOLDS (lookup, no new run)
+dstfix/results/compare.txt (exact bot GLN10HF, after both DST fixes): $36/yr 2012-23, $102/yr 2024+, drop $126/$145, win 93/96%, n 112/26 -> PASS. UKOIL_L10 stays Shadow as set.
+A frozen WTI check is not possible for 2024+ (no histdata WTI Jan 2024-May 2026) and B162 showed the base 1-order form is not where these L10 bots' edge comes from, so it was skipped.
