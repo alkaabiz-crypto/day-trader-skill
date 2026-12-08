@@ -522,3 +522,8 @@ A frozen WTI check is not possible for 2024+ (no histdata WTI Jan 2024-May 2026)
 
 ## B194 (Dec 8 02:30 UTC) Frozen 3-down on Euro Stoxx 50 (histdata ETXEUR): NOT RUN - data unusable
 histdata ETXEUR has data only Jan 2012-Feb 2019 (17 of 25 files empty), last price ~9,009 (Euro Stoxx 50 is ~3,000-5,000: wrong instrument or scale), and audit_v2 FAILS (autumn 2013 open spike fits +60 min). Not used. ETXEUR blocked.
+
+## B195 (Dec 8 04:45 UTC) FROZEN 3-down on FX daily (17:00 NY closes, buy 17:10, exit first up close), 5 pairs: FAIL
+New data: histdata AUDUSD + USDCAD 2012-Nov 2026 -> prep -> dstfix -> audit_v2 PASS (31/29 checks).
+2012-23: AUDUSD -$3/yr, USDCAD +$17 t3.17, EURUSD -$1, GBPUSD +$1, USDJPY +$16 t2.10 (2/5 clearly positive; need 4). Pooled n914 +$0.36/trade rnd 94.6%; 2024+ pooled +$0.39 rnd 55%.
+Note: USD-long pairs (USDCAD, USDJPY; also existing paper bots USDJPY_DN3 and USDCAD_RSI2) carry it; it is a USD-dip effect, not a general FX one. Nothing new on paper.
