@@ -43846,18 +43846,34 @@
    "status": "open",
    "setup": "reclaimed the 20-hour average",
    "id": "F-noweekend-2026-12-08 06:34Z-AUDJPY=X"
+  },
+  {
+   "symbol": "EURGBP=X",
+   "side": "sell",
+   "entry_est": 0.8358700275421143,
+   "stop": 0.8365493097475597,
+   "target": 0.8345114631312234,
+   "risk_usd": 10.0,
+   "notional_usd": 12305.2,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-08",
+   "opened_at": "2026-12-08 08:34Z",
+   "start_ts": 1796716800,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-noweekend-2026-12-08 08:34Z-EURGBP=X"
   }
  ],
  "last_fx": {
-  "BTC-USD": [
-   "reclaim_ma20"
-  ],
+  "BTC-USD": [],
   "ETH-USD": [],
   "SOL-USD": [],
   "XRP-USD": [],
-  "BNB-USD": [
-   "reclaim_ma20"
-  ],
+  "BNB-USD": [],
   "DOGE-USD": [],
   "ADA-USD": [],
   "AVAX-USD": [],
@@ -43865,30 +43881,28 @@
   "LTC-USD": [],
   "DOT-USD": [],
   "BCH-USD": [
-   "reclaim_ma20"
+   "breakout_20d"
   ],
   "EURUSD=X": [],
   "GBPUSD=X": [
-   "breakdown_20h"
-  ],
-  "USDJPY=X": [
-   "breakout_20d"
-  ],
-  "AUDUSD=X": [
-   "oversold_bounce"
-  ],
-  "USDCAD=X": [],
-  "USDCHF=X": [],
-  "NZDUSD=X": [
    "reclaim_ma20"
   ],
-  "EURJPY=X": [
+  "USDJPY=X": [],
+  "AUDUSD=X": [
+   "reclaim_ma20"
+  ],
+  "USDCAD=X": [],
+  "USDCHF=X": [
    "breakout_20d"
   ],
+  "NZDUSD=X": [],
+  "EURJPY=X": [],
   "GBPJPY=X": [
    "breakout_20d"
   ],
-  "EURGBP=X": [],
+  "EURGBP=X": [
+   "breakdown_20h"
+  ],
   "AUDJPY=X": [
    "reclaim_ma20"
   ],
