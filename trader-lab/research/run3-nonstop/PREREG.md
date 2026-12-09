@@ -571,3 +571,8 @@ Placebo: 3 random coins same days (1000 draws). Pass = all eras mean/day > 0 AND
 ## B201 (Dec 9 17:15 UTC) Cross-sectional crypto 1-day MOMENTUM, long-only (opposite side of B200 lead)
 Each day 00:00 UTC buy the BEST 3 of the 18 bn1h coins by prior-24h return, hold 24 h, 10 bp per side per leg. Eras 2019-21, 2022-23, 2024+. Placebo: 3 random coins same days (200 draws).
 Pass = all three eras mean/day > market (equal-weight all coins) AND mean > 0 in 2022-23 and 2024+ AND full rnd >= 95%. Frozen check: same rule on the 15 extra coins in b174d (2024+ only), pass = mean > market and rnd >= 95%. Single rule, no tuning.
+
+## B202 (Dec 9 19:20 UTC) Weekend BTC move -> Monday US500 cash session (new cross-asset lead: crypto trades while stocks are shut)
+BTC weekend return = close Sun 21:00 UTC / close Fri 21:00 UTC - 1 (Binance 1h). Monday US500 (histdata SPXUSD v2, audit passed) buy/sell 09:35 NY -> 15:55 NY, direction = sign of BTC weekend return, only when |BTC weekend| >= its trailing-52-week median |weekend|. 0.14 lot-equivalent $ at today's price, cost 0.4 pt spread. Skip Feb-Jul 2023 Mondays.
+Eras 2018-2023 (2012-17 not possible: BTC futures-free Binance starts 2017-08 so 2018-23), 2024+. Placebo: same count, same direction share, random Mondays-not-selected (1000 draws). Frozen follow-up on USTEC (NSXUSD) with identical rule.
+Pass = 2018-23 rnd >= 95% AND 2024+ mean > 0 AND USTEC frozen mean > 0 in both eras.

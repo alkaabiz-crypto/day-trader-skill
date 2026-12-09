@@ -554,3 +554,6 @@ Mean/day 2019-21 +0.10% (rnd 6%), 2022-23 -0.27%, 2024+ -0.18%; full rnd 4% (wor
 
 ## B201 (Dec 9) Cross-sectional crypto 1-day momentum (buy best 3 of 18 coins, hold 24 h, 10 bp/side): FAIL
 Mean/day 2019-21 +0.27% (rnd 80%), 2022-23 -0.23% (rnd 48%), 2024+ +0.03% (rnd 100%, but mostly beating a falling market, ~$112/yr per $1k); full rnd 99% driven by 2019-21 and 2024+ only. Frozen 15 new coins 2024+: -0.19%/day, rnd 45% -> does not transfer. Fails 2022-23 gate and frozen gate. Cross-sectional daily crypto rules (B200 reversal, B201 momentum) closed. Nothing on paper.
+
+## B202 (Dec 9) Weekend BTC move -> Monday US500/USTEC cash session (09:35-15:55 NY, trade with BTC weekend sign when move >= trailing median): FAIL
+audit_v2 guard passed for SPXUSD/NSXUSD. US500 2018-23 n99 -$0.10/trade (win 54%, rnd 44%), 2024+ n69 -$1.09 (rnd 7%). USTEC 2018-23 -$0.17 (rnd 36%), 2024+ -$0.63 (rnd 20%). Crypto weekend moves carry no information for Monday stocks. Nothing on paper.
