@@ -581,3 +581,7 @@ Pass = 2018-23 rnd >= 95% AND 2024+ mean > 0 AND USTEC frozen mean > 0 in both e
 Gap = first bar open at/after Sun 17:00 NY vs last close of Fri at 17:00 NY. Trade only if |gap| >= 0.5 x median |Mon-Fri 17:00-to-17:00 daily move| of the prior 20 days. Fade the gap at the Sunday open price, exit at gap fill (price crosses the Fri close) or Mon 17:00 NY, whichever first; stop at 2x gap. Cost 3 bp round trip (weekend-open spread wide), $1,000 notional, skip Feb-Jul 2023.
 Main: EURUSD GBPUSD USDJPY AUDUSD; frozen: USDCAD USDCHF NZDUSD. Eras 2012-23 and 2024+. Placebo: random weeks, same direction share (1000 draws).
 Pass = main pooled 2012-23 rnd >= 95% AND 2024+ mean > 0 AND frozen pooled 2012-23 mean > 0 and 2024+ mean > 0.
+
+## B204 (Dec 9 23:35 UTC) Gold fixed-time-window drift: selected on 2012-17, frozen on 2018-23 and 2024+
+XAUUSD (v2 1-min, UTC). For every 4-hour window starting on a whole UTC hour (24 windows, long and short), entry 5 minutes AFTER the window start (close of minute 5), exit at the close 4 h after the start, weekdays only, skip Feb-Jul 2023. Cost $0.40/oz (2x the $0.20 Exness spread). Select the single best (window, direction) by mean $/trade on 2012-17.
+Pass = selected rule mean > 0 in BOTH 2018-23 and 2024+ AND 2018-23 rnd >= 95% vs random 4-hour windows same direction AND XAGUSD frozen (same window/direction, cost 0.03 USD/oz... scaled as 3 bp) mean > 0 in 2018-23 and 2024+. Winner's-curse caveat: 48 candidates, only the 2012-17 winner is carried forward.
