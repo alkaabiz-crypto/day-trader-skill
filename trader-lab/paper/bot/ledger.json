@@ -46749,23 +46749,15 @@
   "SOL-USD": [],
   "XRP-USD": [],
   "BNB-USD": [],
-  "DOGE-USD": [
-   "reclaim_ma20"
-  ],
+  "DOGE-USD": [],
   "ADA-USD": [],
   "AVAX-USD": [],
   "LINK-USD": [],
   "LTC-USD": [],
   "DOT-USD": [],
-  "BCH-USD": [
-   "reclaim_ma20"
-  ],
-  "EURUSD=X": [
-   "breakout_20d"
-  ],
-  "GBPUSD=X": [
-   "breakout_20d"
-  ],
+  "BCH-USD": [],
+  "EURUSD=X": [],
+  "GBPUSD=X": [],
   "USDJPY=X": [],
   "AUDUSD=X": [],
   "USDCAD=X": [],
@@ -46775,23 +46767,13 @@
   "NZDUSD=X": [],
   "EURJPY=X": [],
   "GBPJPY=X": [],
-  "EURGBP=X": [
-   "reclaim_ma20"
-  ],
+  "EURGBP=X": [],
   "AUDJPY=X": [],
-  "EURCHF=X": [
-   "reclaim_ma20"
-  ],
+  "EURCHF=X": [],
   "EURAUD=X": [],
-  "GBPCHF=X": [
-   "reclaim_ma20"
-  ],
-  "GC=F": [
-   "breakout_20d",
-   "overbought"
-  ],
+  "GBPCHF=X": [],
+  "GC=F": [],
   "SI=F": [
-   "breakout_20d",
    "overbought"
   ]
  }
