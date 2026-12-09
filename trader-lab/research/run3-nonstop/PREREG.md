@@ -563,3 +563,7 @@ Pass = kept mean > all for BTC and ETH in both eras AND >= 7/10 frozen coins in 
 Weekday (Mon-Fri UTC) hourly close < SMA20 - 2 sd and > SMA200, exit 12 bars later; keep only if perp OI at entry < OI 24 h earlier (Binance USD-M daily metrics, downloaded only for trade days and the prior day).
 Main BTC (0.01, 1.3 bp) + ETH (0.1, 2.5 bp); frozen 10 coins as B189 ($1,000, 10 bp). Eras 2021-12..23 and 2024+.
 Pass = kept mean > 0 AND kept mean > all mean for BTC and ETH in both eras AND >= 7/10 frozen coins kept > all in both eras AND pooled frozen kept mean > 0 in both eras. (Plain weekday band dip was already failed in XFER_band; this asks whether OI-down rescues it.)
+
+## B200 (Dec 9 15:15 UTC) Cross-sectional crypto 1-day reversal, long-only, 18 Binance spot coins (bn1h)
+Each day 00:00 UTC rank coins by prior-24h return; buy the worst 3 equal weight ($333 each), hold 24 h. Cost 10 bp per side per leg. Eras 2019-2021, 2022-23, 2024+ (coins only enter when data exists).
+Placebo: 3 random coins same days (1000 draws). Pass = all eras mean/day > 0 AND full-sample rnd >= 95% vs random 3 coins. Single rule, no tuning. Also report the market (equal-weight all coins) as baseline.
