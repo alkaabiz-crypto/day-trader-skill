@@ -551,3 +551,6 @@ The plain weekday dip loses; OI-down only makes it lose less. Weekend effect sta
 
 ## B200 (Dec 9) Cross-sectional crypto 1-day reversal (buy worst 3 of 18 coins, hold 24 h, 10 bp/side): FAIL
 Mean/day 2019-21 +0.10% (rnd 6%), 2022-23 -0.27%, 2024+ -0.18%; full rnd 4% (worse than random coins). Losers keep losing: the opposite side (buy best 3 = momentum) is only a LEAD, not tested (single pre-registered rule; would need its own pre-reg B201 with frozen eras and cost of 18-coin spot being long-only/halal-clean). Nothing on paper.
+
+## B201 (Dec 9) Cross-sectional crypto 1-day momentum (buy best 3 of 18 coins, hold 24 h, 10 bp/side): FAIL
+Mean/day 2019-21 +0.27% (rnd 80%), 2022-23 -0.23% (rnd 48%), 2024+ +0.03% (rnd 100%, but mostly beating a falling market, ~$112/yr per $1k); full rnd 99% driven by 2019-21 and 2024+ only. Frozen 15 new coins 2024+: -0.19%/day, rnd 45% -> does not transfer. Fails 2022-23 gate and frozen gate. Cross-sectional daily crypto rules (B200 reversal, B201 momentum) closed. Nothing on paper.

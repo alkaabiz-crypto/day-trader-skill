@@ -567,3 +567,7 @@ Pass = kept mean > 0 AND kept mean > all mean for BTC and ETH in both eras AND >
 ## B200 (Dec 9 15:15 UTC) Cross-sectional crypto 1-day reversal, long-only, 18 Binance spot coins (bn1h)
 Each day 00:00 UTC rank coins by prior-24h return; buy the worst 3 equal weight ($333 each), hold 24 h. Cost 10 bp per side per leg. Eras 2019-2021, 2022-23, 2024+ (coins only enter when data exists).
 Placebo: 3 random coins same days (1000 draws). Pass = all eras mean/day > 0 AND full-sample rnd >= 95% vs random 3 coins. Single rule, no tuning. Also report the market (equal-weight all coins) as baseline.
+
+## B201 (Dec 9 17:15 UTC) Cross-sectional crypto 1-day MOMENTUM, long-only (opposite side of B200 lead)
+Each day 00:00 UTC buy the BEST 3 of the 18 bn1h coins by prior-24h return, hold 24 h, 10 bp per side per leg. Eras 2019-21, 2022-23, 2024+. Placebo: 3 random coins same days (200 draws).
+Pass = all three eras mean/day > market (equal-weight all coins) AND mean > 0 in 2022-23 and 2024+ AND full rnd >= 95%. Frozen check: same rule on the 15 extra coins in b174d (2024+ only), pass = mean > market and rnd >= 95%. Single rule, no tuning.
