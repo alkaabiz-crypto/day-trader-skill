@@ -1,0 +1,38 @@
+BTCUSDT oi coverage 1.00
+ 2021-12 ALL n99 $-76/yr mean-1.59 drop$-162 | KEEP(OI down) n56 $-26/yr mean-0.96 drop$-65 | SKIP n43 mean-2.40
+ 2024 ALL n126 $-59/yr mean-1.34 drop$-241 | KEEP(OI down) n70 $3/yr mean0.10 drop$-171 | SKIP n56 mean-3.14
+ETHUSDT oi coverage 1.00
+ 2021-12 ALL n98 $-49/yr mean-1.04 drop$-117 | KEEP(OI down) n64 $-37/yr mean-1.21 drop$-86 | SKIP n34 mean-0.73
+ 2024 ALL n123 $-28/yr mean-0.65 drop$-145 | KEEP(OI down) n71 $-14/yr mean-0.58 drop$-114 | SKIP n52 mean-0.74
+SOLUSDT oi coverage 1.00
+ 2021-12 ALL n90 $-102/yr mean-2.35 drop$-556 | KEEP(OI down) n61 $-111/yr mean-3.80 drop$-393 | SKIP n29 mean0.68
+ 2024 ALL n113 $-12/yr mean-0.30 drop$-375 | KEEP(OI down) n69 $10/yr mean0.41 drop$-244 | SKIP n44 mean-1.41
+DOGEUSDT oi coverage 1.00
+ 2021-12 ALL n70 $-4/yr mean-0.12 drop$-246 | KEEP(OI down) n36 $-64/yr mean-3.69 drop$-270 | SKIP n34 mean3.66
+ 2024 ALL n95 $-119/yr mean-3.56 drop$-471 | KEEP(OI down) n55 $-90/yr mean-4.65 drop$-383 | SKIP n40 mean-2.06
+AVAXUSDT oi coverage 1.00
+ 2021-12 ALL n77 $-20/yr mean-0.54 drop$-168 | KEEP(OI down) n46 $98/yr mean4.45 drop$-115 | SKIP n31 mean-7.95
+ 2024 ALL n116 $-114/yr mean-2.79 drop$-572 | KEEP(OI down) n70 $-5/yr mean-0.20 drop$-218 | SKIP n46 mean-6.74
+DOTUSDT oi coverage 1.00
+ 2021-12 ALL n82 $-165/yr mean-4.19 drop$-496 | KEEP(OI down) n47 $-29/yr mean-1.28 drop$-157 | SKIP n35 mean-8.10
+ 2024 ALL n96 $-63/yr mean-1.86 drop$-435 | KEEP(OI down) n47 $-54/yr mean-3.29 drop$-267 | SKIP n49 mean-0.49
+ATOMUSDT oi coverage 1.00
+ 2021-12 ALL n84 $193/yr mean4.78 drop$-200 | KEEP(OI down) n59 $182/yr mean6.42 drop$-177 | SKIP n25 mean0.91
+ 2024 ALL n97 $30/yr mean0.89 drop$-221 | KEEP(OI down) n61 $85/yr mean3.96 drop$-222 | SKIP n36 mean-4.30
+ETCUSDT oi coverage 1.00
+ 2021-12 ALL n71 $-18/yr mean-0.52 drop$-300 | KEEP(OI down) n55 $-28/yr mean-1.06 drop$-331 | SKIP n16 mean1.35
+ 2024 ALL n102 $128/yr mean3.59 drop$-580 | KEEP(OI down) n53 $58/yr mean3.11 drop$-385 | SKIP n49 mean4.11
+XLMUSDT oi coverage 1.00
+ 2021-12 ALL n65 $31/yr mean1.00 drop$-108 | KEEP(OI down) n39 $38/yr mean2.03 drop$-99 | SKIP n26 mean-0.56
+ 2024 ALL n86 $-105/yr mean-3.47 drop$-482 | KEEP(OI down) n53 $-19/yr mean-1.04 drop$-273 | SKIP n33 mean-7.37
+TRXUSDT oi coverage 1.00
+ 2021-12 ALL n94 $-96/yr mean-2.11 drop$-265 | KEEP(OI down) n51 $29/yr mean1.19 drop$-88 | SKIP n43 mean-6.04
+ 2024 ALL n134 $-8/yr mean-0.16 drop$-201 | KEEP(OI down) n73 $-38/yr mean-1.50 drop$-155 | SKIP n61 mean1.44
+FILUSDT oi coverage 1.00
+ 2021-12 ALL n72 $-45/yr mean-1.31 drop$-281 | KEEP(OI down) n52 $49/yr mean1.98 drop$-171 | SKIP n20 mean-9.85
+ 2024 ALL n90 $-84/yr mean-2.66 drop$-346 | KEEP(OI down) n51 $-72/yr mean-4.01 drop$-256 | SKIP n39 mean-0.90
+NEARUSDT oi coverage 1.00
+ 2021-12 ALL n76 $-69/yr mean-1.89 drop$-426 | KEEP(OI down) n52 $-106/yr mean-4.23 drop$-275 | SKIP n24 mean3.18
+ 2024 ALL n91 $-153/yr mean-4.78 drop$-706 | KEEP(OI down) n54 $-99/yr mean-5.24 drop$-416 | SKIP n37 mean-4.11
+POOLED 2021-12 coins kept>all 6/10 | all n781 mean-0.78 | kept n498 mean0.25
+POOLED 2024 coins kept>all 4/10 | all n1020 mean-1.39 | kept n586 mean-1.09

@@ -542,3 +542,9 @@ Daily FX cross-sectional reversal is absent; 6 fills a day of cost bury it. Clos
 New data: Binance USD-M premiumIndexKlines 1h, 12 coins 2021-11..2026-11 (61 files each).
 Kept trades are WORSE everywhere: BTC 0.58 vs 0.91 and 1.76 vs 3.34; ETH 0.83 vs 0.89 and 0.60 vs 1.61; frozen 10 coins kept>all only 2/10 in both eras (pooled 3.17 vs 4.29, 3.19 vs 4.37).
 Most dips already trade at a perp discount; the few with a premium do better. Opposite of the forced-selling idea. Nothing on paper.
+
+## B199 (Dec 9) WEEKDAY OI-flush band dip: FAIL
+Weekday hourly band dip (close < SMA20-2sd, > SMA200, exit 12h), keep only if perp OI fell over 24 h. Metrics downloaded for trade days only (OI coverage 100%).
+BTC: all -$76/yr (2021-23), -$59/yr (2024+); kept (OI down) -$26/yr and +$3/yr (mean +0.10, drop $171). ETH kept -$37/yr and -$14/yr (worse than all in 2021-23).
+Frozen 10 coins: kept beat all on 6/10 (2021-23) and 4/10 (2024+); pooled kept mean +0.25 then -1.09.
+The plain weekday dip loses; OI-down only makes it lose less. Weekend effect stays weekend-only. OI filter family: closed for weekdays.
