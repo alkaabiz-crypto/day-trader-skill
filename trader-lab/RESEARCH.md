@@ -2167,3 +2167,12 @@ the EIA WTI curve (contracts 1 and 2, 1983-2024), so the next oil test is a sing
 when contract 1 > contract 2 (backwardation), else flat, judged after 2014. Running total: passed every gate 0
 (oil 0). Queue: WTI backwardation rule (above); credit timing on the forward ledger; CPI-day test (blocked,
 bls.gov 403); XLE-on-oil forward. Research, not financial advice.
+
+## 2026-12-09: first forward FOMC event for B4 H2 (pre-FOMC drift). Verdict unchanged: H2 PASS on history
+
+The first scheduled announcement after the 2026-11-24 freeze was today. Forward H2 (SPY close the day before to
+the open of FOMC day): 1 event, -31.5 bp, so the first forward event lost. One event says nothing yet. With
+today added to the history, 2012-on is 119 events, +13.3 bp, t 3.44, placebo p 0.018, still PASS; H1 still
+FAIL. The paper fed book did not trade this event. Its buy was due at 15:50 on 2026-12-08, and every scheduled
+run that day was missed because the session's worker restarted, so the book stayed in cash. Had it traded, it
+would have lost about the -31.5 bp above. Next event 2027-01-27. Research, not financial advice.
