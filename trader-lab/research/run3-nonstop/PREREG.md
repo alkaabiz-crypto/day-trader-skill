@@ -576,3 +576,8 @@ Pass = all three eras mean/day > market (equal-weight all coins) AND mean > 0 in
 BTC weekend return = close Sun 21:00 UTC / close Fri 21:00 UTC - 1 (Binance 1h). Monday US500 (histdata SPXUSD v2, audit passed) buy/sell 09:35 NY -> 15:55 NY, direction = sign of BTC weekend return, only when |BTC weekend| >= its trailing-52-week median |weekend|. 0.14 lot-equivalent $ at today's price, cost 0.4 pt spread. Skip Feb-Jul 2023 Mondays.
 Eras 2018-2023 (2012-17 not possible: BTC futures-free Binance starts 2017-08 so 2018-23), 2024+. Placebo: same count, same direction share, random Mondays-not-selected (1000 draws). Frozen follow-up on USTEC (NSXUSD) with identical rule.
 Pass = 2018-23 rnd >= 95% AND 2024+ mean > 0 AND USTEC frozen mean > 0 in both eras.
+
+## B203 (Dec 9 21:25 UTC) FX weekend-gap fade (new: weekend open vs Friday 17:00 NY close, histdata v2 1-min)
+Gap = first bar open at/after Sun 17:00 NY vs last close of Fri at 17:00 NY. Trade only if |gap| >= 0.5 x median |Mon-Fri 17:00-to-17:00 daily move| of the prior 20 days. Fade the gap at the Sunday open price, exit at gap fill (price crosses the Fri close) or Mon 17:00 NY, whichever first; stop at 2x gap. Cost 3 bp round trip (weekend-open spread wide), $1,000 notional, skip Feb-Jul 2023.
+Main: EURUSD GBPUSD USDJPY AUDUSD; frozen: USDCAD USDCHF NZDUSD. Eras 2012-23 and 2024+. Placebo: random weeks, same direction share (1000 draws).
+Pass = main pooled 2012-23 rnd >= 95% AND 2024+ mean > 0 AND frozen pooled 2012-23 mean > 0 and 2024+ mean > 0.
