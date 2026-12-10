@@ -585,3 +585,7 @@ Pass = main pooled 2012-23 rnd >= 95% AND 2024+ mean > 0 AND frozen pooled 2012-
 ## B204 (Dec 9 23:35 UTC) Gold fixed-time-window drift: selected on 2012-17, frozen on 2018-23 and 2024+
 XAUUSD (v2 1-min, UTC). For every 4-hour window starting on a whole UTC hour (24 windows, long and short), entry 5 minutes AFTER the window start (close of minute 5), exit at the close 4 h after the start, weekdays only, skip Feb-Jul 2023. Cost $0.40/oz (2x the $0.20 Exness spread). Select the single best (window, direction) by mean $/trade on 2012-17.
 Pass = selected rule mean > 0 in BOTH 2018-23 and 2024+ AND 2018-23 rnd >= 95% vs random 4-hour windows same direction AND XAGUSD frozen (same window/direction, cost 0.03 USD/oz... scaled as 3 bp) mean > 0 in 2018-23 and 2024+. Winner's-curse caveat: 48 candidates, only the 2012-17 winner is carried forward.
+
+## B205 (Dec 10 01:35 UTC) Crypto day-of-week drift: selected on 2019-21, frozen 2022-23 and 2024+, plus 16 other coins
+Binance 1h closes. Trade = enter at 01:00 UTC close (1 h after the 00:00 daily roll), exit 24 h later (01:00 close), weekday label = entry day. 7 weekdays x long/short = 14 candidates; select the best on BTC 2019-21 only (cost 2x bot cost: 0.26% ... use 10 bp round trip for all).
+Pass = BTC selected rule mean > 0 in 2022-23 and 2024+ AND rnd >= 95% vs other 13 candidates in at least one of those eras AND pooled the other 17 bn1h coins mean > 0 in both eras. Winner's-curse noted.

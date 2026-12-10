@@ -563,3 +563,6 @@ Pre-registered form (enter at the first Sunday bar's open, 3 bp cost) looked lik
 
 ## B204 (Dec 9) Gold fixed 4-hour window drift (train 2012-17, frozen 2018-23 / 2024+): FAIL
 48 candidates (24 UTC start hours x long/short, entry +5 min, cost $0.40/oz). 2012-17 winner = short 06:00-10:00 UTC, +$0.23/oz. Frozen: 2018-23 -$0.62 (rnd 17%), 2024+ -$0.69; silver (same window, 3 bp) negative in all eras. Pure winner's curse; no fixed gold time-of-day drift. Nothing on paper.
+
+## B205 (Dec 10) Crypto day-of-week drift (train BTC 2019-21, frozen 2022-23 / 2024+, 17 other coins): FAIL
+Even the best of 14 (weekday, direction) candidates (Friday long) is -1.8 bp/trade after 10 bp in training; frozen BTC -9.4 bp (2022-23) and -8.8 bp (2024+), other coins -5.2 / -5.3 bp. No weekday effect survives costs. Nothing on paper.
