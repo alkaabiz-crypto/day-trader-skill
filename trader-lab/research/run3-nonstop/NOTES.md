@@ -572,3 +572,6 @@ At 4 bp/side: 2012-17 -$59/yr per $1k (rnd 42%), 2018-23 -$105/yr (rnd 24%), 202
 
 ## B207 (Dec 10) FROZEN 3-down dip on Treasury bond ETFs (TLT, IEF; GLD reference): FAIL
 TLT 2012-23 n164 +0.07%/trade at 8 bp (rnd 97%) but 2024+ n43 -0.09% (rnd 64%); IEF 2012-23 -0.13% (rnd 50%); GLD negative both eras (rnd 12-15%). The dip rule is equity-index specific; bonds do not carry it. Nothing on paper.
+
+## B208 (Dec 10 09:45 UTC) No new test (no new data class ready); health check only
+paper_runs/status.json 08:39 UTC: every runner job ok, fails_in_a_row 0 (paper_bots 319 s, mix, DCA/WSHORT/UKOIL/fixflow shadows, vembit_twin, all ibs_paper books). 80 DTS bots with ledgers; 22 have closed trades, 41 closed trades total so far, too few for any frozen re-check (review bars not reached). Nothing changed.
