@@ -49541,53 +49541,143 @@
    "status": "open",
    "setup": "20-hour closing-low breakdown",
    "id": "F-btctrend-2026-12-10 21:35Z-LINK-USD"
+  },
+  {
+   "symbol": "AVAX-USD",
+   "side": "sell",
+   "entry_est": 5.5920000076293945,
+   "stop": 5.681250078337533,
+   "target": 5.413499866213117,
+   "risk_usd": 10.0,
+   "notional_usd": 626.55,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-10",
+   "opened_at": "2026-12-10 23:34Z",
+   "start_ts": 1796943600,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-live-2026-12-10 23:34Z-AVAX-USD"
+  },
+  {
+   "symbol": "BCH-USD",
+   "side": "sell",
+   "entry_est": 181.77999877929688,
+   "stop": 184.42535945347376,
+   "target": 176.48927743094308,
+   "risk_usd": 10.0,
+   "notional_usd": 687.17,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-10",
+   "opened_at": "2026-12-10 23:34Z",
+   "start_ts": 1796943600,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-live-2026-12-10 23:34Z-BCH-USD"
+  },
+  {
+   "symbol": "DOT-USD",
+   "side": "sell",
+   "entry_est": 0.5310999751091003,
+   "stop": 0.5397892849785941,
+   "target": 0.5137213553701129,
+   "risk_usd": 10.0,
+   "notional_usd": 611.21,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-10",
+   "opened_at": "2026-12-10 23:34Z",
+   "start_ts": 1796943600,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-btctrend-2026-12-10 23:34Z-DOT-USD"
+  },
+  {
+   "symbol": "AVAX-USD",
+   "side": "sell",
+   "entry_est": 5.5920000076293945,
+   "stop": 5.681250078337533,
+   "target": 5.413499866213117,
+   "risk_usd": 10.0,
+   "notional_usd": 626.55,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-10",
+   "opened_at": "2026-12-10 23:34Z",
+   "start_ts": 1796943600,
+   "status": "open",
+   "setup": "20-hour closing-low breakdown",
+   "id": "F-btctrend-2026-12-10 23:34Z-AVAX-USD"
   }
  ],
  "last_fx": {
-  "BTC-USD": [],
-  "ETH-USD": [],
+  "BTC-USD": [
+   "breakdown_20h"
+  ],
+  "ETH-USD": [
+   "breakdown_20h"
+  ],
   "SOL-USD": [
    "breakdown_20h"
   ],
   "XRP-USD": [
    "breakdown_20h"
   ],
-  "BNB-USD": [],
-  "DOGE-USD": [],
-  "ADA-USD": [
+  "BNB-USD": [
    "breakdown_20h"
   ],
-  "AVAX-USD": [],
-  "LINK-USD": [],
-  "LTC-USD": [
-   "breakout_20d"
+  "DOGE-USD": [
+   "breakdown_20h"
   ],
-  "DOT-USD": [],
-  "BCH-USD": [],
+  "ADA-USD": [
+   "oversold",
+   "breakdown_20h"
+  ],
+  "AVAX-USD": [
+   "breakdown_20h"
+  ],
+  "LINK-USD": [
+   "breakdown_20h"
+  ],
+  "LTC-USD": [],
+  "DOT-USD": [
+   "breakdown_20h"
+  ],
+  "BCH-USD": [
+   "breakdown_20h"
+  ],
   "EURUSD=X": [
    "oversold",
    "oversold_bounce"
   ],
   "GBPUSD=X": [
-   "oversold",
-   "oversold_bounce"
+   "oversold"
   ],
   "USDJPY=X": [],
   "AUDUSD=X": [
-   "oversold",
-   "oversold_bounce"
+   "oversold"
   ],
   "USDCAD=X": [],
-  "USDCHF=X": [
-   "overbought"
-  ],
+  "USDCHF=X": [],
   "NZDUSD=X": [
-   "oversold",
-   "oversold_bounce"
+   "oversold"
   ],
   "EURJPY=X": [
    "oversold",
-   "breakdown_20h"
+   "oversold_bounce"
   ],
   "GBPJPY=X": [
    "oversold",
