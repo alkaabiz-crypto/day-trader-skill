@@ -47306,6 +47306,126 @@
    "status": "open",
    "setup": "20-hour closing-low breakdown",
    "id": "F-noweekend-2026-12-10 10:34Z-GC=F"
+  },
+  {
+   "symbol": "EURGBP=X",
+   "side": "buy",
+   "entry_est": 0.8342599868774414,
+   "stop": 0.8333578450339181,
+   "target": 0.836064270564488,
+   "risk_usd": 10.0,
+   "notional_usd": 9247.55,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-10",
+   "opened_at": "2026-12-10 11:34Z",
+   "start_ts": 1796900400,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-10 11:34Z-EURGBP=X"
+  },
+  {
+   "symbol": "USDJPY=X",
+   "side": "buy",
+   "entry_est": 161.11199951171875,
+   "stop": 160.84735652378626,
+   "target": 161.6412854875837,
+   "risk_usd": 10.0,
+   "notional_usd": 6087.9,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-10",
+   "opened_at": "2026-12-10 11:34Z",
+   "start_ts": 1796900400,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-10 11:34Z-USDJPY=X"
+  },
+  {
+   "symbol": "EURGBP=X",
+   "side": "buy",
+   "entry_est": 0.8342599868774414,
+   "stop": 0.8333578450339181,
+   "target": 0.836064270564488,
+   "risk_usd": 10.0,
+   "notional_usd": 9247.55,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-10",
+   "opened_at": "2026-12-10 11:34Z",
+   "start_ts": 1796900400,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-btctrend-2026-12-10 11:34Z-EURGBP=X"
+  },
+  {
+   "symbol": "USDJPY=X",
+   "side": "buy",
+   "entry_est": 161.11199951171875,
+   "stop": 160.84735652378626,
+   "target": 161.6412854875837,
+   "risk_usd": 10.0,
+   "notional_usd": 6087.9,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "btctrend",
+   "date": "2026-12-10",
+   "opened_at": "2026-12-10 11:34Z",
+   "start_ts": 1796900400,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-btctrend-2026-12-10 11:34Z-USDJPY=X"
+  },
+  {
+   "symbol": "EURGBP=X",
+   "side": "buy",
+   "entry_est": 0.8342599868774414,
+   "stop": 0.8333578450339181,
+   "target": 0.836064270564488,
+   "risk_usd": 10.0,
+   "notional_usd": 9247.55,
+   "cost_bps": 3.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-10",
+   "opened_at": "2026-12-10 11:34Z",
+   "start_ts": 1796900400,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-noweekend-2026-12-10 11:34Z-EURGBP=X"
+  },
+  {
+   "symbol": "USDJPY=X",
+   "side": "buy",
+   "entry_est": 161.11199951171875,
+   "stop": 160.84735652378626,
+   "target": 161.6412854875837,
+   "risk_usd": 10.0,
+   "notional_usd": 6087.9,
+   "cost_bps": 2.0,
+   "swap_bps": 0.5,
+   "kind": "forex",
+   "track": "fxcrypto",
+   "variant": "noweekend",
+   "date": "2026-12-10",
+   "opened_at": "2026-12-10 11:34Z",
+   "start_ts": 1796900400,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-noweekend-2026-12-10 11:34Z-USDJPY=X"
   }
  ],
  "last_fx": {
@@ -47319,25 +47439,26 @@
   ],
   "ADA-USD": [],
   "AVAX-USD": [],
-  "LINK-USD": [
-   "breakdown_20h"
-  ],
+  "LINK-USD": [],
   "LTC-USD": [],
   "DOT-USD": [],
-  "BCH-USD": [],
+  "BCH-USD": [
+   "breakdown_20h"
+  ],
   "EURUSD=X": [],
   "GBPUSD=X": [],
-  "USDJPY=X": [],
+  "USDJPY=X": [
+   "reclaim_ma20"
+  ],
   "AUDUSD=X": [],
   "USDCAD=X": [],
-  "USDCHF=X": [
-   "breakout_20d",
-   "overbought"
-  ],
+  "USDCHF=X": [],
   "NZDUSD=X": [],
   "EURJPY=X": [],
   "GBPJPY=X": [],
-  "EURGBP=X": [],
+  "EURGBP=X": [
+   "reclaim_ma20"
+  ],
   "AUDJPY=X": [],
   "EURCHF=X": [
    "breakout_20d",
@@ -47345,12 +47466,9 @@
   ],
   "EURAUD=X": [],
   "GBPCHF=X": [
-   "breakout_20d",
    "overbought"
   ],
-  "GC=F": [
-   "breakdown_20h"
-  ],
+  "GC=F": [],
   "SI=F": []
  }
 }
