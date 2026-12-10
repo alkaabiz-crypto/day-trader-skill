@@ -566,3 +566,6 @@ Pre-registered form (enter at the first Sunday bar's open, 3 bp cost) looked lik
 
 ## B205 (Dec 10) Crypto day-of-week drift (train BTC 2019-21, frozen 2022-23 / 2024+, 17 other coins): FAIL
 Even the best of 14 (weekday, direction) candidates (Friday long) is -1.8 bp/trade after 10 bp in training; frozen BTC -9.4 bp (2022-23) and -8.8 bp (2024+), other coins -5.2 / -5.3 bp. No weekday effect survives costs. Nothing on paper.
+
+## B206 (Dec 10) Sector-ETF 1-day reversal (9 SPDR sectors, buy worst 2, MOC to MOC, Yahoo adj closes 2012-26): FAIL
+At 4 bp/side: 2012-17 -$59/yr per $1k (rnd 42%), 2018-23 -$105/yr (rnd 24%), 2024+ +$27/yr (rnd 94%); at 8 bp all eras negative. Sector reversal is just the market minus costs. Nothing on paper. Pattern now 8 straight fails (B199-B206): fixed-time, calendar, cross-sectional and crypto-positioning ideas on plain bars are saturated.

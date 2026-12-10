@@ -589,3 +589,7 @@ Pass = selected rule mean > 0 in BOTH 2018-23 and 2024+ AND 2018-23 rnd >= 95% v
 ## B205 (Dec 10 01:35 UTC) Crypto day-of-week drift: selected on 2019-21, frozen 2022-23 and 2024+, plus 16 other coins
 Binance 1h closes. Trade = enter at 01:00 UTC close (1 h after the 00:00 daily roll), exit 24 h later (01:00 close), weekday label = entry day. 7 weekdays x long/short = 14 candidates; select the best on BTC 2019-21 only (cost 2x bot cost: 0.26% ... use 10 bp round trip for all).
 Pass = BTC selected rule mean > 0 in 2022-23 and 2024+ AND rnd >= 95% vs other 13 candidates in at least one of those eras AND pooled the other 17 bn1h coins mean > 0 in both eras. Winner's-curse noted.
+
+## B206 (Dec 10 03:40 UTC) Sector-ETF 1-day reversal (new instruments: 9 SPDR sectors XLK XLF XLE XLV XLY XLP XLI XLU XLB, Yahoo daily adj-close 2012-26)
+Each day buy the 2 sectors with the worst 1-day return, enter at that close (MOC) and exit next close. Cost 4 bp per side (stress 8 bp). Eras 2012-17, 2018-23, 2024+. Placebo: 2 random sectors same days (1000 draws). Frozen: XLRE and XLC added to the universe do not change the rule (report only).
+Pass = all three eras mean > 0 at 8 bp AND full rnd >= 95%. Yahoo daily closes are the only source (SPY already cross-checked vs QC); report flagged if results rest on one era.
