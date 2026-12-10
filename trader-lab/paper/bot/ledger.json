@@ -46761,9 +46761,7 @@
   "USDJPY=X": [],
   "AUDUSD=X": [],
   "USDCAD=X": [],
-  "USDCHF=X": [
-   "breakdown_20h"
-  ],
+  "USDCHF=X": [],
   "NZDUSD=X": [],
   "EURJPY=X": [],
   "GBPJPY=X": [],
@@ -46773,8 +46771,6 @@
   "EURAUD=X": [],
   "GBPCHF=X": [],
   "GC=F": [],
-  "SI=F": [
-   "overbought"
-  ]
+  "SI=F": []
  }
 }
