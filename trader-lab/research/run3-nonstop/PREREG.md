@@ -597,3 +597,7 @@ Pass = all three eras mean > 0 at 8 bp AND full rnd >= 95%. Yahoo daily closes a
 ## B207 (Dec 10 06:45 UTC) FROZEN 3-down dip rule on a new asset class: Treasury bond ETFs (TLT, IEF; GLD reported as gold reference)
 Rule exactly as B164/B195: 3 consecutive down closes -> buy at that close (MOC), exit at first up close (max 10 days). Cost 4 bp per side (stress 8 bp). Yahoo adj closes (yahoo/*.json via lab/yload.py), 2012-23 and 2024+. Placebo: same count of entry days drawn at random with the same exit rule (1000 draws).
 Pass = TLT and IEF each: 2012-23 rnd >= 95% at 8 bp AND 2024+ mean > 0.
+
+## B209 (Dec 10 13:55 UTC) VIX term-structure inversion (new data: ^VIX, ^VIX3M, ^VIX9D daily from Yahoo) as a next-day SPY long signal
+Signal at day t close: S1 = VIX9D/VIX > 1.0 (front inversion), S2 = VIX/VIX3M > 1.0 (backwardation). Long SPY (adj close) t close -> t+1 close (MOC; stress: also t+1 open-to-close next-next not needed). Cost 4 bp per side (stress 8 bp). Eras 2012-17, 2018-23, 2024+ (2012-26 only). Placebo: same count of random days (1000 draws).
+Pass (per signal) = all three eras mean > 0 at 8 bp AND full-sample rnd >= 95%. Two signals only, no tuning.

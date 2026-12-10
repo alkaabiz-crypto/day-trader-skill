@@ -575,3 +575,6 @@ TLT 2012-23 n164 +0.07%/trade at 8 bp (rnd 97%) but 2024+ n43 -0.09% (rnd 64%); 
 
 ## B208 (Dec 10 09:45 UTC) No new test (no new data class ready); health check only
 paper_runs/status.json 08:39 UTC: every runner job ok, fails_in_a_row 0 (paper_bots 319 s, mix, DCA/WSHORT/UKOIL/fixflow shadows, vembit_twin, all ibs_paper books). 80 DTS bots with ledgers; 22 have closed trades, 41 closed trades total so far, too few for any frozen re-check (review bars not reached). Nothing changed.
+
+## B209 (Dec 10) VIX term-structure inversion -> next-day SPY long (new data ^VIX/^VIX3M/^VIX9D): FAIL
+S1 VIX9D/VIX>1: 2012-17 rnd 97%, 2018-23 -0.06% (rnd 29%), 2024+ rnd 96%; negative at 8 bp overall (-0.07%/trade). S2 VIX/VIX3M>1 (backwardation, n250): +0.09%/trade at 4 bp (rnd 96%) but 2018-23 +0.04% (rnd 72%) and 2024+ rnd 79%; at 8 bp 2018-23 -0.04%, 2024+ +0.02%. Fails all-eras gate; weak positive tilt only. Related to the earlier finding that VIX filters help nothing. Nothing on paper. WATCH only: S2 mean is positive at 4 bp in every era; re-test frozen mid-2027.
