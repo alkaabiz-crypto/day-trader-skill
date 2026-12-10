@@ -578,3 +578,6 @@ paper_runs/status.json 08:39 UTC: every runner job ok, fails_in_a_row 0 (paper_b
 
 ## B209 (Dec 10) VIX term-structure inversion -> next-day SPY long (new data ^VIX/^VIX3M/^VIX9D): FAIL
 S1 VIX9D/VIX>1: 2012-17 rnd 97%, 2018-23 -0.06% (rnd 29%), 2024+ rnd 96%; negative at 8 bp overall (-0.07%/trade). S2 VIX/VIX3M>1 (backwardation, n250): +0.09%/trade at 4 bp (rnd 96%) but 2018-23 +0.04% (rnd 72%) and 2024+ rnd 79%; at 8 bp 2018-23 -0.04%, 2024+ +0.02%. Fails all-eras gate; weak positive tilt only. Related to the earlier finding that VIX filters help nothing. Nothing on paper. WATCH only: S2 mean is positive at 4 bp in every era; re-test frozen mid-2027.
+
+## B210 (Dec 10) FROZEN 3-down dip on international/EM equity ETFs (EEM EFA EWJ EWZ FXI EWG): FAIL
+At 8 bp, 2012-23 rnd >= 95% on 0 of 6 (EEM 85%, EWZ 87%, FXI 89%, EFA 25%, EWJ 36%, EWG 71%); means ~0 (-0.15% to +0.21%/trade). 2024+ positive on 5 of 6 (EEM/EFA/EWJ/EWG +0.4-0.5%, rnd 91-97%) but FXI -0.66%. 2024+ strength matches the US dip rebound; the 2012-23 period shows no edge. Consistent with B164: the dip rule is a US-index effect. Nothing on paper.

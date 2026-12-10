@@ -601,3 +601,7 @@ Pass = TLT and IEF each: 2012-23 rnd >= 95% at 8 bp AND 2024+ mean > 0.
 ## B209 (Dec 10 13:55 UTC) VIX term-structure inversion (new data: ^VIX, ^VIX3M, ^VIX9D daily from Yahoo) as a next-day SPY long signal
 Signal at day t close: S1 = VIX9D/VIX > 1.0 (front inversion), S2 = VIX/VIX3M > 1.0 (backwardation). Long SPY (adj close) t close -> t+1 close (MOC; stress: also t+1 open-to-close next-next not needed). Cost 4 bp per side (stress 8 bp). Eras 2012-17, 2018-23, 2024+ (2012-26 only). Placebo: same count of random days (1000 draws).
 Pass (per signal) = all three eras mean > 0 at 8 bp AND full-sample rnd >= 95%. Two signals only, no tuning.
+
+## B210 (Dec 10 17:50 UTC) FROZEN 3-down dip on international/EM equity ETFs (EEM EFA EWJ EWZ FXI EWG, Yahoo adj close, new instruments)
+Exactly the B207 rule and gates: 3 down closes -> buy at close (MOC), exit first up close (max 10 days); 4 bp per side, stress 8 bp; eras 2012-23, 2024+; placebo random entry days same exit rule (300 draws).
+Pass = pooled over the 6 ETFs: 2012-23 mean > 0 at 8 bp with rnd >= 95% on >= 4 of 6 ETFs AND pooled 2024+ mean > 0 at 8 bp.
