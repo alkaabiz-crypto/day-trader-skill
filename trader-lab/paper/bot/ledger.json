@@ -47728,9 +47728,14 @@
    "date": "2026-12-10",
    "opened_at": "2026-12-10 14:34Z",
    "start_ts": 1796911200,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-live-2026-12-10 14:34Z-EURJPY=X"
+   "id": "F-live-2026-12-10 14:34Z-EURJPY=X",
+   "entry": 174.800995,
+   "exit": 174.123078,
+   "how": "target",
+   "pnl_usd": 18.48,
+   "closed_at": "2026-12-10 20:17Z"
   },
   {
    "symbol": "EURUSD=X",
@@ -47773,9 +47778,14 @@
    "date": "2026-12-10",
    "opened_at": "2026-12-10 14:34Z",
    "start_ts": 1796911200,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-btctrend-2026-12-10 14:34Z-EURJPY=X"
+   "id": "F-btctrend-2026-12-10 14:34Z-EURJPY=X",
+   "entry": 174.800995,
+   "exit": 174.123078,
+   "how": "target",
+   "pnl_usd": 18.48,
+   "closed_at": "2026-12-10 20:17Z"
   },
   {
    "symbol": "EURUSD=X",
@@ -47818,9 +47828,14 @@
    "date": "2026-12-10",
    "opened_at": "2026-12-10 14:34Z",
    "start_ts": 1796911200,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-noweekend-2026-12-10 14:34Z-EURJPY=X"
+   "id": "F-noweekend-2026-12-10 14:34Z-EURJPY=X",
+   "entry": 174.800995,
+   "exit": 174.123078,
+   "how": "target",
+   "pnl_usd": 18.48,
+   "closed_at": "2026-12-10 20:17Z"
   },
   {
    "symbol": "HUM",
@@ -48708,9 +48723,14 @@
    "date": "2026-12-10",
    "opened_at": "2026-12-10 18:34Z",
    "start_ts": 1796925600,
-   "status": "open",
+   "status": "closed",
    "setup": "reclaimed the 20-hour average",
-   "id": "F-live-2026-12-10 18:34Z-EURGBP=X"
+   "id": "F-live-2026-12-10 18:34Z-EURGBP=X",
+   "entry": 0.83454,
+   "exit": 0.833499,
+   "how": "stop",
+   "pnl_usd": -12.4,
+   "closed_at": "2026-12-10 20:17Z"
   },
   {
    "symbol": "EURAUD=X",
@@ -48748,9 +48768,14 @@
    "date": "2026-12-10",
    "opened_at": "2026-12-10 18:34Z",
    "start_ts": 1796925600,
-   "status": "open",
+   "status": "closed",
    "setup": "reclaimed the 20-hour average",
-   "id": "F-btctrend-2026-12-10 18:34Z-EURGBP=X"
+   "id": "F-btctrend-2026-12-10 18:34Z-EURGBP=X",
+   "entry": 0.83454,
+   "exit": 0.833499,
+   "how": "stop",
+   "pnl_usd": -12.4,
+   "closed_at": "2026-12-10 20:17Z"
   },
   {
    "symbol": "EURAUD=X",
@@ -48788,9 +48813,14 @@
    "date": "2026-12-10",
    "opened_at": "2026-12-10 18:34Z",
    "start_ts": 1796925600,
-   "status": "open",
+   "status": "closed",
    "setup": "reclaimed the 20-hour average",
-   "id": "F-noweekend-2026-12-10 18:34Z-EURGBP=X"
+   "id": "F-noweekend-2026-12-10 18:34Z-EURGBP=X",
+   "entry": 0.83454,
+   "exit": 0.833499,
+   "how": "stop",
+   "pnl_usd": -12.4,
+   "closed_at": "2026-12-10 20:17Z"
   },
   {
    "symbol": "EURAUD=X",
