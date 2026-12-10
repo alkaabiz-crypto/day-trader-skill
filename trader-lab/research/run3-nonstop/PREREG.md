@@ -593,3 +593,7 @@ Pass = BTC selected rule mean > 0 in 2022-23 and 2024+ AND rnd >= 95% vs other 1
 ## B206 (Dec 10 03:40 UTC) Sector-ETF 1-day reversal (new instruments: 9 SPDR sectors XLK XLF XLE XLV XLY XLP XLI XLU XLB, Yahoo daily adj-close 2012-26)
 Each day buy the 2 sectors with the worst 1-day return, enter at that close (MOC) and exit next close. Cost 4 bp per side (stress 8 bp). Eras 2012-17, 2018-23, 2024+. Placebo: 2 random sectors same days (1000 draws). Frozen: XLRE and XLC added to the universe do not change the rule (report only).
 Pass = all three eras mean > 0 at 8 bp AND full rnd >= 95%. Yahoo daily closes are the only source (SPY already cross-checked vs QC); report flagged if results rest on one era.
+
+## B207 (Dec 10 06:45 UTC) FROZEN 3-down dip rule on a new asset class: Treasury bond ETFs (TLT, IEF; GLD reported as gold reference)
+Rule exactly as B164/B195: 3 consecutive down closes -> buy at that close (MOC), exit at first up close (max 10 days). Cost 4 bp per side (stress 8 bp). Yahoo adj closes (yahoo/*.json via lab/yload.py), 2012-23 and 2024+. Placebo: same count of entry days drawn at random with the same exit rule (1000 draws).
+Pass = TLT and IEF each: 2012-23 rnd >= 95% at 8 bp AND 2024+ mean > 0.

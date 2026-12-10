@@ -569,3 +569,6 @@ Even the best of 14 (weekday, direction) candidates (Friday long) is -1.8 bp/tra
 
 ## B206 (Dec 10) Sector-ETF 1-day reversal (9 SPDR sectors, buy worst 2, MOC to MOC, Yahoo adj closes 2012-26): FAIL
 At 4 bp/side: 2012-17 -$59/yr per $1k (rnd 42%), 2018-23 -$105/yr (rnd 24%), 2024+ +$27/yr (rnd 94%); at 8 bp all eras negative. Sector reversal is just the market minus costs. Nothing on paper. Pattern now 8 straight fails (B199-B206): fixed-time, calendar, cross-sectional and crypto-positioning ideas on plain bars are saturated.
+
+## B207 (Dec 10) FROZEN 3-down dip on Treasury bond ETFs (TLT, IEF; GLD reference): FAIL
+TLT 2012-23 n164 +0.07%/trade at 8 bp (rnd 97%) but 2024+ n43 -0.09% (rnd 64%); IEF 2012-23 -0.13% (rnd 50%); GLD negative both eras (rnd 12-15%). The dip rule is equity-index specific; bonds do not carry it. Nothing on paper.
