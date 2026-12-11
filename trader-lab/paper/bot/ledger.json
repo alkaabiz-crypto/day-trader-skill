@@ -47008,9 +47008,14 @@
    "date": "2026-12-10",
    "opened_at": "2026-12-10 04:34Z",
    "start_ts": 1796875200,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-high breakout",
-   "id": "F-noweekend-2026-12-10 04:34Z-DOT-USD"
+   "id": "F-noweekend-2026-12-10 04:34Z-DOT-USD",
+   "entry": 0.5397,
+   "exit": 0.527646,
+   "how": "stop",
+   "pnl_usd": -10.81,
+   "closed_at": "2026-12-11 00:34Z"
   },
   {
    "symbol": "LTC-USD",
@@ -49373,9 +49378,14 @@
    "date": "2026-12-10",
    "opened_at": "2026-12-10 20:34Z",
    "start_ts": 1796932800,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-live-2026-12-10 20:34Z-ADA-USD"
+   "id": "F-live-2026-12-10 20:34Z-ADA-USD",
+   "entry": 0.12733,
+   "exit": 0.123601,
+   "how": "target",
+   "pnl_usd": 18.77,
+   "closed_at": "2026-12-11 00:34Z"
   },
   {
    "symbol": "ADA-USD",
@@ -49393,9 +49403,14 @@
    "date": "2026-12-10",
    "opened_at": "2026-12-10 20:34Z",
    "start_ts": 1796932800,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-btctrend-2026-12-10 20:34Z-ADA-USD"
+   "id": "F-btctrend-2026-12-10 20:34Z-ADA-USD",
+   "entry": 0.12733,
+   "exit": 0.123601,
+   "how": "target",
+   "pnl_usd": 18.77,
+   "closed_at": "2026-12-11 00:34Z"
   },
   {
    "symbol": "EURUSD=X",
@@ -49458,9 +49473,14 @@
    "date": "2026-12-10",
    "opened_at": "2026-12-10 20:34Z",
    "start_ts": 1796932800,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-noweekend-2026-12-10 20:34Z-ADA-USD"
+   "id": "F-noweekend-2026-12-10 20:34Z-ADA-USD",
+   "entry": 0.12733,
+   "exit": 0.123601,
+   "how": "target",
+   "pnl_usd": 18.77,
+   "closed_at": "2026-12-11 00:34Z"
   },
   {
    "symbol": "DOGE-USD",
@@ -49624,21 +49644,16 @@
   }
  ],
  "last_fx": {
-  "BTC-USD": [
-   "breakdown_20h"
-  ],
-  "ETH-USD": [
-   "breakdown_20h"
-  ],
+  "BTC-USD": [],
+  "ETH-USD": [],
   "SOL-USD": [
+   "oversold",
    "breakdown_20h"
   ],
   "XRP-USD": [
    "breakdown_20h"
   ],
-  "BNB-USD": [
-   "breakdown_20h"
-  ],
+  "BNB-USD": [],
   "DOGE-USD": [
    "breakdown_20h"
   ],
@@ -49653,40 +49668,39 @@
    "breakdown_20h"
   ],
   "LTC-USD": [],
-  "DOT-USD": [
-   "breakdown_20h"
-  ],
-  "BCH-USD": [
-   "breakdown_20h"
-  ],
+  "DOT-USD": [],
+  "BCH-USD": [],
   "EURUSD=X": [
-   "oversold",
-   "oversold_bounce"
+   "oversold"
   ],
   "GBPUSD=X": [
-   "oversold"
+   "oversold",
+   "oversold_bounce"
   ],
   "USDJPY=X": [],
   "AUDUSD=X": [
    "oversold"
   ],
-  "USDCAD=X": [],
-  "USDCHF=X": [],
-  "NZDUSD=X": [
-   "oversold"
+  "USDCAD=X": [
+   "overbought"
   ],
-  "EURJPY=X": [
+  "USDCHF=X": [
+   "overbought"
+  ],
+  "NZDUSD=X": [
    "oversold",
    "oversold_bounce"
   ],
+  "EURJPY=X": [
+   "oversold"
+  ],
   "GBPJPY=X": [
-   "oversold",
-   "breakdown_20h"
+   "oversold_bounce"
   ],
   "EURGBP=X": [],
   "AUDJPY=X": [
    "oversold",
-   "breakdown_20h"
+   "oversold_bounce"
   ],
   "EURCHF=X": [],
   "EURAUD=X": [],
