@@ -1,0 +1,53 @@
+[
+ {
+  "symbol": "ULCC",
+  "side": "buy",
+  "entry_est": 8.5,
+  "stop": 8.39,
+  "target": 8.61,
+  "shares": 90,
+  "max_loss_usd": 9.9,
+  "cost_bps": 2.3,
+  "reward_bps": 129.4,
+  "premarket_hit": true,
+  "or_low": 8.31,
+  "or_high": 8.48,
+  "pct_over": 0.24,
+  "date": "2026-12-10",
+  "decided_at": "09:50"
+ },
+ {
+  "symbol": "GSBD",
+  "side": "buy",
+  "entry_est": 7.03,
+  "stop": 6.9,
+  "target": 7.16,
+  "shares": 76,
+  "max_loss_usd": 9.88,
+  "cost_bps": 8.08,
+  "reward_bps": 184.9,
+  "premarket_hit": true,
+  "or_low": 6.8,
+  "or_high": 7.0,
+  "pct_over": 0.36,
+  "date": "2026-12-10",
+  "decided_at": "09:50"
+ },
+ {
+  "symbol": "LAD",
+  "side": "buy",
+  "entry_est": 284.5,
+  "stop": 281.31,
+  "target": 287.69,
+  "shares": 3,
+  "max_loss_usd": 9.57,
+  "cost_bps": 2.3,
+  "reward_bps": 112.1,
+  "premarket_hit": false,
+  "or_low": 278.14,
+  "or_high": 284.49,
+  "pct_over": 0.0,
+  "date": "2026-12-10",
+  "decided_at": "09:50"
+ }
+]

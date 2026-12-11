@@ -1,0 +1,22 @@
+{
+ "utilities": {
+  "asset": "SPY",
+  "alpha_t": 1.45,
+  "alpha_bp_day": 1.36,
+  "placebo_beats": 0.965,
+  "t_costs_x2": 1.34,
+  "t_delay_1d": 1.19,
+  "invested_after_2014": 0.59,
+  "verdict": "FAIL"
+ },
+ "copper": {
+  "asset": "SPY",
+  "alpha_t": 1.68,
+  "alpha_bp_day": 1.52,
+  "placebo_beats": 0.95,
+  "t_costs_x2": 1.55,
+  "t_delay_1d": 1.09,
+  "invested_after_2014": 0.42,
+  "verdict": "FAIL"
+ }
+}

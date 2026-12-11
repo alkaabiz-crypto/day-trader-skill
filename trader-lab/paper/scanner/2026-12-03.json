@@ -1,0 +1,36 @@
+[
+ {
+  "symbol": "AZN",
+  "side": "buy",
+  "entry_est": 187.12,
+  "stop": 186.25,
+  "target": 187.99,
+  "shares": 5,
+  "max_loss_usd": 4.35,
+  "cost_bps": 2.3,
+  "reward_bps": 46.5,
+  "premarket_hit": true,
+  "or_low": 185.54,
+  "or_high": 186.95,
+  "pct_over": 0.09,
+  "date": "2026-12-03",
+  "decided_at": "09:50"
+ },
+ {
+  "symbol": "TT",
+  "side": "buy",
+  "entry_est": 432.36,
+  "stop": 429.01,
+  "target": 435.71,
+  "shares": 2,
+  "max_loss_usd": 6.7,
+  "cost_bps": 2.3,
+  "reward_bps": 77.5,
+  "premarket_hit": true,
+  "or_low": 426.2,
+  "or_high": 431.83,
+  "pct_over": 0.12,
+  "date": "2026-12-03",
+  "decided_at": "09:50"
+ }
+]

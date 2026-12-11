@@ -1,0 +1,53 @@
+[
+ {
+  "symbol": "USFD",
+  "side": "buy",
+  "entry_est": 114.75,
+  "stop": 114.38,
+  "target": 115.12,
+  "shares": 8,
+  "max_loss_usd": 2.96,
+  "cost_bps": 2.3,
+  "reward_bps": 32.2,
+  "premarket_hit": true,
+  "or_low": 114.1,
+  "or_high": 114.66,
+  "pct_over": 0.07,
+  "date": "2026-12-04",
+  "decided_at": "09:50"
+ },
+ {
+  "symbol": "SILC",
+  "side": "buy",
+  "entry_est": 41.09,
+  "stop": 38.69,
+  "target": 43.49,
+  "shares": 4,
+  "max_loss_usd": 9.6,
+  "cost_bps": 2.3,
+  "reward_bps": 584.1,
+  "premarket_hit": true,
+  "or_low": 36.48,
+  "or_high": 40.91,
+  "pct_over": 0.44,
+  "date": "2026-12-04",
+  "decided_at": "09:50"
+ },
+ {
+  "symbol": "NSIT",
+  "side": "buy",
+  "entry_est": 169.38,
+  "stop": 164.83,
+  "target": 173.93,
+  "shares": 2,
+  "max_loss_usd": 9.1,
+  "cost_bps": 2.3,
+  "reward_bps": 268.6,
+  "premarket_hit": true,
+  "or_low": 162.11,
+  "or_high": 167.55,
+  "pct_over": 1.09,
+  "date": "2026-12-04",
+  "decided_at": "09:50"
+ }
+]

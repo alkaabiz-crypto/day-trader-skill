@@ -1,0 +1,53 @@
+[
+ {
+  "symbol": "PLTR",
+  "side": "buy",
+  "entry_est": 186.59,
+  "stop": 184.13,
+  "target": 189.05,
+  "shares": 4,
+  "max_loss_usd": 9.84,
+  "cost_bps": 2.3,
+  "reward_bps": 131.8,
+  "premarket_hit": true,
+  "or_low": 181.74,
+  "or_high": 186.53,
+  "pct_over": 0.03,
+  "date": "2026-12-09",
+  "decided_at": "09:50"
+ },
+ {
+  "symbol": "ASST",
+  "side": "buy",
+  "entry_est": 11.13,
+  "stop": 10.8,
+  "target": 11.46,
+  "shares": 30,
+  "max_loss_usd": 9.9,
+  "cost_bps": 21.22,
+  "reward_bps": 296.5,
+  "premarket_hit": true,
+  "or_low": 10.53,
+  "or_high": 11.07,
+  "pct_over": 0.57,
+  "date": "2026-12-09",
+  "decided_at": "09:50"
+ },
+ {
+  "symbol": "KMB",
+  "side": "buy",
+  "entry_est": 108.7,
+  "stop": 108.27,
+  "target": 109.13,
+  "shares": 9,
+  "max_loss_usd": 3.87,
+  "cost_bps": 2.3,
+  "reward_bps": 39.6,
+  "premarket_hit": false,
+  "or_low": 107.83,
+  "or_high": 108.7,
+  "pct_over": 0.0,
+  "date": "2026-12-09",
+  "decided_at": "09:50"
+ }
+]

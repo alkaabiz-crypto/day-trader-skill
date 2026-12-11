@@ -1,0 +1,53 @@
+[
+ {
+  "symbol": "PANW",
+  "side": "buy",
+  "entry_est": 398.7,
+  "stop": 392.12,
+  "target": 405.28,
+  "shares": 1,
+  "max_loss_usd": 6.58,
+  "cost_bps": 2.3,
+  "reward_bps": 165.0,
+  "premarket_hit": true,
+  "or_low": 386.45,
+  "or_high": 397.8,
+  "pct_over": 0.23,
+  "date": "2026-12-01",
+  "decided_at": "09:50"
+ },
+ {
+  "symbol": "NOK",
+  "side": "buy",
+  "entry_est": 8.03,
+  "stop": 7.97,
+  "target": 8.09,
+  "shares": 124,
+  "max_loss_usd": 7.44,
+  "cost_bps": 2.3,
+  "reward_bps": 74.7,
+  "premarket_hit": true,
+  "or_low": 7.93,
+  "or_high": 8.01,
+  "pct_over": 0.28,
+  "date": "2026-12-01",
+  "decided_at": "09:50"
+ },
+ {
+  "symbol": "ON",
+  "side": "buy",
+  "entry_est": 70.74,
+  "stop": 69.91,
+  "target": 71.57,
+  "shares": 12,
+  "max_loss_usd": 9.96,
+  "cost_bps": 9.1,
+  "reward_bps": 117.3,
+  "premarket_hit": true,
+  "or_low": 69.39,
+  "or_high": 70.42,
+  "pct_over": 0.45,
+  "date": "2026-12-01",
+  "decided_at": "09:50"
+ }
+]
