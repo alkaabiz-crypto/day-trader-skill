@@ -1,26 +1,26 @@
 {
  "frozen": "2026-11-24",
  "start": "2026-11-24",
- "days": 11,
+ "days": 12,
  "equity": 9986.6,
  "pnl_usd": -13.399999999999636,
  "trades": 4,
  "win_rate": 0.25,
  "max_drawdown_usd": 13.399999999999636,
  "open_positions": 0,
- "daily_t": -1.0,
- "spy_same_days_usd": -260.14452088427566,
- "days_since_v2": 10,
+ "daily_t": -0.9999999999999998,
+ "spy_same_days_usd": null,
+ "days_since_v2": 11,
  "books": {
   "fed": {
-   "days": 11,
+   "days": 12,
    "trades": 0,
    "equity": 10000.0,
    "pnl_usd": 0.0,
    "win_rate": null
   },
   "sip": {
-   "days": 11,
+   "days": 12,
    "trades": 32,
    "equity": 9646.74,
    "pnl_usd": -353.2600000000002,
