@@ -52743,9 +52743,14 @@
    "date": "2026-12-11",
    "opened_at": "2026-12-11 17:34Z",
    "start_ts": 1797008400,
-   "status": "open",
+   "status": "closed",
    "setup": "reclaimed the 20-hour average",
-   "id": "F-noweekend-2026-12-11 17:34Z-EURGBP=X"
+   "id": "F-noweekend-2026-12-11 17:34Z-EURGBP=X",
+   "entry": 0.83526,
+   "exit": 0.834136,
+   "how": "stop",
+   "pnl_usd": -12.34,
+   "closed_at": "2026-12-11 23:23Z"
   },
   {
    "symbol": "NFLX",
@@ -53896,23 +53901,69 @@
    "how": "stop",
    "pnl_usd": -4.21,
    "closed_at": "2026-12-11 21:34Z"
+  },
+  {
+   "symbol": "BCH-USD",
+   "side": "buy",
+   "entry_est": 190.5500030517578,
+   "stop": 186.35964584350586,
+   "target": 198.93071746826172,
+   "risk_usd": 10.0,
+   "notional_usd": 454.73,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-11",
+   "opened_at": "2026-12-11 23:24Z",
+   "start_ts": 1797030000,
+   "status": "open",
+   "setup": "20-hour closing-high breakout",
+   "id": "F-live-2026-12-11 23:24Z-BCH-USD"
+  },
+  {
+   "symbol": "ETH-USD",
+   "side": "buy",
+   "entry_est": 1444.6500244140625,
+   "stop": 1422.270010811942,
+   "target": 1489.4100516183037,
+   "risk_usd": 10.0,
+   "notional_usd": 645.51,
+   "cost_bps": 6.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-11",
+   "opened_at": "2026-12-11 23:24Z",
+   "start_ts": 1797030000,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-11 23:24Z-ETH-USD"
   }
  ],
  "last_fx": {
   "BTC-USD": [],
-  "ETH-USD": [],
-  "SOL-USD": [],
+  "ETH-USD": [
+   "reclaim_ma20"
+  ],
+  "SOL-USD": [
+   "reclaim_ma20"
+  ],
   "XRP-USD": [],
   "BNB-USD": [],
   "DOGE-USD": [],
-  "ADA-USD": [
-   "reclaim_ma20"
-  ],
+  "ADA-USD": [],
   "AVAX-USD": [],
   "LINK-USD": [],
-  "LTC-USD": [],
+  "LTC-USD": [
+   "bull_flag"
+  ],
   "DOT-USD": [],
-  "BCH-USD": [],
+  "BCH-USD": [
+   "breakout_20d"
+  ],
   "EURUSD=X": [],
   "GBPUSD=X": [],
   "USDJPY=X": [],
@@ -53922,9 +53973,7 @@
   "NZDUSD=X": [],
   "EURJPY=X": [],
   "GBPJPY=X": [],
-  "EURGBP=X": [
-   "reclaim_ma20"
-  ],
+  "EURGBP=X": [],
   "AUDJPY=X": [],
   "EURCHF=X": [],
   "EURAUD=X": [],
