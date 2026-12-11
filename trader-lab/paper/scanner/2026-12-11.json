@@ -1,0 +1,53 @@
+[
+ {
+  "symbol": "GKOS",
+  "side": "buy",
+  "entry_est": 257.05,
+  "stop": 253.23,
+  "target": 260.87,
+  "shares": 2,
+  "max_loss_usd": 7.64,
+  "cost_bps": 2.3,
+  "reward_bps": 148.6,
+  "premarket_hit": true,
+  "or_low": 249.9,
+  "or_high": 256.56,
+  "pct_over": 0.19,
+  "date": "2026-12-11",
+  "decided_at": "09:50"
+ },
+ {
+  "symbol": "AVY",
+  "side": "buy",
+  "entry_est": 182.19,
+  "stop": 181.12,
+  "target": 183.26,
+  "shares": 5,
+  "max_loss_usd": 5.35,
+  "cost_bps": 5.41,
+  "reward_bps": 58.7,
+  "premarket_hit": false,
+  "or_low": 180.07,
+  "or_high": 182.17,
+  "pct_over": 0.01,
+  "date": "2026-12-11",
+  "decided_at": "09:50"
+ },
+ {
+  "symbol": "PCAR",
+  "side": "buy",
+  "entry_est": 107.84,
+  "stop": 107.45,
+  "target": 108.23,
+  "shares": 9,
+  "max_loss_usd": 3.51,
+  "cost_bps": 2.3,
+  "reward_bps": 36.2,
+  "premarket_hit": false,
+  "or_low": 107.08,
+  "or_high": 107.82,
+  "pct_over": 0.01,
+  "date": "2026-12-11",
+  "decided_at": "09:50"
+ }
+]
