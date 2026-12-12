@@ -50873,9 +50873,14 @@
    "date": "2026-12-11",
    "opened_at": "2026-12-11 14:34Z",
    "start_ts": 1796997600,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-btctrend-2026-12-11 14:34Z-XRP-USD"
+   "id": "F-btctrend-2026-12-11 14:34Z-XRP-USD",
+   "entry": 0.7685,
+   "exit": 0.779457,
+   "how": "stop",
+   "pnl_usd": -11.47,
+   "closed_at": "2026-12-12 02:34Z"
   },
   {
    "symbol": "DOGE-USD",
@@ -53923,9 +53928,14 @@
    "date": "2026-12-11",
    "opened_at": "2026-12-11 23:24Z",
    "start_ts": 1797030000,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-high breakout",
-   "id": "F-live-2026-12-11 23:24Z-BCH-USD"
+   "id": "F-live-2026-12-11 23:24Z-BCH-USD",
+   "entry": 190.5,
+   "exit": 186.359646,
+   "how": "stop",
+   "pnl_usd": -10.7,
+   "closed_at": "2026-12-12 02:34Z"
   },
   {
    "symbol": "ETH-USD",
