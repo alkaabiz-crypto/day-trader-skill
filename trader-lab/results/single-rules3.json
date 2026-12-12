@@ -1,0 +1,12 @@
+{
+ "backwardation": {
+  "asset": "USO",
+  "alpha_t": 1.83,
+  "alpha_bp_day": 4.29,
+  "placebo_beats": 0.97,
+  "t_costs_x2": 1.6,
+  "t_delay_1d": 1.44,
+  "invested_after_2014": 0.37,
+  "verdict": "FAIL"
+ }
+}
