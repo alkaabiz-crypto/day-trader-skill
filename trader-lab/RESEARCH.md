@@ -2176,3 +2176,33 @@ today added to the history, 2012-on is 119 events, +13.3 bp, t 3.44, placebo p 0
 FAIL. The paper fed book did not trade this event. Its buy was due at 15:50 on 2026-12-08, and every scheduled
 run that day was missed because the session's worker restarted, so the book stayed in cash. Had it traded, it
 would have lost about the -31.5 bp above. Next event 2027-01-27. Research, not financial advice.
+
+### 2026-12-11 (daily run, finished 2026-12-12 after worker restarts): bots, trial, oil, and WTI backwardation as a single rule (`single_rules3.py`). FAIL
+
+- **Pre-registered (commit 7a18d60, before any run):** long USO while the EIA WTI front contract closes above the
+  second (backwardation), else T-bills; no threshold, no trend filter. Judged 2015-01-01 to 2024-04-05 (the EIA
+  curve ends there) on the single_rules.py bar: oil costs 5 bp a side plus 1 bp a night, next-open fills.
+- **Result:** alpha t +1.83 (+4.29 bp a day) against buy-and-hold USO, beats 97% of 200 block-shuffled placebos,
+  costs doubled t +1.60, one-day delay t +1.44, invested 37% of days. FAIL: the alpha t misses 2.0. It is the
+  strongest oil rule so far and fits oilbrain's +6.0 bp, t 1.49 from 2026-11-25, but the bar is not relaxed and
+  the rule is not retuned. Oil candidates passed every gate: 0.
+- **Bots:** stocks 460 closed, net -$116.62 (Dec 10: 32 trades, -$7.10; Dec 11: 50 trades, the daily cap,
+  -$74.15); crypto/forex 383 closed, net -$143.86, daily t -0.43 over 19 days. Challengers: stocks/first
+  +$158.34 (80), stocks/fresh +$156.88 (259), spytrend -$236.14, btctrend -$139.35, noweekend -$242.73.
+- **Paper trial:** IN PROGRESS, 13 trading days, 18 shadow trades, net +$15.43, t 1.10, drawdown $8.71; breaks
+  even at 10.6 bp a trade. Dec 10 tickets: BUY US500, USTEC, US30 (indices down about 3%); Dec 11: SELL USTEC.
+  Scanner track: 32 trades, -$44.12.
+- **Oil track:** USOIL and UKOIL both WAIT (128.87 vs a 116.46 trigger; 55.45 vs 50.11). MA cross: USOIL HOLD
+  (12 of 25 sessions), UKOIL FLAT.
+- **Reruns:** 5-minute, hourly, daily (177 variants) and trend backtests rewritten; no new PASS. Forward
+  check of the frozen daily rules after 14 sessions: s_ibs t 1.20, s_d7v 0.92, ibs 0.82, s_donch -0.95; nothing
+  near significance. Tiingo SPY/QQQ/IWM current. Yahoo refused XLY and XOM in the 5-minute fetch.
+- **Trend positions (decided at the 2026-11-30 close):** tsmom 16 ETFs at 4% each, 30% cash; sma 8 ETFs, 65%
+  cash; xsmom XLE, DBC, XLK a third each; dual EFA 100%.
+- **Web search (new idea for the queue):** the EIA weekly inventory surprise. Miao, Ramchander, Wang and Yang
+  find crude futures fall on positive storage surprises and rise on negative ones, but the EIA's own review finds
+  no persistence beyond the announcement day; Wen, Indriawan, Lien and Xu (Energy Journal 44(5), 2023) find the
+  first half hour predicts the last half hour on EIA Wednesdays. Queued: an EIA-Wednesday intraday momentum rule
+  on CL=F hourly bars (the oil hourly store covers about 610 sessions), pre-registered before any run.
+- **Reading:** nothing passes. The backwardation miss is near the bar, which is exactly the case where a
+  one-off retune would fool us; it stays a FAIL.
