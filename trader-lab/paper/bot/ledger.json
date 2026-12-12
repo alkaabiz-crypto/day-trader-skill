@@ -49968,9 +49968,14 @@
    "date": "2026-12-11",
    "opened_at": "2026-12-11 03:34Z",
    "start_ts": 1796958000,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-live-2026-12-11 03:34Z-SOL-USD"
+   "id": "F-live-2026-12-11 03:34Z-SOL-USD",
+   "entry": 57.880001,
+   "exit": 57.5,
+   "how": "time",
+   "pnl_usd": 2.63,
+   "closed_at": "2026-12-12 04:34Z"
   },
   {
    "symbol": "ADA-USD",
@@ -50013,9 +50018,14 @@
    "date": "2026-12-11",
    "opened_at": "2026-12-11 03:34Z",
    "start_ts": 1796958000,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-btctrend-2026-12-11 03:34Z-SOL-USD"
+   "id": "F-btctrend-2026-12-11 03:34Z-SOL-USD",
+   "entry": 57.880001,
+   "exit": 57.5,
+   "how": "time",
+   "pnl_usd": 2.63,
+   "closed_at": "2026-12-12 04:34Z"
   },
   {
    "symbol": "ADA-USD",
@@ -53996,26 +54006,72 @@
    "status": "open",
    "setup": "20-hour closing-high breakout",
    "id": "F-live-2026-12-12 01:34Z-AVAX-USD"
+  },
+  {
+   "symbol": "DOT-USD",
+   "side": "buy",
+   "entry_est": 0.5472999811172485,
+   "stop": 0.5361999784197126,
+   "target": 0.5694999865123204,
+   "risk_usd": 10.0,
+   "notional_usd": 493.06,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-12",
+   "opened_at": "2026-12-12 04:34Z",
+   "start_ts": 1797048000,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-12 04:34Z-DOT-USD"
+  },
+  {
+   "symbol": "SOL-USD",
+   "side": "buy",
+   "entry_est": 57.68000030517578,
+   "stop": 56.75642858232771,
+   "target": 59.52714375087193,
+   "risk_usd": 10.0,
+   "notional_usd": 624.53,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-12",
+   "opened_at": "2026-12-12 04:34Z",
+   "start_ts": 1797048000,
+   "status": "open",
+   "setup": "20-hour closing-high breakout",
+   "id": "F-live-2026-12-12 04:34Z-SOL-USD"
   }
  ],
  "last_fx": {
-  "BTC-USD": [
+  "BTC-USD": [],
+  "ETH-USD": [],
+  "SOL-USD": [
    "breakout_20d"
   ],
-  "ETH-USD": [],
-  "SOL-USD": [],
   "XRP-USD": [],
   "BNB-USD": [
    "breakout_20d"
   ],
-  "DOGE-USD": [],
+  "DOGE-USD": [
+   "breakout_20d"
+  ],
   "ADA-USD": [],
   "AVAX-USD": [
    "breakout_20d"
   ],
-  "LINK-USD": [],
+  "LINK-USD": [
+   "breakout_20d"
+  ],
   "LTC-USD": [],
-  "DOT-USD": [],
+  "DOT-USD": [
+   "reclaim_ma20"
+  ],
   "BCH-USD": [],
   "EURUSD=X": [],
   "GBPUSD=X": [],
