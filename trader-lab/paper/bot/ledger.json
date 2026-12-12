@@ -54074,33 +54074,16 @@
   }
  ],
  "last_fx": {
-  "BTC-USD": [
-   "breakout_20d"
-  ],
+  "BTC-USD": [],
   "ETH-USD": [],
-  "SOL-USD": [
-   "breakout_20d"
-  ],
+  "SOL-USD": [],
   "XRP-USD": [],
-  "BNB-USD": [
-   "breakout_20d"
-  ],
-  "DOGE-USD": [
-   "breakout_20d"
-  ],
-  "ADA-USD": [
-   "breakout_20d"
-  ],
-  "AVAX-USD": [
-   "breakout_20d",
-   "overbought"
-  ],
-  "LINK-USD": [
-   "breakout_20d"
-  ],
-  "LTC-USD": [
-   "reclaim_ma20"
-  ],
+  "BNB-USD": [],
+  "DOGE-USD": [],
+  "ADA-USD": [],
+  "AVAX-USD": [],
+  "LINK-USD": [],
+  "LTC-USD": [],
   "DOT-USD": [],
   "BCH-USD": [],
   "EURUSD=X": [],
