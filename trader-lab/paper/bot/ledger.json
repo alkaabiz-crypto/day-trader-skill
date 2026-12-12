@@ -54003,9 +54003,14 @@
    "date": "2026-12-12",
    "opened_at": "2026-12-12 01:34Z",
    "start_ts": 1797037200,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-high breakout",
-   "id": "F-live-2026-12-12 01:34Z-AVAX-USD"
+   "id": "F-live-2026-12-12 01:34Z-AVAX-USD",
+   "entry": 5.704,
+   "exit": 5.867929,
+   "how": "target",
+   "pnl_usd": 18.96,
+   "closed_at": "2026-12-12 05:34Z"
   },
   {
    "symbol": "DOT-USD",
@@ -54046,10 +54051,32 @@
    "status": "open",
    "setup": "20-hour closing-high breakout",
    "id": "F-live-2026-12-12 04:34Z-SOL-USD"
+  },
+  {
+   "symbol": "LTC-USD",
+   "side": "buy",
+   "entry_est": 38.3650016784668,
+   "stop": 37.04692963191441,
+   "target": 41.001145771571565,
+   "risk_usd": 10.0,
+   "notional_usd": 291.07,
+   "cost_bps": 15.0,
+   "swap_bps": 3.0,
+   "kind": "crypto",
+   "track": "fxcrypto",
+   "variant": "live",
+   "date": "2026-12-12",
+   "opened_at": "2026-12-12 05:34Z",
+   "start_ts": 1797051600,
+   "status": "open",
+   "setup": "reclaimed the 20-hour average",
+   "id": "F-live-2026-12-12 05:34Z-LTC-USD"
   }
  ],
  "last_fx": {
-  "BTC-USD": [],
+  "BTC-USD": [
+   "breakout_20d"
+  ],
   "ETH-USD": [],
   "SOL-USD": [
    "breakout_20d"
@@ -54061,17 +54088,20 @@
   "DOGE-USD": [
    "breakout_20d"
   ],
-  "ADA-USD": [],
-  "AVAX-USD": [
+  "ADA-USD": [
    "breakout_20d"
+  ],
+  "AVAX-USD": [
+   "breakout_20d",
+   "overbought"
   ],
   "LINK-USD": [
    "breakout_20d"
   ],
-  "LTC-USD": [],
-  "DOT-USD": [
+  "LTC-USD": [
    "reclaim_ma20"
   ],
+  "DOT-USD": [],
   "BCH-USD": [],
   "EURUSD=X": [],
   "GBPUSD=X": [],
