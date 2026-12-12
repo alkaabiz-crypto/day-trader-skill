@@ -50433,9 +50433,14 @@
    "date": "2026-12-11",
    "opened_at": "2026-12-11 08:34Z",
    "start_ts": 1796976000,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-live-2026-12-11 08:34Z-XRP-USD"
+   "id": "F-live-2026-12-11 08:34Z-XRP-USD",
+   "entry": 0.7743,
+   "exit": 0.7782,
+   "how": "time",
+   "pnl_usd": -4.9,
+   "closed_at": "2026-12-12 08:34Z"
   },
   {
    "symbol": "ETH-USD",
@@ -50528,9 +50533,14 @@
    "date": "2026-12-11",
    "opened_at": "2026-12-11 08:34Z",
    "start_ts": 1796976000,
-   "status": "open",
+   "status": "closed",
    "setup": "20-hour closing-low breakdown",
-   "id": "F-noweekend-2026-12-11 08:34Z-XRP-USD"
+   "id": "F-noweekend-2026-12-11 08:34Z-XRP-USD",
+   "entry": 0.7743,
+   "exit": 0.7782,
+   "how": "time",
+   "pnl_usd": -4.9,
+   "closed_at": "2026-12-12 08:34Z"
   },
   {
    "symbol": "USDCHF=X",
