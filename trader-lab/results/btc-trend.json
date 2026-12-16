@@ -1,11 +1,11 @@
 {
  "start": "2026-11-24",
- "days": 16,
+ "days": 18,
  "equity": 10000.0,
- "hold_btc": 8048.99690136998,
+ "hold_btc": 7479.73818931832,
  "in_btc": false,
  "max_drawdown_pct": 0.0,
- "last_close": 47585.7734375,
- "last_avg": 69702.13396484376,
+ "last_close": 44220.30859375,
+ "last_avg": 69417.1733203125,
  "verdict": "PAPER"
 }
