@@ -25,7 +25,7 @@ $500 test: copy House members' stock buys,FAIL,"judged -0.89%/month vs SPY, t -2
 strategy catalog: 60 named public strategies x 10 markets,FAIL,best coppock judged t 3.49 (bar 3.5); trend rules' edge is crypto only
 "candlesticks: first 5-min candle, 20 daily patterns, ridge combo (81 tests)",FAIL,0 of 81 pass (bar t 3.5); best judged ETH_UTC gravestone t 1.86
 paper bots: Bitcoin trend (hold BTC above its 200-day average),PAPER,"18 days, $10000.00 vs $7479.74 holding BTC; now in cash"
-"paper bots: orb, full market every 15 min (scan > entry > exit > size > risk)",PAPER,"15 days (14 since v2), 4 trades, P&L -13.40 on $10,000 (SPY same days -361.90), 0 open"
-"paper bots: fed night (buy SPY before FOMC, sell at the open)",PAPER,"15 days, 0 trades, P&L +0.00 on $10,000"
-"paper bots: stocks in play (resting orders, 40 names)",PAPER,"15 days, 46 trades, P&L -396.87 on $10,000"
-"stocks in play, FORWARD test (frozen 2026-11-24)",FORWARD-TEST,"14 of 60 new sessions, -19.4 bp/day, t -0.59 at 5 bps"
+"paper bots: orb, full market every 15 min (scan > entry > exit > size > risk)",PAPER,"16 days (15 since v2), 4 trades, P&L -13.40 on $10,000 (SPY same days -43.61), 0 open"
+"paper bots: fed night (buy SPY before FOMC, sell at the open)",PAPER,"16 days, 0 trades, P&L +0.00 on $10,000"
+"paper bots: stocks in play (resting orders, 40 names)",PAPER,"16 days, 51 trades, P&L -366.34 on $10,000"
+"stocks in play, FORWARD test (frozen 2026-11-24)",FORWARD-TEST,"15 of 60 new sessions, 7.7 bp/day, t 0.19 at 5 bps"
